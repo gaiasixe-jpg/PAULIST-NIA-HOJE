@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-11-28T19:53:15-03:00",
-"novos_nesta_coleta": 11,
+"atualizado": "2026-11-28T20:51:38-03:00",
+"novos_nesta_coleta": 13,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -24,7 +24,8 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diários Oficiais municipais (Querido Diário)"
+"Diário Oficial (via Alesp)",
+"Diários Oficiais municipais (Querido Diário, 76 cidades com edição recente)"
 ],
 "fontes_com_erro": [
 {
@@ -58,13 +59,79 @@
 {
 "fonte": "Jornal Ita News",
 "erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
-"fonte": "Diário Oficial (via Alesp)",
-"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2026-11-28",
+"h": "20:41",
+"t": "Registro conquista Selo Ouro Alimentar o Futuro pelo segundo ano consecutivo",
+"p": "segurança alimentar e nutricional",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Registro"
+],
+"src": "Prefeitura de Registro",
+"u": "https://registro.sp.gov.br/registro-conquista-selo-ouro-alimentar-o-futuro-pelo-segundo-ano-consecutivo/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "20:05",
+"t": "Homem é agredido com garrafada e tem moto levada após discussão em Rio Preto",
+"p": "Um homem de 45 anos foi agredido com um objeto de vidro durante uma discussão e teve a motocicleta levada pelo agressor, na noite de sexta-feira (27/11), no bairro Renascer, em Rio Preto. Um homem de 33 anos foi localizado pela Polícia Militar nas proximidades e admitiu ter participado da briga e removido a moto. […]",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/homem-e-agredido-com-garrafada-e-tem-moto-levada-apos-discussao-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "20:05",
+"t": "Auxiliar de enfermagem preso em Rio Preto estuprou três pacientes durante plantão",
+"p": "O auxiliar de enfermagem Fabiano Perez de Souza, de 46 anos, preso na última quinta-feira (26/11) em uma clínica, na Vila Redentora, em Rio Preto, após ser condenado a 11 anos de prisão por estupro de vulnerável, cometeu os crimes quando trabalhava no Hospital Psiquiátrico Adolfo Bezerra de Menezes. Segundo a…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/auxiliar-de-enfermagem-preso-em-rio-preto-estuprou-tres-pacientes-durante-plantao/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "20:05",
+"t": "Jovem é agredida e tem celular roubado após cobrança de dívida em Rio Preto",
+"p": "Uma jovem de 24 anos, autônoma, foi agredida e teve pertences roubados dentro de um atacadista na zona norte de Rio Preto, na tarde de sexta-feira (27/11). Segundo o boletim de ocorrência, a violência teria sido motivada por uma cobrança de R$ 200 referente a uma negociação anterior envolvendo a venda de um…",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/jovem-e-agredida-e-tem-celular-roubado-apos-cobranca-de-divida-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "20:05",
+"t": "Escola municipal de Rio Preto tem sete tablets e dois celulares furtados",
+"p": "Sete tablets e dois aparelhos celulares foram furtados da Escola Municipal Professor Michel Pedro Sawaya, em Rio Preto. O desaparecimento dos equipamentos foi percebido na quinta-feira (26/11), mas a suspeita é de que o crime tenha ocorrido em dias anteriores. De acordo com o boletim de ocorrência, o diretor da…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/escola-municipal-de-rio-preto-tem-sete-tablets-e-dois-celulares-furtados/",
+"auto": true
+},
 {
 "d": "2026-11-28",
 "h": "19:06",
@@ -87,6 +154,20 @@
 "c": [],
 "src": "Informa Noroeste",
 "u": "https://informanoroeste.com.br/saiba-como-o-fundo-criado-pelo-governo-de-sp-ajuda-a-ampliar-o-acesso-a-agua-e-ao-esgoto/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "19:03",
+"t": "Santo André prepara ônibus natalino para passeio de crianças",
+"p": "Expresso Encantado proporciona viagens turísticas para instituições atendidas pelo Fundo Social e população a partir de 4 de dezembro",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371319/santo-andre-prepara-onibus-natalino-para-passeio-de-criancas",
 "auto": true
 },
 {
@@ -55048,90 +55129,6 @@
 "c": [],
 "src": "Gazeta de S.Paulo",
 "u": "https://www.gazetasp.com.br/brasil/maior-ponte-de-sp-chega-a-98-das-obras-e-estrutura-antiga-sera-exclusiva-para-pedestres-e-ciclistas/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:00",
-"t": "Homem é preso com quase 10 kg de maconha em residência em Santos",
-"p": "Divulgação/Polícia Militar Polícia encontrou 9,9 quilos da droga, dinheiro, balança de precisão e equipamentos usados para embalar entorpecentes no imóvel.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Santos"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/policia/homem-e-preso-com-quase-10-kg-de-maconha-em-residencia-em-santos/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:00",
-"t": "Sargento da Marinha reage a assalto e mata suspeito em São Vicente",
-"p": "Divulgação/Portal CCM - Artesp Um suspeito morreu e outro conseguiu fugir após uma tentativa de assalto a um sargento da Marinha na Rodovia Padre Manoel da Nóbrega.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Vicente"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/policia/sargento-da-marinha-reage-a-assalto-e-mata-suspeito-em-sao-vicente/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "09:54",
-"t": "Encontro de carros reúne modelos clássicos e drift neste sábado",
-"p": "13ª edição do Sunset Meeting terá exposição de até 400 carros, manobras com pilotos profissionais e música, das 16h às 22h",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/lazer-e-cultura/encontro-de-carros-reune-modelos-classicos-e-drift-neste-sabado/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "09:49",
-"t": "Médico é preso após paciente gravar suspeita de abuso em Diadema",
-"p": "Paciente de 56 anos registrou parte do atendimento; profissional de 64 anos foi afastado da rede municipal de saúde após prisão em flagrante",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Diadema"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4368586/medico-e-preso-apos-paciente-gravar-suspeita-de-abuso-em-diadema",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "09:46",
-"t": "Confira as ofertas de emprego no PAT Marília nesta sexta-feira (13/11)",
-"p": "Oportunidades contemplam indústria, comércio, construção civil e serviços, com destaque para telemarketing.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/maisnoticias/confira-as-ofertas-de-emprego-no-pat-marilia-nesta-sexta-feira-13-11/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "09:46",
-"t": "Parque Ribeirão e mais 2 bairros da zona Oeste podem ficar sem água até a madrugada de sábado; confira",
-"p": "Bairros da zona Oeste da cidade têm alerta para falta d'água entre esta sexta (13) e sábado (14), devido à troca emergencial de bomba em poço",
-"tema": "Água",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/parque-ribeirao-e-mais-2-bairros-da-zona-oeste-podem-ficar-sem-agua-ate-a-madrugada-de-sabado-confira/",
 "auto": true
 }
 ]
