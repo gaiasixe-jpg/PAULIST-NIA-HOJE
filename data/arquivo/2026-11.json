@@ -3,6 +3,87 @@
 "itens": [
 {
 "d": "2026-11-28",
+"h": "18:37",
+"t": "Mulher morre nove dias após acidente entre motoneta e caminhão em Marília",
+"p": "Acidente foi registrado na noite do dia 18 de novembro; caso é investigado pela Polícia Civil.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/mulher-morre-nove-dias-apos-acidente-entre-motoneta-e-caminhao-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "18:10",
+"t": "Ônibus do transporte público bate de frente com carro em Barão Geraldo; três pessoas ficam feridas",
+"p": "Acidente envolveu um Fiat Uno e um Ônibus da linha 322; três pessoas que estavam no carro ficaram feridas",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/onibus-do-transporte-publico-invade-contramao-e-bate-de-frente-com-carro/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "18:00",
+"t": "Obras no canal do Porto podem causar interrupções na travessia entre Santos e Guarujá",
+"p": "Divulgação/Secretaria de Logística e Transportes de SP A Sabesp inicia, a partir desta segunda-feira (30), uma etapa importante da obra de uma nova adutora sob o canal do Porto de Santos.",
+"tema": "Saneamento",
+"s": "fato",
+"c": [
+"Guarujá",
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/obras-no-canal-do-porto-podem-causar-interrupcoes-na-travessia-entre-santos-e-guaruja/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "18:00",
+"t": "Pista da Avenida da Praia de Santos está liberada ao trânsito no final de semana",
+"p": "Divulgação/Prefeitura de Santos A pista da Avenida da Praia, entre os canais 1 e 2, foi liberada ao trânsito, excepcionalmente neste sábado (28),",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/pista-da-avenida-da-praia-de-santos-esta-liberada-ao-transito-no-final-de-semana/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "17:47",
+"t": "Aos 86 anos, Sérgio Reis deixou para trás fazendas com mais de 20 milhões de metros quadrados, milhares de cabeças de gado e até ouro enterrado para viver paixão",
+"p": "Uma fazenda equivalente a quase 2,8 mil campos de futebol, um rebanho com milhares de cabeças de gado e até pepitas de ouro encontradas a meio metro de profundidade. Longe dos palcos, Sérgio Reis construiu uma trajetória no agronegócio que poucos fãs da música sertaneja conhecem. Apesar dos investimentos, o cantor…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/aos-86-anos-sergio-reis-deixou-para-tras-fazendas-com-mais-de-20-milhoes-de-metros-quadrados-milhares-de-cabecas-de-gado-e-ate-ouro-enterrado-para-viver-paixao/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "17:45",
+"t": "Filhote de onça-pintada pensa que é gato e surpreende ao brincar com arranhador gigante, dar pulos e aprontar com cuidadores durante dia de chuva",
+"p": "Josy, filhote de onça-pintada",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/filhote-de-onca-pintada-pensa-que-e-gato-e-surpreende-ao-brincar-com-arranhador-gigante-dar-pulos-e-aprontar-com-cuidadores-durante-dia-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-11-28",
 "h": "17:26",
 "t": "Soco e tumulto impedem votação sobre empréstimo na Câmara de Cubatão",
 "p": "O advogado e gestor legislativo Áureo Tupinambá teria dado um soco no empresário Ayrton Brito, que assistia à sessão, nessa quinta (27/11)",
@@ -27,6 +108,20 @@
 ],
 "src": "Tribuna de Jundiaí",
 "u": "https://tribunadejundiai.com.br/cidades/jundiai/grupo-deixa-predio-publico-ocupado-centro-jundiai/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "17:04",
+"t": "Taka quer verba de novo hospital para reforma e custeio na saúde",
+"p": "Prefeito de Diadema negocia com a União remanejamento de R$ 160 milhões empenhados para construção de equipamento projetado na gestão Filippi",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Diadema"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371299/taka-quer-verba-de-novo-hospital-para-reforma-e-custeio-na-saude",
 "auto": true
 },
 {
