@@ -1,14 +1,12 @@
 {
-"atualizado": "2026-11-28T16:59:39-03:00",
-"novos_nesta_coleta": 19,
+"atualizado": "2026-11-28T17:56:00-03:00",
+"novos_nesta_coleta": 9,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
-"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "Tribuna de Jundiaí",
 "NetCampos",
-"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
@@ -31,6 +29,10 @@
 ],
 "fontes_com_erro": [
 {
+"fonte": "Gazeta de S.Paulo",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -40,6 +42,10 @@
 },
 {
 "fonte": "A Tribuna",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Diário do Litoral",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
@@ -56,6 +62,34 @@
 }
 ],
 "itens": [
+{
+"d": "2026-11-28",
+"h": "17:26",
+"t": "Soco e tumulto impedem votação sobre empréstimo na Câmara de Cubatão",
+"p": "O advogado e gestor legislativo Áureo Tupinambá teria dado um soco no empresário Ayrton Brito, que assistia à sessão, nessa quinta (27/11)",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Cubatão"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/soco-e-tumulto-impedem-votacao-sobre-emprestimo-na-camara-de-cubatao",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "17:05",
+"t": "Grupo deixa prédio público ocupado no Centro de Jundiaí após ação da Prefeitura",
+"p": "Foto: Reprodução/Instagram Movimento de Mulheres Olga Benario Cerca de 30 pessoas que se identificaram como integrantes do coletivo Mulheres Sem Teto entraram na antiga EMEB Aníbal Marcondes na madrugada deste sábado (28); saída ocorreu no início da tarde, segundo a administração municipal",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/grupo-deixa-predio-publico-ocupado-centro-jundiai/",
+"auto": true
+},
 {
 "d": "2026-11-28",
 "h": "16:45",
@@ -55096,32 +55130,6 @@
 ],
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/advogada-de-29-anos-morre-apos-agravamento-de-quadro-cardiaco-em-rio-preto/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "09:10",
-"t": "Morre aos 62 anos Arnaldo José Back, condenado pelos atos de 8 de janeiro",
-"p": "Faleceu nesta quinta-feira (12) Arnaldo José Back, de 62 anos, morador de Foz do Iguaçu, no Paraná, que havia sido condenado pela Justiça em razão dos atos de 8 de janeiro de 2023. A informação sobre o óbito foi confirmada pelo deputado federal eleito Gil Diniz (PL-SP) por meio de uma nota de pesar divulgada […]",
-"tema": "Contas públicas",
-"s": "alerta",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/morre-aos-62-anos-arnaldo-jose-back-condenado-pelos-atos-de-8-de-janeiro/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "09:09",
-"t": "Governo de São Paulo lança concurso público para a Cetesb com 107 vagas; veja como se inscrever",
-"p": "Vagas estão distribuídas entre 12 polos regionais do estado, com 84 vagas para nível superior e 23 para nível médio",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/brasil-e-mundo/governo-de-sao-paulo-lanca-concurso-publico-para-a-cetesb-com-107-vagas-veja-como-se-inscrever/",
 "auto": true
 }
 ]
