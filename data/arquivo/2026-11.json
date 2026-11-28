@@ -3,6 +3,44 @@
 "itens": [
 {
 "d": "2026-11-28",
+"h": "19:06",
+"t": "Ônibus SP Por Todas leva rede de proteção às mulheres à Avenida Paulista neste domingo (29)",
+"p": "O Governo de São Paulo participa, neste domingo (29), da 9ª Caminhada pelo Fim da Violência contra Mulheres e Meninas, promovida pelo Grupo Mulheres do Brasil. A mobilização terá início às 9h, na Avenida Paulista, nº 2.424, na capital, e contará com a presença do Ônibus SP Por Todas, que oferece acolhimento e…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/onibus-sp-por-todas-leva-rede-de-protecao-as-mulheres-a-avenida-paulista-neste-domingo-29/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "19:06",
+"t": "Saiba como o fundo criado pelo Governo de SP ajuda a ampliar o acesso à água e ao esgoto",
+"p": "Criado a partir da desestatização da Sabesp, em 2024, o Fundo de Apoio à Universalização do Saneamento no Estado de São Paulo (FAUSP) é um dos mecanismos do Governo de São Paulo para ampliar o acesso aos serviços de água e esgoto, levando os serviços a quem antes estava fora do mapa do saneamento básico […]",
+"tema": "Saneamento",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/saiba-como-o-fundo-criado-pelo-governo-de-sp-ajuda-a-ampliar-o-acesso-a-agua-e-ao-esgoto/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "18:46",
+"t": "GCM recupera moto durante Operação 'Sono Tranquilo' em Santo André",
+"p": "Ações foram de fiscalização e combate à perturbação do sossego público, pancadões e irregularidades de trânsito",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371317/gcm-recupera-moto-durante-operacao-sono-tranquilo-em-santo-andre",
+"auto": true
+},
+{
+"d": "2026-11-28",
 "h": "18:37",
 "t": "Mulher morre nove dias após acidente entre motoneta e caminhão em Marília",
 "p": "Acidente foi registrado na noite do dia 18 de novembro; caso é investigado pela Polícia Civil.",
@@ -27,6 +65,20 @@
 ],
 "src": "ACidade ON Campinas",
 "u": "https://www.acidadeon.com/campinas/cotidiano/onibus-do-transporte-publico-invade-contramao-e-bate-de-frente-com-carro/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "18:10",
+"t": "Edilson Santos será o novo presidente da Câmara de Santo André",
+"p": "Vereador afirma ter maioria entre os 27 pares para suceder Carlos Ferreira, cotado para assumir a liderança de governo",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371311/edilson-santos-sera-o-novo-presidente-da-camara-de-santo-andre",
 "auto": true
 },
 {

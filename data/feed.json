@@ -1,14 +1,12 @@
 {
-"atualizado": "2026-11-28T18:54:13-03:00",
-"novos_nesta_coleta": 14,
+"atualizado": "2026-11-28T19:53:15-03:00",
+"novos_nesta_coleta": 11,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
-"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "Tribuna de Jundiaí",
 "NetCampos",
-"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
@@ -26,10 +24,13 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
+{
+"fonte": "Gazeta de S.Paulo",
+"erro": "HTTP Error 403: Forbidden"
+},
 {
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
@@ -43,6 +44,10 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "Diário do Litoral",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -53,9 +58,51 @@
 {
 "fonte": "Jornal Ita News",
 "erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
+"fonte": "Diário Oficial (via Alesp)",
+"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2026-11-28",
+"h": "19:06",
+"t": "Ônibus SP Por Todas leva rede de proteção às mulheres à Avenida Paulista neste domingo (29)",
+"p": "O Governo de São Paulo participa, neste domingo (29), da 9ª Caminhada pelo Fim da Violência contra Mulheres e Meninas, promovida pelo Grupo Mulheres do Brasil. A mobilização terá início às 9h, na Avenida Paulista, nº 2.424, na capital, e contará com a presença do Ônibus SP Por Todas, que oferece acolhimento e…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/onibus-sp-por-todas-leva-rede-de-protecao-as-mulheres-a-avenida-paulista-neste-domingo-29/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "19:06",
+"t": "Saiba como o fundo criado pelo Governo de SP ajuda a ampliar o acesso à água e ao esgoto",
+"p": "Criado a partir da desestatização da Sabesp, em 2024, o Fundo de Apoio à Universalização do Saneamento no Estado de São Paulo (FAUSP) é um dos mecanismos do Governo de São Paulo para ampliar o acesso aos serviços de água e esgoto, levando os serviços a quem antes estava fora do mapa do saneamento básico […]",
+"tema": "Saneamento",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/saiba-como-o-fundo-criado-pelo-governo-de-sp-ajuda-a-ampliar-o-acesso-a-agua-e-ao-esgoto/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "18:46",
+"t": "GCM recupera moto durante Operação 'Sono Tranquilo' em Santo André",
+"p": "Ações foram de fiscalização e combate à perturbação do sossego público, pancadões e irregularidades de trânsito",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371317/gcm-recupera-moto-durante-operacao-sono-tranquilo-em-santo-andre",
+"auto": true
+},
 {
 "d": "2026-11-28",
 "h": "18:37",
@@ -82,6 +129,20 @@
 ],
 "src": "ACidade ON Campinas",
 "u": "https://www.acidadeon.com/campinas/cotidiano/onibus-do-transporte-publico-invade-contramao-e-bate-de-frente-com-carro/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "18:10",
+"t": "Edilson Santos será o novo presidente da Câmara de Santo André",
+"p": "Vereador afirma ter maioria entre os 27 pares para suceder Carlos Ferreira, cotado para assumir a liderança de governo",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371311/edilson-santos-sera-o-novo-presidente-da-camara-de-santo-andre",
 "auto": true
 },
 {
@@ -55071,60 +55132,6 @@
 ],
 "src": "ACidade ON Ribeirão Preto",
 "u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/parque-ribeirao-e-mais-2-bairros-da-zona-oeste-podem-ficar-sem-agua-ate-a-madrugada-de-sabado-confira/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "09:39",
-"t": "Quartas de final da Taça Cidade de Sorocaba 2026 começam neste domingo (15)",
-"p": "A Prefeitura de Sorocaba, por meio da Secretaria de Esporte e Qualidade de Vida (Sequav), promove, na manhã deste domingo (15), os jogos de ida válidos pelas quartas de final da Taça Cidade de Sorocaba 2026, a primeira divisão do Campeonato Municipal de Futebol Varzeano. As partidas de volta estão previstas para o…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/quartas-de-final-da-taca-cidade-de-sorocaba-2026-comecam-neste-domingo-15/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "09:36",
-"t": "Após fortes chuvas em todo o estado, SP tem 26 desalojados e um ferido",
-"p": "Chuvas foram registradas entre quinta (12/11) e o início desta sexta-feira (13/11) em SP. Capital tem 4 imóveis interditados",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/apos-fortes-chuvas-em-todo-o-estado-sp-tem-26-desalojados-e-um-ferido",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "09:34",
-"t": "Ponte de R$ 80 milhões demorou cinco anos para ser tocada após ficar pronta, virou símbolo de atraso e hoje ilumina a noite com cores únicas",
-"p": "Uma obra de aproximadamente R$ 80 milhões passou anos sem cumprir a função para a qual foi construída. Em Hortolândia, no interior de São Paulo, a Ponte da Esperança, conhecida também como Ponte Estaiada, foi concluída em 2014, mas só começou a receber veículos em maio de 2019. Durante esse período, a estrutura…",
-"tema": "Investimentos",
-"s": "alerta",
-"c": [
-"Hortolândia"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/ponte-de-r-80-milhoes-demorou-cinco-anos-para-ser-tocada-apos-ficar-pronta-virou-simbolo-de-atraso-e-hoje-ilumina-a-noite-com-cores-unicas/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "09:33",
-"t": "PM recupera seis veículos roubados de locadora na zona sul de São Paulo; quatro são presos",
-"p": "Seis dos cerca de oito veículos roubados de uma locadora no Campo Belo, na zona sul de São Paulo, foram recuperados pela Polícia Militar poucas horas após o crime, na madrugada desta sexta-feira (13). Quatro pessoas foram presas durante as buscas, que mobilizaram equipes em diferentes pontos da capital e da região…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/pm-recupera-seis-veiculos-roubados-de-locadora-na-zona-sul-de-sao-paulo-quatro-sao-presos/",
 "auto": true
 }
 ]
