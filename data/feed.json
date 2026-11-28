@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-11-28T12:55:40-03:00",
-"novos_nesta_coleta": 23,
+"atualizado": "2026-11-28T13:57:11-03:00",
+"novos_nesta_coleta": 22,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -29,7 +29,6 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
@@ -44,9 +43,211 @@
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Diário Oficial (via Alesp)",
+"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2026-11-28",
+"h": "13:56",
+"t": "Prefeitura de Sorocaba integra 140 novos GCMs à tropa e entrega viaturas 0km, bicicletas e armas",
+"p": "Fotos: Jéssica Palma/Secom A Prefeitura de Sorocaba, por meio da Secretaria de Segurança Urbana (Sesu), integrou, na manhã deste sábado (28), 140 novos Guardas Civis Municipais (GCMs), em uma das maiores ações de ampliação de pessoal da história da Corporação, a partir da cerimônia de formatura no Parque do Paço…",
+"tema": "Política",
+"s": "entregue",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-integra-140-novos-gcms-a-tropa-e-entrega-viaturas-0km-bicicletas-e-armas/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:45",
+"t": "Rio Preto vai receber R$ 10 milhões do MEC para investir na educação em 2027",
+"p": "Resultado considera ações de alfabetização, monitoramento da aprendizagem e redução das desigualdades",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/rio-preto-vai-receber-r-10-milhoes-do-mec-para-investir-na-educacao-em-2027/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:36",
+"t": "Motorista foge da PM, “rampa” com carro em cerca rural e abandona celular que leva à sua identificação em Fernandópolis",
+"p": "Um motorista fugiu de uma abordagem da Polícia Militar, perdeu o controle da direção e colidiu contra a cerca de uma propriedade rural neste sábado, 28 de novembro, em Fernandópolis. O acompanhamento começou durante um deslocamento da equipe policial de Meridiano para Pedranópolis pela Rodovia Euclides da Cunha,…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Fernandópolis",
+"Pedranópolis",
+"Meridiano",
+"Cunha"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/motorista-foge-da-pm-rampa-com-carro-em-cerca-rural-e-abandona-celular-que-leva-a-sua-identificacao-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:35",
+"t": "Taubaté oferece mais de 2 mil vagas em cursos profissionalizantes gratuitos para 2027",
+"p": "Inscrições começam em 1º de dezembro em oito unidades das Escolas do Trabalho; cursos incluem beleza, informática, idiomas, gastronomia e outras áreas",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Taubaté"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/vale-do-paraiba/taubate-oferece-mais-de-2-mil-vagas-em-cursos-profissionalizantes-gratuitos-para-2027.html",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:23",
+"t": "Alunos de escolas estaduais criam dispositivos que melhoram a acessibilidade",
+"p": "Projetos passam por ideias como um totem que permite que pacientes acompanhem sinais vitais e uma bengala eletrônica que auxilia pessoas surdocegas",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/alunos-de-escolas-estaduais-criam-dispositivos-que-melhoram-a-acessibilidade/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:21",
+"t": "Travessia de barcas entre Santos e Vicente de Carvalho terá interrupções temporárias entre segunda (30) e quinta-feira (3)",
+"p": "Pausas de cerca de 10 minutos ocorrem ao longo do dia e da noite para a instalação de tubulação subaquática da Sabesp sob o canal do Porto de Santos",
+"tema": "Saneamento",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/baixadasantista/travessia-de-barcas-entre-santos-e-vicente-de-carvalho-tera-interrupcoes-temporarias-entre-segunda-30-e-quinta-feira-3.html",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:20",
+"t": "Prefeitura anuncia pacote de R$ 50 milhões em investimentos na Saúde",
+"p": "Recursos contemplam 16 obras em unidades de saúde, aquisição de 273 equipamentos e 11 veículos, incluindo ambulâncias e uma unidade odontológica móvel.",
+"tema": "Saúde",
+"s": "anunciado",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/prefeitura-anuncia-pacote-de-r-50-milhoes-em-investimentos-na-saude/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:20",
+"t": "Mulher troca etiquetas de preços e tenta pagar menos por produtos em loja de Rio Preto",
+"p": "Polícia registrou o caso como estelionato, mas não houve prisão em flagrante",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/mulher-troca-etiquetas-de-precos-e-tenta-pagar-menos-por-produtos-em-loja-de-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:09",
+"t": "Covid-19: creche de São Sebastião registra seis casos entre funcionários e crianças",
+"p": "Casos foram confirmados no CEI Débora Tavares Bahia, no Jaraguá; prefeitura testou outras 25 colaboradoras, que tiveram resultados negativos",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"São Sebastião"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/saosebastiao/covid-19-creche-de-sao-sebastiao-registra-seis-casos-entre-funcionarios-e-criancas.html",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:08",
+"t": "Item comum em casas brasileiras usado para proteger da chuva exige autorização para instalar e pode ser retirado por descumprir regra de altura",
+"p": "Proteger a entrada de casa da chuva, reduzir a exposição ao sol e tornar os ambientes mais confortáveis são alguns dos motivos que levam brasileiros a instalar coberturas em suas residências. Entretanto, um item aparentemente simples e presente em muitas casas pode exigir autorização da prefeitura. Além disso,…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/item-comum-em-casas-brasileiras-usado-para-proteger-da-chuva-exige-autorizacao-para-instalar-e-pode-ser-retirado-por-descumprir-regra-de-altura/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:06",
+"t": "Tecnologia desenvolvida na USP para tratamento de câncer de pele é regulamentada para uso no SUS",
+"p": "Uma tecnologia para o tratamento de câncer de pele desenvolvida pelo Instituto de Física de São Carlos (IFSC) da USP acaba de ser regulamentada para utilização no Sistema Único de Saúde (SUS). A terapia fotodinâmica foi desenvolvida em colaboração com instituições como o Hospital Amaral Carvalho, de Jaú, e o…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São Carlos",
+"Jaú"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/tecnologia-desenvolvida-na-usp-para-tratamento-de-cancer-de-pele-e-regulamentada-para-uso-no-sus/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:05",
+"t": "Entenda o que são os Neccolds, núcleos da Polícia Civil que atuam no combate ao crime organizado e à lavagem de dinheiro",
+"p": "O combate ao crime organizado também passa pelo rastreamento do dinheiro movimentado por organizações criminosas. Com esse objetivo, a Polícia Civil de São Paulo criou o Núcleo Especializado de Combate à Criminalidade Organizada e à Lavagem de Dinheiro (Neccold), estrutura voltada à integração de investigações,…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/entenda-o-que-sao-os-neccolds-nucleos-da-policia-civil-que-atuam-no-combate-ao-crime-organizado-e-a-lavagem-de-dinheiro/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:05",
+"t": "PM de São Paulo prende nove pessoas em operação de fiscalização de adegas na capital",
+"p": "A Polícia Militar de São Paulo prendeu nove pessoas durante a vistoria de 154 adegas em toda a cidade de São Paulo nesta sexta-feira (27). A ação mobilizou 535 policiais e 232 viaturas e foi batizada de Operação Impacto Paz e Proteção. Entre os presos, dois eram procurados pela Justiça. LEIA MAIS: Entenda o que […]",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/pm-de-sao-paulo-prende-nove-pessoas-em-operacao-de-fiscalizacao-de-adegas-na-capital/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:55",
+"t": "Ônibus cai em valeta com duas passageiras a bordo em Caraguatatuba",
+"p": "Acidente ocorreu na manhã deste sábado (28), no bairro Pegorelli; prefeitura informou que ninguém ficou ferido e linha não foi prejudicada",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Caraguatatuba"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/onibus-cai-em-valeta-com-duas-passageiras-a-bordo-em-caraguatatuba.html",
+"auto": true
+},
 {
 "d": "2026-11-28",
 "h": "12:53",
@@ -57,6 +258,20 @@
 "c": [],
 "src": "Metrópoles São Paulo",
 "u": "https://www.metropoles.com/sao-paulo/pai-agride-filha-gravida-com-sapato-de-bico-de-ferro-vulnerabilidade",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:48",
+"t": "Caraguatatuba terá semana de eventos gratuitos em valorização à pessoa com deficiência",
+"p": "Programação ocorre de 30 de novembro a 5 de dezembro e inclui espetáculo, show de talentos, capacitações, passeata, gincana inclusiva e sessões de cinema",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Caraguatatuba"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/caraguatatuba/caraguatatuba-tera-semana-de-eventos-gratuitos-em-valorizacao-a-pessoa-com-deficiencia.html",
 "auto": true
 },
 {
@@ -54901,243 +55116,6 @@
 "src": "ACidade ON Ribeirão Preto",
 "u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ribeirao-preto-pode-ter-pancadas-de-chuva-nesta-sexta-feira-13-veja-a-previsao/",
 "auto": true
-},
-{
-"d": "2026-11-13",
-"h": "07:22",
-"t": "Farid Madi confirma reta final de projeto para renovar a orla da Praia de Pitangueiras",
-"p": "Farid Madi, prefeito de Guarujá, confirmou em suas redes sociais que a requalificação da orla da Praia de Pitangueiras está na fase final de conclusão do projeto para contratar a empresa que executará a obra. A ideia é promover uma complexa revitalização no espaço urbano que realce as belezas naturais. A princípio,…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Pitangueiras",
-"Guarujá"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/farid-madi-confirma-reta-final-de-projeto-para-renovar-a-orla-da-praia-de-pitangueiras/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "06:46",
-"t": "Obituário | Falecimentos registrados nesta sexta-feira (13/11) em Marília e região",
-"p": "Velório Municipal de Marília Serviços funerários divulgaram os falecimentos registrados em Marília e região nesta sexta-feira, dia 13 de novembro.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-nesta-sexta-feira-13-11-em-marilia-e-regiao/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "06:35",
-"t": "Outlook, Teams e Copilot fora do ar: o que se sabe sobre a falha global da Microsoft",
-"p": "Instabilidade ultrapassa 12 horas nesta sexta-feira (13) e afeta usuários do Outlook e outros serviços no mundo todo; Microsoft descarta ataque hacker e aponta carga elevada nos servidores",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/outlook-teams-copilot-fora-do-ar-o-que-se-sabe-sobre-a-falha-global-da-microsoft/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "06:03",
-"t": "Fernandópolis representa o interior paulista em Mostra Nacional de Saúde Bucal no Rio de Janeiro",
-"p": "O município de Fernandópolis integra o seleto grupo de sete cidades do estado de São Paulo escolhidas para apresentar suas práticas de sucesso na Mostra Nacional de Saúde Bucal: Brasil Sorridente. O evento, promovido pelo Ministério da Saúde em parceria com a Organização Pan-Americana da Saúde (OPAS), foi realizado…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/fernandopolis-representa-o-interior-paulista-em-mostra-nacional-de-saude-bucal-no-rio-de-janeiro/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "06:02",
-"t": "Escolas municipais de Fernandópolis promovem palestras sobre combate ao bullying e segurança digital",
-"p": "A Prefeitura de Fernandópolis, por meio de uma parceria entre as secretarias municipais de Saúde e de Educação, intensificou nesta semana as ações educativas voltadas à conscientização dos alunos da rede pública. Na terça-feira (10), estudantes de diferentes faixas etárias participaram de palestras sobre respeito…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/escolas-municipais-de-fernandopolis-promovem-palestras-sobre-combate-ao-bullying-e-seguranca-digital/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "06:01",
-"t": "Região concentra 81,5% das autuações ambientais nos primeiros 12 dias da Piracema",
-"p": "A região de São José do Rio Preto concentrou 81,5% de todas as multas aplicadas pela Polícia Militar Ambiental no estado de São Paulo durante os primeiros doze dias do período de Piracema, iniciado em 1º de novembro. De acordo com o balanço divulgado pela corporação, dos 195 autos de infração lavrados em território…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/regiao-concentra-815-das-autuacoes-ambientais-nos-primeiros-12-dias-da-piracema/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Governo de SP pagará R$ 357 milhões em bônus inédito a 123 mil profissionais da educação em dezembro",
-"p": "A Secretaria da Educação do Estado de São Paulo (Seduc-SP) realizará no dia 15 de dezembro o pagamento de R$ 357,6 milhões em bonificações para cerca de 123 mil profissionais da rede estadual de ensino, com base nos resultados obtidos no Sistema de Avaliação da Educação Básica (Saeb) de 2025. O valor médio estimado…",
-"tema": "Educação",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/governo-de-sp-pagara-r-357-milhoes-em-bonus-inedito-a-123-mil-profissionais-da-educacao-em-dezembro/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Saúde de SP alerta para alta de casos de Covid-19 e reforça importância da vacinação",
-"p": "Diante de um crescimento gradual nos registros de covid-19 e nas internações em unidades de terapia intensiva (UTIs) observado nas últimas semanas, a Secretaria de Estado da Saúde de São Paulo (SES-SP) faz um alerta à população para a importância de manter a caderneta de vacinação em dia. Só em 2026, o estado…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/saude-de-sp-alerta-para-alta-de-casos-de-covid-19-e-reforca-importancia-da-vacinacao/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Avaré: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 13/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Avaré"
-],
-"src": "Diário Oficial de Avaré",
-"u": "https://data.queridodiario.ok.org.br/3504503/2026-11-13/cd8d9ea9c67badb1c0e475df7bdfae4ee1b8ced5.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 13/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Araçariguama: Altera o Decreto nº 4.956, de 04 de abril de 2025, que dispõe sobre a nomeação dos membros do Conselho Municipal de Educação",
-"p": "Decreto nº 5227, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Araçariguama"
-],
-"src": "Diário Oficial de Araçariguama",
-"u": "https://data.queridodiario.ok.org.br/3502754/2026-11-13/c6d542a7bdf630c60a88874c58fd5a8c1cfd6b60.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 5227",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Alto Alegre: Dispõe sobre a Programação Financeira e o Cronograma de Execução Mensal de Desembolso para o exercício de 2027",
-"p": "Decreto nº 5.287, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Alto Alegre"
-],
-"src": "Diário Oficial de Alto Alegre",
-"u": "https://data.queridodiario.ok.org.br/3501103/2026-11-13/a58781ffe7b26915c02e3090860df90418c23af5.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 5.287",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Alto Alegre: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 13/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Alto Alegre"
-],
-"src": "Diário Oficial de Alto Alegre",
-"u": "https://data.queridodiario.ok.org.br/3501103/2026-11-13/a58781ffe7b26915c02e3090860df90418c23af5.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 13/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Botucatu: Dispõe sobre a atualização da Planta de Valores nos termos da Lei 5.093/2009 – ITBI",
-"p": "Decreto nº 14.035, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Botucatu"
-],
-"src": "Diário Oficial de Botucatu",
-"u": "https://data.queridodiario.ok.org.br/3507506/2026-11-13/135632bef131357816a0426fddb5a7db829852ec.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 14.035",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Dirce Reis: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 13/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Dirce Reis"
-],
-"src": "Diário Oficial de Dirce Reis",
-"u": "https://data.queridodiario.ok.org.br/3513850/2026-11-13/5bb2e419d32235eeb7c1be5d9baf01ac9221585e.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 13/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Guaraçaí: Institui a Política Municipal de Alfabetização, estabelece suas diretrizes, objetivos, mecanismos de governança e monitoramento no âmbito da Rede Municipal de Ensino de Guaraçaí/SP, cria o Comitê…",
-"p": "Decreto nº 118, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Guaraçaí"
-],
-"src": "Diário Oficial de Guaraçaí",
-"u": "https://data.queridodiario.ok.org.br/3517802/2026-11-13/2b6c145dcf216b61f992581e16bcce8fd2d08a0b.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 118",
-"qd": true,
-"mun": true
 }
 ]
 }
