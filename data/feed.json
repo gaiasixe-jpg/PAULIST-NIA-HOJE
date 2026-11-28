@@ -1,11 +1,12 @@
 {
-"atualizado": "2026-11-28T14:53:28-03:00",
-"novos_nesta_coleta": 17,
+"atualizado": "2026-11-28T16:00:00-03:00",
+"novos_nesta_coleta": 16,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
 "Gazeta de S.Paulo",
 "Diário do Grande ABC",
+"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
 "Diário do Litoral",
@@ -13,12 +14,14 @@
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
+"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
 "Portal Sorocaba.com",
+"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -26,16 +29,13 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)"
+"Diário Oficial (via Alesp)",
+"Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
 {
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "O Diário de Mogi",
-"erro": "HTTP Error 415: Unsupported Media Type"
 },
 {
 "fonte": "A Tribuna",
@@ -44,21 +44,119 @@
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Gazeta de Rio Preto",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
-"fonte": "Jornal Ita News",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
-"fonte": "Diários Oficiais municipais (Querido Diário)",
-"erro": "HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable | HTTP Err"
 }
 ],
 "itens": [
+{
+"d": "2026-11-28",
+"h": "15:56",
+"t": "Espaço Jundiaí Empreendedora recebe mutirões de emprego com mais de 600 vagas",
+"p": "Foto: Prefeitura de Jundiaí Mutirões serão realizados de 30 de novembro a 4 de dezembro, no Maxi Shopping, com oportunidades em cinco empresas e seleções para diferentes áreas",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/mutiroes-emprego-jundiai-mais-de-600-vagas/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "15:39",
+"t": "Trânsito na orla de Santos: avenida Presidente Wilson ganha faixa reversível a partir de segunda (30)",
+"p": "Medida opera das 6h às 10h, de segunda a sábado, entre os canais 1 e 2, para carros e motos; o transporte coletivo continua cumprindo o desvio já vigente",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/santos/transito-na-orla-de-santos-avenida-presidente-wilson-ganha-faixa-reversivel-a-partir-de-segunda-30.html",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "15:20",
+"t": "Domínio do PCC no centro de SP tinha violações sistêmicas de direitos humanos, diz Promotoria",
+"p": "Polícia Civil de São Paulo O domínio que o PCC construiu no centro de São Paulo não se restringia ao tráfico de drogas ou à lavagem de dinheiro.",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/geral/dominio-do-pcc-no-centro-de-sp-tinha-violacoes-sistemicas-de-direitos-humanos-diz-promotoria/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "15:15",
+"t": "Empresa escolhida para organizar o Natal na Paulista afirma ter 30 anos de atuação, mas nunca havia vencido edital público antes de receber R$ 6,1 milhões",
+"p": "O Instituto Girassol, escolhido pela Prefeitura de São Paulo para organizar a decoração de Natal da avenida Paulista e do Parque Prefeito Mário Covas, afirma ter 30 anos de atuação, mas nunca havia vencido um edital público antes de receber R$ 6,1 milhões para o projeto deste ano. A informação foi identificada em…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/empresa-escolhida-para-organizar-o-natal-na-paulista-afirma-ter-30-anos-de-atuacao-mas-nunca-havia-vencido-edital-publico-antes-de-receber-r-61-milhoes/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "15:09",
+"t": "El Niño deve influenciar o clima em SP em dezembro; veja o que esperar",
+"p": "El Niño está em intensidade muito forte e deve favorecer chuvas acima da média em todo o estado, com risco de temporais e períodos de temperaturas mais amenas",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/el-nino-deve-influenciar-o-clima-em-sp-em-dezembro-veja-o-que-esperar/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "15:08",
+"t": "Lula pode receber mais de R$ 2,2 milhões durante o quarto mandato, além de contar com residência oficial, transporte aéreo e segurança custeados pelo governo federal",
+"p": "Um salário superior a R$ 46 mil por mês, residência oficial, transporte aéreo e equipes de segurança à disposição. Ocupar o cargo mais alto do Executivo brasileiro envolve uma série de recursos custeados pela União, mas o valor que efetivamente chega à conta do presidente da República é menor do que a remuneração…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/lula-pode-receber-mais-de-r-22-milhoes-durante-o-quarto-mandato-alem-de-contar-com-residencia-oficial-transporte-aereo-e-seguranca-custeados-pelo-governo-federal/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "15:05",
+"t": "Com o Escola da Gente, Educação de Jundiaí cumpre todos os critérios nacionais e avança na aprendizagem",
+"p": "Escola da Gente contribui para os avanços da Educação municipal, refletidos no cumprimento de todos os critérios do VAAR - Foto: Prefeitura de Jundiaí Rede municipal de Jundiaí atingiu 100% de habilitação nas cinco condicionalidades do VAAR, indicador nacional ligado à qualidade da Educação e à redução das…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/educacao-jundiai-cumpre-criterios-nacionais-vaar-escola-da-gente/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "15:00",
+"t": "Sobrevivente do massacre do Carandiru receberá R$ 100 mil após relatar ameaças, agressões e momentos de terror durante invasão policial",
+"p": "A Justiça de São Paulo condenou o Estado a pagar R$ 100 mil por danos morais a Maurício Monteiro, sobrevivente do Massacre do Carandiru, ocorrido em 2 de outubro de 1992. A decisão reconheceu que ele sofreu violência física e psicológica, incluindo ameaças de morte, agressões e tratamento degradante durante a…",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/sobrevivente-do-massacre-do-carandiru-recebera-r-100-mil-apos-relatar-ameacas-agressoes-e-momentos-de-terror-durante-invasao-policial/",
+"auto": true
+},
 {
 "d": "2026-11-28",
 "h": "14:30",
@@ -172,6 +270,20 @@
 ],
 "src": "Informa Noroeste",
 "u": "https://informanoroeste.com.br/rio-preto-vai-receber-r-10-milhoes-do-mec-para-investir-na-educacao-em-2027/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:57",
+"t": "Polícia Militar recupera moto e apreende 3 adolescentes em Diadema",
+"p": "O caso foi encaminhado para o 3º Distrito Policial de Diadema para o registro da ocorrência",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Diadema"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371283/policia-militar-recupera-moto-e-apreende-3-adolescentes-em-diadema",
 "auto": true
 },
 {
@@ -55005,127 +55117,6 @@
 ],
 "src": "Agência Brasil",
 "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/paulistas-dominam-finalistas-do-premio-tv-brasil-petrobras-para-elas",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "08:27",
-"t": "Mega da Virada de R$ 1 bilhão faz bolões virarem febre, permite apostar com pouco dinheiro e aumenta combinações",
-"p": "A Mega da Virada é um dos concursos mais aguardados pelos brasileiros. Com um prêmio estimado em mais de R$ 1 bilhão em 2026, muitos apostadores começam a organizar estratégias para tentar acertar as seis dezenas. Entre as alternativas, os bolões aparecem como uma opção interessante para quem deseja aumentar a…",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/mega-da-virada-de-r-1-bilhao-faz-boloes-virarem-febre-permite-apostar-com-pouco-dinheiro-e-aumenta-combinacoes/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "08:21",
-"t": "Campinas terá 1ª Semana do Empreendedorismo Feminino com palestras e oficinas; veja programação",
-"p": "Evento gratuito será realizado de 16 a 19 de novembro e terá atividades sobre inovação, inteligência artificial, geração de renda e valorização de mulheres empreendedoras em Campinas",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/lazer-e-cultura/campinas-tera-1a-semana-do-empreendedorismo-feminino-com-palestras-e-oficinas-veja-programacao/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "08:17",
-"t": "5 bairros da zona Sul de Ribeirão Preto podem ficar sem água nesta sexta-feira; Veja quais",
-"p": "5 bairros da zona Sul têm alerta para falta d'água nesta sexta (13), devido a um reparo na rede de abastecimento",
-"tema": "Água",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/5-bairros-da-zona-sul-de-ribeirao-preto-podem-ficar-sem-agua-nesta-sexta-feira-veja-quais/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "08:16",
-"t": "Acidente na Anchieta causa lentidão no sentido Litoral nesta sexta-feira (13)",
-"p": "Retenção atinge trecho da rodovia e a Interligação Planalto; Anchieta e Imigrantes também têm lentidão rumo a São Paulo",
-"tema": "Transporte",
-"s": "alerta",
-"c": [],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4368552/acidente-na-anchieta-causa-lentidao-no-sentido-litoral-nesta-sexta-feira-13-",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "08:15",
-"t": "Prefeitura mantém demissão de GCM condenado por vender armas na Cracolândia",
-"p": "Agente havia sido demitido em julho deste ano; a condenação é resultado da operação que revelou que esquema criminoso no centro de SP",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/prefeitura-mantem-demissao-de-gcm-condenado-por-vender-armas-na-cracolandia",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "08:13",
-"t": "Carreta tomba na Rodovia Anchieta e provoca 5 km de congestionamento sentido litoral; vítima sai ilesa",
-"p": "Uma carreta Scania T 113 tombou na Rodovia Anchieta (SP-150), na altura do km 43, em Cubatão, na Baixada Santista, na manhã desta sexta-feira (13). O acidente provocou congestionamento de 5 quilômetros no sentido Sul, entre os quilômetros 38 e 43, segundo informações da Agência de Transporte do Estado de São Paulo…",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Cubatão"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/carreta-tomba-na-rodovia-anchieta-e-provoca-5-km-de-congestionamento-sentido-litoral-vitima-sai-ilesa/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "08:11",
-"t": "Ciclovia será construída no fundo do mar com 870 metros de extensão em obra de R$ 6,8 bilhões que terá acesso à BR-101",
-"p": "Uma ciclovia construída debaixo do mar promete mudar a rotina de quem precisa atravessar o canal entre Santos e Guarujá, no litoral de São Paulo. A estrutura terá aproximadamente 870 metros de extensão submersa e permitirá que pedestres e ciclistas façam o trajeto entre as duas cidades sem depender de balsas ou…",
-"tema": "Investimentos",
-"s": "anunciado",
-"c": [
-"São Paulo",
-"Guarujá"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/ciclovia-sera-construida-no-fundo-do-mar-com-870-metros-de-extensao-em-obra-de-r-68-bilhoes-que-tera-acesso-a-br-101/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "08:10",
-"t": "Empresa que presta serviços à Sabesp abre vagas de emprego em Bertioga",
-"p": "Cargos contemplam funções operacionais e área de saúde ocupacional, com candidaturas por e-mail, WhatsApp ou entrega presencial",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Bertioga"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/bertioga/empresa-que-presta-servicos-a-sabesp-abre-vagas-de-emprego-em-bertioga.html",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "08:10",
-"t": "Empresa que presta serviços de saneamento abre vagas de emprego em Bertioga",
-"p": "Cargos contemplam funções operacionais e área de saúde ocupacional, com candidaturas por e-mail, WhatsApp e presencialmente",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Bertioga"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/bertioga/empresa-que-presta-servicos-de-saneamento-abre-vagas-de-emprego-em-bertioga.html",
 "auto": true
 }
 ]
