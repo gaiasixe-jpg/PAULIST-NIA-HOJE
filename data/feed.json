@@ -1,22 +1,27 @@
 {
-"atualizado": "2026-11-28T11:58:08-03:00",
-"novos_nesta_coleta": 15,
+"atualizado": "2026-11-28T12:55:40-03:00",
+"novos_nesta_coleta": 23,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
+"Gazeta de S.Paulo",
 "Diário do Grande ABC",
+"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
+"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
+"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
 "Portal Sorocaba.com",
+"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -29,39 +34,184 @@
 ],
 "fontes_com_erro": [
 {
-"fonte": "Gazeta de S.Paulo",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "O Diário de Mogi",
-"erro": "HTTP Error 415: Unsupported Media Type"
 },
 {
 "fonte": "A Tribuna",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "Diário do Litoral",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Gazeta de Rio Preto",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
-"fonte": "Jornal Ita News",
-"erro": "HTTP Error 415: Unsupported Media Type"
 }
 ],
 "itens": [
+{
+"d": "2026-11-28",
+"h": "12:53",
+"t": "Pai agride filha grávida com sapato de bico de ferro: \"Vulnerabilidade\"",
+"p": "A gestante, que ficou com hematomas pelo corpo, obteve medida protetiva com base na Lei Maria da Penha concedida pela Justiça",
+"tema": "Assistência social",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/pai-agride-filha-gravida-com-sapato-de-bico-de-ferro-vulnerabilidade",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:45",
+"t": "Escola municipal de Rio Preto tem sete tablets e dois celulares furtados",
+"p": "Segundo o registro policial; não havia sinais de arrombamento nem câmeras de monitoramento na unidade",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/escola-municipal-de-rio-preto-tem-sete-tablets-e-dois-celulares-furtados/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:41",
+"t": "Estudantes fazem prova do Enade neste domingo; veja horários",
+"p": "Enade avalia o desempenho de universitários que estão na fase final da graduação e contribui para medir a qualidade do ensino superior no Brasil",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/estudantes-fazem-prova-do-enade-neste-domingo-veja-horarios/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:37",
+"t": "Jovem é agredida e tem celular roubado após cobrança de dívida em Rio Preto",
+"p": "Vítima sofreu fratura, foi socorrida e levada para a Upa Norte",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/jovem-e-agredida-e-tem-celular-roubado-apos-cobranca-de-divida-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:23",
+"t": "Rodovia Mogi-Bertioga tem tráfego normal neste sábado (28)",
+"p": "Fluxo segue normal nos trechos monitorados entre Bertioga e Mogi das Cruzes; chuva atinge a região do litoral e tempo fica nublado na serra",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Mogi das Cruzes",
+"Bertioga"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/rodoviamogibertioga/rodovia-mogi-bertioga-tem-trafego-normal-neste-sabado-28.html",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:20",
+"t": "Homem que projetava as unidades do Burger King resolve abrir um restaurante com mais duas pessoas, tem avanço de 119,6% em três anos e fatura R$ 7,6 milhões",
+"p": "O arquiteto Mario Bueno estava acostumado a trabalhar na projeção de restaurantes, inclusive em diversas unidades do Burger King. Durante esses serviços, ele conheceu Marcelo Guindani, que conta com mais de 30 anos de experiência no setor gastronômico. Em 2023, eles começaram a desenhar o restaurante Rico Parrilla,…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/homem-que-projetava-as-unidades-do-burger-king-resolve-abrir-um-restaurante-com-mais-duas-pessoas-tem-avanco-de-1196-em-tres-anos-e-fatura-r-76-milhoes/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:14",
+"t": "Avenida da orla marítima de Santos será interditada no domingo (29)",
+"p": "Santander Track&Field Run começa às 6h na Ponta da Praia; bloqueios da CET-Santos iniciam às 2h e 19 linhas de ônibus têm mudanças",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/santos/avenida-da-orla-de-santos-sera-interditada-no-domingo-29.html",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:12",
+"t": "Com patrocínio da iniciativa privada, Natal Encantado transforma o Centro de Jundiaí com atrações culturais e solidariedade",
+"p": "Natal Encantado promete transformar o Centro de Jundiaí em um espaço de celebração, com atrações para toda a família - Foto: Prefeitura de Jundiaí Programação gratuita acontece de 1º a 23 de dezembro, com roda-gigante, carrossel, Casa do Papai Noel, apresentações culturais e ações solidárias no Centro da cidade",
+"tema": "Política",
+"s": "anunciado",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/natal-encantado-jundiai-programacao-atracoes-centro-2026/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:11",
+"t": "Decoração de Natal da cidade de São Paulo é alvo de críticas",
+"p": "Quem circula por vias movimentadas de São Paulo, como a Avenida Paulista, o Viaduto do Chá e a Avenida 23 de Maio, encontra postes decorados com painéis ilustrados com velas, presentes, guirlandas e papais noéis. Mas as peças que integram a programação do Natal Iluminado 2026, promovida pela prefeitura, provocaram…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/iluminacao-de-natal-da-cidade-de-sao-paulo-e-alvo-de-criticas",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:06",
+"t": "Falha em semáforos causa lentidão na região central de Ribeirão Preto",
+"p": "Motoristas enfrentam trânsito carregado na avenida Dr. Francisco Junqueira e na rua Amador Bueno; equipes trabalham na substituição dos semáforos",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/falha-em-semaforos-causa-lentidao-na-regiao-central-de-ribeirao-preto/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:00",
+"t": "Em busca de licenciamento ambiental, Aeroporto de Guarujá recebe vistoria da Cetesb",
+"p": "Divulgação/Prefeitura de Guarujá A visita de técnicos da Cetesb integra as etapas de análise técnica que antecedem a decisão sobre a Licença de Operação do Aeroporto de Guarujá.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Guarujá"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/em-busca-de-licenciamento-ambiental-aeroporto-de-guaruja-recebe-vistoria-da-cetesb/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:00",
+"t": "Casa Paraná registra aumento de 53% no acolhimento de mulheres em Santos",
+"p": "Créditos: Arquivo da PMS Unidade oferece moradia e acompanhamento social a mulheres em situação de violência e vulnerabilidade.",
+"tema": "Habitação",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/noticias/casa-parana-registra-aumento-de-53-no-acolhimento-de-mulheres-em-santos/",
+"auto": true
+},
 {
 "d": "2026-11-28",
 "h": "11:45",
@@ -121,6 +271,18 @@
 },
 {
 "d": "2026-11-28",
+"h": "11:28",
+"t": "Aos 75 anos, Magnata das Lavanderias conhece mulher 23 anos mais jovem, muda testamento e deixa herança de R$ 22 milhões que filhas disputam na Justiça",
+"p": "Um encontro casual em um supermercado de Londres, na Inglaterra, deu origem a um relacionamento que terminou em uma disputa judicial valendo R$ 22 milhões. O valor faz parte da herança do empresário Ali Djemal, o Magnata das Lavanderias, que construiu sua fortuna no ramo das lavanderias. Antes de morrer em 2022,…",
+"tema": "Investimentos",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/aos-75-anos-magnata-das-lavanderias-conhece-mulher-23-anos-mais-jovem-muda-testamento-e-deixa-heranca-de-r-22-milhoes-que-filhas-disputam-na-justica/",
+"auto": true
+},
+{
+"d": "2026-11-28",
 "h": "11:17",
 "t": "Dia D contra a dengue tem visitas a imóveis e orientações a moradores de Marília",
 "p": "Ação reúne 77 profissionais de saúde para eliminar focos do mosquito Aedes aegypti e orientar os moradores sobre a prevenção da doença.",
@@ -131,6 +293,32 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/mariliaeregiao/dia-d-contra-a-dengue-tem-visitas-a-imoveis-e-orientacoes-a-moradores-de-marilia/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "11:15",
+"t": "Parque de diversões investe R$ 1,1 bilhão e terá montanha-russa aquática mais rápida do mundo, com lançamentos que dispensam a subida tradicional",
+"p": "Nova montanha-russa aquática chegará a 64 km/h e integra um investimento de R$ 1,1 bilhão no Busch Gardens. Conheça o empreendimento",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/mundo/parque-de-diversoes-investe-r-11-bilhao-e-tera-montanha-russa-aquatica-mais-rapida-do-mundo-com-lancamentos-que-dispensam-a-subida-tradicional/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "11:14",
+"t": "Homem é agredido com garrafada e tem moto levada após discussão em Rio Preto",
+"p": "Polícia Civil não identificou elementos suficientes para caracterizar roubo e instaurará inquérito",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/homem-e-agredido-com-garrafada-e-tem-moto-levada-apos-discussao-em-rio-preto/",
 "auto": true
 },
 {
@@ -199,6 +387,18 @@
 ],
 "src": "Agência Brasil",
 "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "11:00",
+"t": "Aos 16 anos, brasileiro é chamado de “herói” por carregar mais de 250 litros de água toda semana para matar a sede de animais e emociona a internet",
+"p": "Enquanto muitos adolescentes aproveitam o tempo livre para descansar ou se divertir, um estudante brasileiro de apenas 16 anos assumiu uma missão especial: ajudar animais silvestres a enfrentar a seca e o calor intenso. Para isso, o jovem transporta mais de 250 litros de água por semana até bebedouros espalhados em…",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/aos-16-anos-brasileiro-e-chamado-de-heroi-por-carregar-mais-de-250-litros-de-agua-toda-semana-para-matar-a-sede-de-animais-e-emociona-a-internet/",
 "auto": true
 },
 {
@@ -54938,288 +55138,6 @@
 "num": "Nº 118",
 "qd": true,
 "mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Guaraçaí: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 13/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Guaraçaí"
-],
-"src": "Diário Oficial de Guaraçaí",
-"u": "https://data.queridodiario.ok.org.br/3517802/2026-11-13/2b6c145dcf216b61f992581e16bcce8fd2d08a0b.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 13/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Jaboticabal: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 13/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Jaboticabal"
-],
-"src": "Diário Oficial de Jaboticabal",
-"u": "https://data.queridodiario.ok.org.br/3524303/2026-11-13/77a3ce0c120bfd7d06323b8fb2380e9adee7f805.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 13/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Iracemápolis: Altera o decreto 4458/2026 e muda a composição do Conselho Municipal de Assistência Social e da Mesa Diretora do Conselho Municipal de Assistência Social",
-"p": "Decreto nº 4501, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Iracemápolis"
-],
-"src": "Diário Oficial de Iracemápolis",
-"u": "https://data.queridodiario.ok.org.br/3521408/2026-11-13/edd3873fb47f8688723193025f3bf1105e1e59c8.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 4501",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Monte Mor: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 13/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Monte Mor"
-],
-"src": "Diário Oficial de Monte Mor",
-"u": "https://data.queridodiario.ok.org.br/3531803/2026-11-13/cc7072cbed3e12d9ea058ca041b1617b4089eac3.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 13/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Palmital: Dispõe sobre a dedução de materiais da base",
-"p": "Decreto nº 5.424, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Palmital"
-],
-"src": "Diário Oficial de Palmital",
-"u": "https://data.queridodiario.ok.org.br/3535309/2026-11-13/80a9cfd20e955fecb2b41c9aa26683dd47d54194.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 5.424",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Penápolis: Altera a alínea ‘a’ do inciso I do",
-"p": "Decreto nº 8757, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Penápolis"
-],
-"src": "Diário Oficial de Penápolis",
-"u": "https://data.queridodiario.ok.org.br/3537305/2026-11-13/5686e1a4f93a2174c5ff322c47beee98495f4a6e.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 8757",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Salto: Estabelece o Valor Básico Unitário da Face de Quadra do Loteamento Residencial Cata-Vento, nos termos do Art",
-"p": "Decreto nº 418, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Salto"
-],
-"src": "Diário Oficial de Salto",
-"u": "https://data.queridodiario.ok.org.br/3545209/2026-11-13/d4150e023691877098161e471989741dc7d42253.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 418",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Santa Maria da Serra: Dispõe sobre a nova nomeação dos membros titulares e respectivos suplentes do Conselho Municipal de Saúde de Santa Maria da Serra, e dá outras providencias",
-"p": "Decreto nº 3771, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Santa Maria da Serra"
-],
-"src": "Diário Oficial de Santa Maria da Serra",
-"u": "https://data.queridodiario.ok.org.br/3547007/2026-11-13/20b19b6930a889d7ba36a8b84eb0921d7fea7ca1.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 3771",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Santa Maria da Serra: Institui o Comitê Estratégico Municipal da Política de Alfabetização Própria do Município de Santa Maria da Serra/SP",
-"p": "Decreto nº 3776, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Santa Maria da Serra"
-],
-"src": "Diário Oficial de Santa Maria da Serra",
-"u": "https://data.queridodiario.ok.org.br/3547007/2026-11-13/20b19b6930a889d7ba36a8b84eb0921d7fea7ca1.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 3776",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Rio Claro: Altera membros do Decreto Municipal nº",
-"p": "Decreto nº 13.926, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Rio Claro"
-],
-"src": "Diário Oficial de Rio Claro",
-"u": "https://data.queridodiario.ok.org.br/3543907/2026-11-13/26499cb1a3dbc462a3cf7759f5b60e3476613944.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 13.926",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Sebastianópolis do Sul: Dispõe sobre o registro, a execução, a transparência e o controle dos recursos de emendas parlamentares no Município de Sebastianópolis do Sul",
-"p": "Decreto nº 34, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Sebastianópolis do Sul"
-],
-"src": "Diário Oficial de Sebastianópolis do Sul",
-"u": "https://data.queridodiario.ok.org.br/3551306/2026-11-13/be36e6cc117effaef8583764d52aaa39d1d1fcfa.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 34",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Sarutaiá: Dispõe sobre a anulação sem a devida liquidação no prazo que especifica e dá outras providências",
-"p": "Decreto nº 62, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Sarutaiá"
-],
-"src": "Diário Oficial de Sarutaiá",
-"u": "https://data.queridodiario.ok.org.br/3551207/2026-11-13/cb330b08ed7f001aa67db5cb6e60ced7e190a222.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 62",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "São Bernardo do Campo: Dispõe sobre suplementação de dotações orçamentárias",
-"p": "Decreto nº 23.419, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"São Bernardo do Campo"
-],
-"src": "Diário Oficial de São Bernardo do Campo",
-"u": "https://data.queridodiario.ok.org.br/3548708/2026-11-13/02a5c7eacec3f913efa7b485867797f29292bc38.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 23.419",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Valinhos: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 13/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Valinhos"
-],
-"src": "Diário Oficial de Valinhos",
-"u": "https://data.queridodiario.ok.org.br/3556206/2026-11-13/927019fea98fcc207197ff8a589ad2baab6d6e74.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 13/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "06:00",
-"t": "Tremembé: Declara de utilidade pública área urbana sem benfeitorias, para desapropriação, para o fim que especifica.” CLEMENTE",
-"p": "Decreto nº 8.128, publicado no Diário Oficial do município em 13/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Tremembé"
-],
-"src": "Diário Oficial de Tremembé",
-"u": "https://data.queridodiario.ok.org.br/3554805/2026-11-13/696b4d34bbb2f42d0f66c64db032edeb301357e8.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 8.128",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-13",
-"h": "05:03",
-"t": "‘Por Você’: Pérola encurrala Vanessa por golpes no hospital e Lucas recebe ameaça na escola no capítulo de sábado (14)",
-"p": "Neste sábado (14), em Por Você, o talento e a superação tomam conta dos palcos da comunidade. Superando o preconceito e as dúvidas, Ítalo sobe ao tablado e faz sua apresentação na audição da academia Dança em Movimento, arrancando aplausos entusiasmados. Orgulhosos da coragem do menino, Bela, Lucas, Margô e…",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/entretenimento/por-voce-perola-encurrala-vanessa-por-golpes-no-hospital-e-lucas-recebe-ameaca-na-escola-no-capitulo-de-sabado-14/",
-"auto": true
 }
 ]
 }

@@ -3,6 +3,171 @@
 "itens": [
 {
 "d": "2026-11-28",
+"h": "12:53",
+"t": "Pai agride filha grávida com sapato de bico de ferro: \"Vulnerabilidade\"",
+"p": "A gestante, que ficou com hematomas pelo corpo, obteve medida protetiva com base na Lei Maria da Penha concedida pela Justiça",
+"tema": "Assistência social",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/pai-agride-filha-gravida-com-sapato-de-bico-de-ferro-vulnerabilidade",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:45",
+"t": "Escola municipal de Rio Preto tem sete tablets e dois celulares furtados",
+"p": "Segundo o registro policial; não havia sinais de arrombamento nem câmeras de monitoramento na unidade",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/escola-municipal-de-rio-preto-tem-sete-tablets-e-dois-celulares-furtados/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:41",
+"t": "Estudantes fazem prova do Enade neste domingo; veja horários",
+"p": "Enade avalia o desempenho de universitários que estão na fase final da graduação e contribui para medir a qualidade do ensino superior no Brasil",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/estudantes-fazem-prova-do-enade-neste-domingo-veja-horarios/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:37",
+"t": "Jovem é agredida e tem celular roubado após cobrança de dívida em Rio Preto",
+"p": "Vítima sofreu fratura, foi socorrida e levada para a Upa Norte",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/jovem-e-agredida-e-tem-celular-roubado-apos-cobranca-de-divida-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:23",
+"t": "Rodovia Mogi-Bertioga tem tráfego normal neste sábado (28)",
+"p": "Fluxo segue normal nos trechos monitorados entre Bertioga e Mogi das Cruzes; chuva atinge a região do litoral e tempo fica nublado na serra",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Mogi das Cruzes",
+"Bertioga"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/rodoviamogibertioga/rodovia-mogi-bertioga-tem-trafego-normal-neste-sabado-28.html",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:20",
+"t": "Homem que projetava as unidades do Burger King resolve abrir um restaurante com mais duas pessoas, tem avanço de 119,6% em três anos e fatura R$ 7,6 milhões",
+"p": "O arquiteto Mario Bueno estava acostumado a trabalhar na projeção de restaurantes, inclusive em diversas unidades do Burger King. Durante esses serviços, ele conheceu Marcelo Guindani, que conta com mais de 30 anos de experiência no setor gastronômico. Em 2023, eles começaram a desenhar o restaurante Rico Parrilla,…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/homem-que-projetava-as-unidades-do-burger-king-resolve-abrir-um-restaurante-com-mais-duas-pessoas-tem-avanco-de-1196-em-tres-anos-e-fatura-r-76-milhoes/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:14",
+"t": "Avenida da orla marítima de Santos será interditada no domingo (29)",
+"p": "Santander Track&Field Run começa às 6h na Ponta da Praia; bloqueios da CET-Santos iniciam às 2h e 19 linhas de ônibus têm mudanças",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/santos/avenida-da-orla-de-santos-sera-interditada-no-domingo-29.html",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:12",
+"t": "Com patrocínio da iniciativa privada, Natal Encantado transforma o Centro de Jundiaí com atrações culturais e solidariedade",
+"p": "Natal Encantado promete transformar o Centro de Jundiaí em um espaço de celebração, com atrações para toda a família - Foto: Prefeitura de Jundiaí Programação gratuita acontece de 1º a 23 de dezembro, com roda-gigante, carrossel, Casa do Papai Noel, apresentações culturais e ações solidárias no Centro da cidade",
+"tema": "Política",
+"s": "anunciado",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/natal-encantado-jundiai-programacao-atracoes-centro-2026/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:11",
+"t": "Decoração de Natal da cidade de São Paulo é alvo de críticas",
+"p": "Quem circula por vias movimentadas de São Paulo, como a Avenida Paulista, o Viaduto do Chá e a Avenida 23 de Maio, encontra postes decorados com painéis ilustrados com velas, presentes, guirlandas e papais noéis. Mas as peças que integram a programação do Natal Iluminado 2026, promovida pela prefeitura, provocaram…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/iluminacao-de-natal-da-cidade-de-sao-paulo-e-alvo-de-criticas",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:06",
+"t": "Falha em semáforos causa lentidão na região central de Ribeirão Preto",
+"p": "Motoristas enfrentam trânsito carregado na avenida Dr. Francisco Junqueira e na rua Amador Bueno; equipes trabalham na substituição dos semáforos",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/falha-em-semaforos-causa-lentidao-na-regiao-central-de-ribeirao-preto/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:00",
+"t": "Em busca de licenciamento ambiental, Aeroporto de Guarujá recebe vistoria da Cetesb",
+"p": "Divulgação/Prefeitura de Guarujá A visita de técnicos da Cetesb integra as etapas de análise técnica que antecedem a decisão sobre a Licença de Operação do Aeroporto de Guarujá.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Guarujá"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/em-busca-de-licenciamento-ambiental-aeroporto-de-guaruja-recebe-vistoria-da-cetesb/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "12:00",
+"t": "Casa Paraná registra aumento de 53% no acolhimento de mulheres em Santos",
+"p": "Créditos: Arquivo da PMS Unidade oferece moradia e acompanhamento social a mulheres em situação de violência e vulnerabilidade.",
+"tema": "Habitação",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/noticias/casa-parana-registra-aumento-de-53-no-acolhimento-de-mulheres-em-santos/",
+"auto": true
+},
+{
+"d": "2026-11-28",
 "h": "11:45",
 "t": "Sob presidência de Martinelli, prefeitos da RMJ formalizam agenda de reivindicações com deputados eleitos",
 "p": "Encontro de prefeitos da Região Metropolitana de Jundiaí - Foto: Divulgação Ofício datado de 9 de novembro e assinado pelos sete prefeitos da Região Metropolitana de Jundiaí convida parlamentares para reunião estratégica em janeiro de 2027",
@@ -60,6 +225,18 @@
 },
 {
 "d": "2026-11-28",
+"h": "11:28",
+"t": "Aos 75 anos, Magnata das Lavanderias conhece mulher 23 anos mais jovem, muda testamento e deixa herança de R$ 22 milhões que filhas disputam na Justiça",
+"p": "Um encontro casual em um supermercado de Londres, na Inglaterra, deu origem a um relacionamento que terminou em uma disputa judicial valendo R$ 22 milhões. O valor faz parte da herança do empresário Ali Djemal, o Magnata das Lavanderias, que construiu sua fortuna no ramo das lavanderias. Antes de morrer em 2022,…",
+"tema": "Investimentos",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/aos-75-anos-magnata-das-lavanderias-conhece-mulher-23-anos-mais-jovem-muda-testamento-e-deixa-heranca-de-r-22-milhoes-que-filhas-disputam-na-justica/",
+"auto": true
+},
+{
+"d": "2026-11-28",
 "h": "11:17",
 "t": "Dia D contra a dengue tem visitas a imóveis e orientações a moradores de Marília",
 "p": "Ação reúne 77 profissionais de saúde para eliminar focos do mosquito Aedes aegypti e orientar os moradores sobre a prevenção da doença.",
@@ -70,6 +247,32 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/mariliaeregiao/dia-d-contra-a-dengue-tem-visitas-a-imoveis-e-orientacoes-a-moradores-de-marilia/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "11:15",
+"t": "Parque de diversões investe R$ 1,1 bilhão e terá montanha-russa aquática mais rápida do mundo, com lançamentos que dispensam a subida tradicional",
+"p": "Nova montanha-russa aquática chegará a 64 km/h e integra um investimento de R$ 1,1 bilhão no Busch Gardens. Conheça o empreendimento",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/mundo/parque-de-diversoes-investe-r-11-bilhao-e-tera-montanha-russa-aquatica-mais-rapida-do-mundo-com-lancamentos-que-dispensam-a-subida-tradicional/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "11:14",
+"t": "Homem é agredido com garrafada e tem moto levada após discussão em Rio Preto",
+"p": "Polícia Civil não identificou elementos suficientes para caracterizar roubo e instaurará inquérito",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/homem-e-agredido-com-garrafada-e-tem-moto-levada-apos-discussao-em-rio-preto/",
 "auto": true
 },
 {
@@ -138,6 +341,18 @@
 ],
 "src": "Agência Brasil",
 "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "11:00",
+"t": "Aos 16 anos, brasileiro é chamado de “herói” por carregar mais de 250 litros de água toda semana para matar a sede de animais e emociona a internet",
+"p": "Enquanto muitos adolescentes aproveitam o tempo livre para descansar ou se divertir, um estudante brasileiro de apenas 16 anos assumiu uma missão especial: ajudar animais silvestres a enfrentar a seca e o calor intenso. Para isso, o jovem transporta mais de 250 litros de água por semana até bebedouros espalhados em…",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/aos-16-anos-brasileiro-e-chamado-de-heroi-por-carregar-mais-de-250-litros-de-agua-toda-semana-para-matar-a-sede-de-animais-e-emociona-a-internet/",
 "auto": true
 },
 {
