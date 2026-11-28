@@ -3,6 +3,112 @@
 "itens": [
 {
 "d": "2026-11-28",
+"h": "16:45",
+"t": "Quem era o PM que morreu e teve a arma furtada em acidente na Santos Dumont",
+"p": "Motorista responsável pela batida fugiu sem prestar socorro; acidente aconteceu no começo da madrugada deste sábado (28) no km 76 da rodovia",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/quem-era-o-pm-que-morreu-e-teve-a-arma-furtada-em-acidente-na-santos-dumont/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "16:41",
+"t": "Louveira inicia campanha 21 Dias de Ativismo com reflexão e diálogo sobre a violência contra a mulher",
+"p": "Foto: Prefeitura de Louveira Campanha segue até 9 de dezembro com rodas de conversa, exibição de curta-metragem e blitze educativas para conscientizar sobre a violência contra mulheres",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Louveira"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/louveira/21-dias-ativismo-fim-violencia-contra-mulher-louveira/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "16:31",
+"t": "Escorpião e animais peçonhentos: Campinas registra 898 acidentes; veja como prevenir e procurar ajuda",
+"p": "Período de chuvas favorece o aparecimento de animais peçonhentos; CIATox da Unicamp já realizou 1.437 atendimentos neste ano",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/escorpiao-e-animais-peconhentos-campinas-registra-898-acidentes-veja-como-prevenir-e-procurar-ajuda/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "16:26",
+"t": "Unidades de Saúde reforçam campanha do Novembro Azul com orientações e exames em Campo Limpo Paulista",
+"p": "Foto: Prefeitura de Campo Limpo Paulista Equipes vestiram azul, entregaram materiais informativos sobre a prevenção ao câncer de próstata e mantêm atendimento nas UBS até as 18h para coleta de PSA e testes rápidos",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Campo Limpo Paulista"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/novembro-azul-campo-limpo-paulista-orientacoes-exames-ubs/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "16:20",
+"t": "\"Necessidade geográfica\" fez David largar o PCC e se vincular ao CV no Rio",
+"p": "Segundo a Polícia Civil do Espírito Santo, a troca de vínculos de David com as facções ocorreu porque o PCC não teria presença no Rio",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/necessidade-geografica-fez-david-largar-o-pcc-e-se-vincular-ao-cv-no-rio",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "16:17",
+"t": "Excesso de veículos gera lentidão nos dois sentidos da rodovia Anchieta neste sábado (28)",
+"p": "Motoristas que trafegam pela Anchieta encontram dois pontos de lentidão sentido litoral e um ponto com tráfego intenso no sentido São Paulo",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/sistema-anchieta-imigrantes/excesso-de-veiculos-gera-lentidao-nos-dois-sentidos-da-rodovia-anchieta-neste-sabado-28.html",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "16:11",
+"t": "Prefeitura de Itupeva realiza audiência pública sobre alterações nas leis urbanísticas no dia 2 de dezembro",
+"p": "Foto: Prefeitura de Itupeva Encontro será realizado às 10h, no auditório do Paço Municipal, aberto à participação da população",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Itupeva"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/itupeva/audiencia-publica-alteracoes-leis-urbanisticas-itupeva/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "16:00",
+"t": "Mega da Virada pode distribuir prêmio de mais de R$ 1 bilhão entre apostas que acertarem apenas 4 ou 5 dezenas graças a uma regra especial da Caixa",
+"p": "A Mega da Virada pode transformar um apostador em milionário mesmo que ninguém acerte as seis dezenas. Isso porque o concurso especial da Caixa Econômica Federal não acumula. Se não houver ganhadores na faixa principal, o prêmio destinado à sena será transferido para quem acertar cinco números. A regra chama…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/mega-da-virada-pode-distribuir-premio-de-mais-de-r-1-bilhao-entre-apostas-que-acertarem-apenas-4-ou-5-dezenas-gracas-a-uma-regra-especial-da-caixa/",
+"auto": true
+},
+{
+"d": "2026-11-28",
 "h": "15:56",
 "t": "Espaço Jundiaí Empreendedora recebe mutirões de emprego com mais de 600 vagas",
 "p": "Foto: Prefeitura de Jundiaí Mutirões serão realizados de 30 de novembro a 4 de dezembro, no Maxi Shopping, com oportunidades em cinco empresas e seleções para diferentes áreas",
@@ -13,6 +119,44 @@
 ],
 "src": "Tribuna de Jundiaí",
 "u": "https://tribunadejundiai.com.br/cidades/jundiai/mutiroes-emprego-jundiai-mais-de-600-vagas/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "15:53",
+"t": "Rodovia Padre Manoel da Nóbrega registra tráfego normal na tarde deste sábado (28)",
+"p": "Motoristas encontram trânsito livre nos dois sentidos da SP-055, nos trechos administrados pela Ecovias e pela Concessionária Novo Litoral",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/rodovia-padre-manoel-da-nobrega-registra-trafego-normal-na-tarde-deste-sabado-28.html",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "15:50",
+"t": "Rodovia Presidente Dutra registra tráfego normal neste sábado (28)",
+"p": "Motoristas encontram trânsito livre no trecho consultado entre Seropédica, no Rio de Janeiro, e São Paulo, conforme atualização das 15h30",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/br-116-dutra/rodovia-presidente-dutra-registra-trafego-normal-neste-sabado-28.html",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "15:40",
+"t": "Polícia Militar prende dois homens e apreende 1.328 porções de drogas em Mauá",
+"p": "Ação da Força Tática, com apoio da Rocam, ocorreu na Vila Assis Brasil, na noite de sexta-feira (27); foram apreendidas porções de cocaína, maconha e crack",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Mauá"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371289/policia-militar-prende-dois-homens-e-apreende-1-328-porcoes-de-drogas-em-maua",
 "auto": true
 },
 {
@@ -238,6 +382,20 @@
 ],
 "src": "Diário do Grande ABC",
 "u": "https://www.dgabc.com.br/Noticia/4371283/policia-militar-recupera-moto-e-apreende-3-adolescentes-em-diadema",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "13:57",
+"t": "Polícia Militar recupera moto e apreende três adolescentes em Diadema",
+"p": "O caso foi encaminhado para o 3º Distrito Policial de Diadema para o registro da ocorrência",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Diadema"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371283/policia-militar-recupera-moto-e-apreende-tres-adolescentes-em-diadema",
 "auto": true
 },
 {
