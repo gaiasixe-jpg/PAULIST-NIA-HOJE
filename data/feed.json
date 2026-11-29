@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-11-29T06:59:11-03:00",
-"novos_nesta_coleta": 9,
+"atualizado": "2026-11-29T07:58:46-03:00",
+"novos_nesta_coleta": 10,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -29,7 +29,6 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
@@ -44,9 +43,56 @@
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Diário Oficial (via Alesp)",
+"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "07:21",
+"t": "Entre aplausos e cobranças: a corajosa missão de ser síndico",
+"p": "No Dia do Síndico, o especialista Márcio Spimpolo aborda os desafios da função, a aplicação das regras e a importância de respeitar os limites pessoais do gestor condominial",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/colunistas-ribeirao-preto/entre-aplausos-cobrancas-a-corajosa-missao-de-ser-sindico/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "07:03",
+"t": "Presidência da Câmara de Ribeirão Preto será definida nesta segunda (30); saiba como está a disputa",
+"p": "Disputa pelo comando da Câmara em 2027 reúne Daniel Gobbi e Franco Ferro, ambos do PP; sessão ocorre na Sala de Comissões a partir das 18h30",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/politica/nevio-archibald/camara-de-ribeirao-preto-escolhe-novo-presidente-nesta-segunda-feira-30/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "06:54",
+"t": "A velha Vila. Da Escola Ítalo Setti. Dos empresários... ...autonomistas. Das irmãs São José. E dos descendentes... ...destes homens de terno.",
+"p": "Este finalzinho de setembro conduz ao período de 1944 em que a cidade de São Bernardo juntou forças para recuperar o que perdera cinco anos antes para Santo André",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Santo André",
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371026/a-velha-vila-da-escola-italo-setti-dos-empresarios-autonomistas-das-irmas-sao-jose-e-dos-descendentes-destes-homens-de-terno-",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "06:52",
@@ -55070,47 +55116,6 @@
 ],
 "src": "Prefeitura de Sorocaba",
 "u": "https://noticias.sorocaba.sp.gov.br/poupatempo-do-empreendedor-de-sorocaba-amplia-atendimento-para-orientacao-sobre-perdao-de-dividas-aos-meis/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:49",
-"t": "Precisa de atendimento? Jundiaí reúne mais de 40 serviços em um só lugar neste sábado (14)",
-"p": "Foto: Prefeitura de Jundiaí Prefeitura na Área chega ao Jardim Santa Gertrudes neste sábado (14), com mais de 40 serviços gratuitos de saúde, emprego e cidadania.",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Santa Gertrudes",
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/prefeitura-na-area-jundiai-servicos-gratuitos/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:47",
-"t": "Ana Maria Braga: “Não fique emprestando guarda-chuva pra quem só lembra de você quando chove.”",
-"p": "A generosidade é uma das virtudes mais nobres do espírito humano, mas, quando desprovida de discernimento, transforma-se rapidamente numa passarela para o abuso e a exploração. Todos nós já cruzamos com aquele tipo de conhecido ou “amigo” que desaparece durante as estações ensolaradas da nossa vida, ignorando…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/entretenimento/ana-maria-braga-nao-fique-emprestando-guarda-chuva-pra-quem-so-lembra-de-voce-quando-chove/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:45",
-"t": "Guarujá recebe shows de humor e peça infantil neste fim de semana; veja a programação",
-"p": "Teatro Procópio Ferreira terá apresentações de Welson Nunes, Afonso Padilha e montagem inspirada em Alice no País das Maravilhas",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Guarujá"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/guaruja/guaruja-recebe-shows-de-humor-e-peca-infantil-neste-fim-de-semana-veja-a-programacao.html",
 "auto": true
 }
 ]
