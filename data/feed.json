@@ -1,12 +1,11 @@
 {
-"atualizado": "2026-11-29T16:01:35-03:00",
-"novos_nesta_coleta": 15,
+"atualizado": "2026-11-29T17:01:38-03:00",
+"novos_nesta_coleta": 16,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
 "Gazeta de S.Paulo",
 "Diário do Grande ABC",
-"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
 "Diário do Litoral",
@@ -14,14 +13,12 @@
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
-"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
 "Portal Sorocaba.com",
-"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -38,15 +35,137 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "O Diário de Mogi",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
 "fonte": "A Tribuna",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Gazeta de Rio Preto",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
+"fonte": "Jornal Ita News",
+"erro": "HTTP Error 415: Unsupported Media Type"
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "16:38",
+"t": "Homem invade casa, quebra tornozelo e ameaça ex-mulher com faca",
+"p": "Vítima de 42 anos já havia registrado 15 boletins de ocorrência contra o ex-companheiro; homem foi desarmado pela Polícia Militar",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/homem-invade-casa-quebra-tornozelo-e-ameaca-ex-mulher-com-faca/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:32",
+"t": "Homem é preso após ameaçar companheira com arma de mentira em Guarulhos",
+"p": "Caso foi registrado como violência psicológica, com base na Lei Maria da Penha. Homem seguiu à disposição da Justiça",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Guarulhos"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/homem-e-preso-apos-ameacar-companheira-com-arma-de-mentira-em-guarulhos",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:22",
+"t": "Mulher morre em UPA de Mauá após ser esfaqueada por prima de 11 anos",
+"p": "Caso ocorreu na sexta-feira (27) no Jardim Santo André, na Zona Leste da Capital",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santo André",
+"Mauá"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371412/mulher-morre-em-upa-de-maua-apos-ser-esfaqueada-por-prima-de-11-anos",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:18",
+"t": "Quer fugir das praias lotadas no verão? Cubatão guarda cachoeira de águas cristalinas em meio à Mata Atlântica",
+"p": "Queda d'água com coloração azul-esverdeada resulta da pureza da água, do fundo arenoso e do reflexo do sol sobre as rochas",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Cubatão"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/turismo/quer-fugir-das-praias-lotadas-no-verao-cubatao-guarda-cachoeira-de-aguas-cristalinas-em-meio-a-mata-atlantica.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:15",
+"t": "Homem é preso após esfaquear mulher grávida de 7 meses em São Paulo",
+"p": "Segundo a Polícia Militar (PM), a vítima foi socorrida e levada a um pronto-socorro. O caso ocorreu em Pedreira, no interior",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo",
+"Pedreira"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/homem-e-preso-apos-esfaquear-mulher-gravida-de-7-meses-em-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:15",
+"t": "Para abrir estacionamento de supermercado, área da Represa Billings perdeu mata ciliar, teve córrego canalizado e ganhou camada de asfalto",
+"p": "Onde deveria existir vegetação protegendo um curso d’água, foi construído um estacionamento de supermercado. Para ocupar o terreno, uma área protegida da Represa Billings, na Grande São Paulo, passou por uma série de intervenções ambientais. As alterações atingiram uma Área de Preservação Permanente (APP) e foram…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/para-abrir-estacionamento-de-supermercado-area-da-represa-billings-perdeu-mata-ciliar-teve-corrego-canalizado-e-ganhou-camada-de-asfalto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:12",
+"t": "Rodovia Presidente Dutra terá três bloqueios na Serra das Araras nesta semana",
+"p": "Bloqueios para detonação de rochas ocorrerão no sentido São Paulo na primeira semana de dezembro; pista sentido Rio de Janeiro seguirá liberada",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Araras"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/br-116-dutra/rodovia-presidente-dutra-tera-tres-bloqueios-na-serra-das-araras-nesta-semana.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:07",
+"t": "Rodovia Presidente Dutra registra tráfego normal neste domingo (29)",
+"p": "Motoristas encontram trânsito livre no trecho consultado entre Seropédica, no Rio de Janeiro, e São Paulo, conforme atualização das 16h",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/br-116-dutra/rodovia-presidente-dutra-registra-trafego-normal-neste-domingo-29.html",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "15:37",
@@ -57,6 +176,18 @@
 "c": [],
 "src": "Costa Norte",
 "u": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/rodovia-padre-manoel-da-nobrega-registra-trafego-normal-na-tarde-deste-domingo-29.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:35",
+"t": "Temporais colocam SP em alerta até terça-feira e Defesa Civil indica áreas com risco de enchentes, rajadas de vento e queda de granizo",
+"p": "A Defesa Civil do Estado de São Paulo emitiu um alerta para a ocorrência de temporais entre domingo (29/11) e terça-feira (1º). A previsão indica chuva de moderada a forte intensidade em diferentes regiões paulistas. O aviso também chama a atenção para a possibilidade de descargas elétricas, rajadas de vento e…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/temporais-colocam-sp-em-alerta-ate-terca-feira-e-defesa-civil-indica-areas-com-risco-de-enchentes-rajadas-de-vento-e-queda-de-granizo/",
 "auto": true
 },
 {
@@ -55078,128 +55209,6 @@
 "c": [],
 "src": "Gazeta de S.Paulo",
 "u": "https://www.gazetasp.com.br/estilo-de-vida/apos-viver-6-anos-nas-ruas-de-brasilia-homem-de-62-anos-volta-a-estudar-conclui-ensino-fundamental-e-tenta-vaga-em-psicologia-na-unb/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:19",
-"t": "Pastor Valdiclei, gestor do salva-vidas, será homenageado pela Câmara Municipal de Itapeva",
-"p": "Por Raquel Amorin Nesta sexta-feira, 13 de novembro, a Câmara Municipal de Itapeva realizará uma sessão solene para homenagear Valdiclei Aparecido Zacarias Silveira, carinhosamente conhecido como Pastor Val, fundador e gestor do Grupo Salva-Vidas, com a entrega da Comenda Antônio Furquim Pedroso da Ordem e do…",
-"tema": "Política",
-"s": "entregue",
-"c": [
-"Itapeva"
-],
-"src": "Jornal Ita News",
-"u": "https://jornalitanews.com.br/pastor-valdiclei/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:16",
-"t": "Método Terapêutico Capilar aposta em tecnologia e tratamentos sem medicação",
-"p": "Sob a direção da especialista Isabela Barbosa Macedo, espaço oferece atendimento individualizado com foco no equilíbrio do couro cabeludo e na saúde dos fios",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/metodo-terapeutico-capilar-aposta-em-tecnologia-e-tratamentos-sem-medicacao/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:16",
-"t": "Semob promove ação educativa em memória às vítimas de acidentes de trânsito",
-"p": "Placas com infrações de trânsito dispostas em lápides, em meio a um cenário simulando um cemitério, chamaram a atenção de quem passou pelo cruzamento das Avenidas Ipanema e Itavuvu, na Zona Norte, nesta sexta-feira (13). A Prefeitura de Sorocaba, por meio da Secretaria de Mobilidade (Semob), promoveu esta ação…",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/semob-promove-acao-educativa-em-memoria-as-vitimas-de-acidentes-de-transito/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:14",
-"t": "Prefeitura de Sorocaba recebe inscrições para o programa Educação Ambiental nas Escolas",
-"p": "A Prefeitura de Sorocaba, por meio da Secretaria do Meio Ambiente, Proteção e Bem-Estar Animal (Sema), está com inscrições abertas para o programa Educação Ambiental nas Escolas, destinado aos alunos do Ensino Fundamental I da rede municipal, com atividades previstas para o primeiro semestre de 2027. O objetivo da…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-recebe-inscricoes-para-o-programa-educacao-ambiental-nas-escolas/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:13",
-"t": "Audiência é adiada após Justiça não localizar mulher ré por morte de marido",
-"p": "Defesa de Elimara de Carvalho aponta “erro do cartório” ao afirmar que mandados de intimação estão sendo enviados a diferentes endereços",
-"tema": "Geral",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/audiencia-e-adiada-apos-justica-nao-localizar-mulher-re-por-morte-de-marido",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:09",
-"t": "Tradição que atravessa fronteiras: Festa da Uva de Jundiaí atraiu visitantes de 34 países em 2026",
-"p": "Foto: Prefeitura de Jundiaí Com turistas de 34 países e hotéis que registraram até 100% de ocupação, festa se prepara para movimentar novamente o turismo em Jundiaí",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/festa-da-uva-jundiai-2027-turistas-34-paises/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:03",
-"t": "SP tem transporte gratuito para 70 mil estudantes no 2º dia do Enem",
-"p": "A Secretaria da Educação do Estado de São Paulo (Seduc-SP) volta a oferecer, neste domingo (15), transporte gratuito a cerca de 70 mil alunos da rede estadual inscritos no Exame Nacional do Ensino Médio (Enem). Para o deslocamento dos candidatos no segundo e último dia de prova, serão mobilizados aproximadamente…",
-"tema": "Educação",
-"s": "fato",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/sp-tem-transporte-gratuito-para-70-mil-estudantes-no-2o-dia-do-enem/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:03",
-"t": "Inmet emite alerta de tempestade para região durante o fim de semana",
-"p": "O Instituto Nacional de Meteorologia (Inmet) emitiu nesta sexta-feira (13) um alerta amarelo, de perigo potencial, para tempestades em Rio Preto e municípios da região. O aviso prevê chuva intensa, rajadas de vento de até 60 km/h e possibilidade de queda de granizo, com maior atenção para o domingo (15). Antes da…",
-"tema": "Meio ambiente",
-"s": "anunciado",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/inmet-emite-alerta-de-tempestade-para-regiao-durante-o-fim-de-semana/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:03",
-"t": "Sorocaba recebe selo bronze do Programa de Boas Práticas em HIV/Aids",
-"p": "Fotos: SES Sorocaba recebeu o selo bronze do Programa de Boas Práticas em HIV/Aids, nesta quarta-feira (11). A coordenadoria do Programa Municipal IST AIDS e Hepatites Virais, ligado à Secretaria da Saúde (SES), da Prefeitura de Sorocaba esteve presente no Hotel Nacional Inn Jaraguá, no bairro da Consolação, na…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/sorocaba-recebe-selo-bronze-do-programa-de-boas-praticas-em-hiv-aids/",
 "auto": true
 }
 ]

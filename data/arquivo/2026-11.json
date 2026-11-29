@@ -3,6 +3,116 @@
 "itens": [
 {
 "d": "2026-11-29",
+"h": "16:38",
+"t": "Homem invade casa, quebra tornozelo e ameaça ex-mulher com faca",
+"p": "Vítima de 42 anos já havia registrado 15 boletins de ocorrência contra o ex-companheiro; homem foi desarmado pela Polícia Militar",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/homem-invade-casa-quebra-tornozelo-e-ameaca-ex-mulher-com-faca/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:32",
+"t": "Homem é preso após ameaçar companheira com arma de mentira em Guarulhos",
+"p": "Caso foi registrado como violência psicológica, com base na Lei Maria da Penha. Homem seguiu à disposição da Justiça",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Guarulhos"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/homem-e-preso-apos-ameacar-companheira-com-arma-de-mentira-em-guarulhos",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:22",
+"t": "Mulher morre em UPA de Mauá após ser esfaqueada por prima de 11 anos",
+"p": "Caso ocorreu na sexta-feira (27) no Jardim Santo André, na Zona Leste da Capital",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santo André",
+"Mauá"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371412/mulher-morre-em-upa-de-maua-apos-ser-esfaqueada-por-prima-de-11-anos",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:18",
+"t": "Quer fugir das praias lotadas no verão? Cubatão guarda cachoeira de águas cristalinas em meio à Mata Atlântica",
+"p": "Queda d'água com coloração azul-esverdeada resulta da pureza da água, do fundo arenoso e do reflexo do sol sobre as rochas",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Cubatão"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/turismo/quer-fugir-das-praias-lotadas-no-verao-cubatao-guarda-cachoeira-de-aguas-cristalinas-em-meio-a-mata-atlantica.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:15",
+"t": "Homem é preso após esfaquear mulher grávida de 7 meses em São Paulo",
+"p": "Segundo a Polícia Militar (PM), a vítima foi socorrida e levada a um pronto-socorro. O caso ocorreu em Pedreira, no interior",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo",
+"Pedreira"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/homem-e-preso-apos-esfaquear-mulher-gravida-de-7-meses-em-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:15",
+"t": "Para abrir estacionamento de supermercado, área da Represa Billings perdeu mata ciliar, teve córrego canalizado e ganhou camada de asfalto",
+"p": "Onde deveria existir vegetação protegendo um curso d’água, foi construído um estacionamento de supermercado. Para ocupar o terreno, uma área protegida da Represa Billings, na Grande São Paulo, passou por uma série de intervenções ambientais. As alterações atingiram uma Área de Preservação Permanente (APP) e foram…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/para-abrir-estacionamento-de-supermercado-area-da-represa-billings-perdeu-mata-ciliar-teve-corrego-canalizado-e-ganhou-camada-de-asfalto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:12",
+"t": "Rodovia Presidente Dutra terá três bloqueios na Serra das Araras nesta semana",
+"p": "Bloqueios para detonação de rochas ocorrerão no sentido São Paulo na primeira semana de dezembro; pista sentido Rio de Janeiro seguirá liberada",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Araras"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/br-116-dutra/rodovia-presidente-dutra-tera-tres-bloqueios-na-serra-das-araras-nesta-semana.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:07",
+"t": "Rodovia Presidente Dutra registra tráfego normal neste domingo (29)",
+"p": "Motoristas encontram trânsito livre no trecho consultado entre Seropédica, no Rio de Janeiro, e São Paulo, conforme atualização das 16h",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/br-116-dutra/rodovia-presidente-dutra-registra-trafego-normal-neste-domingo-29.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
 "h": "15:37",
 "t": "Rodovia Padre Manoel da Nóbrega registra tráfego normal na tarde deste domingo (29)",
 "p": "Motoristas encontram trânsito livre nos dois sentidos da SP-055, nos trechos administrados pela Ecovias e pela Concessionária Novo Litoral",
@@ -11,6 +121,18 @@
 "c": [],
 "src": "Costa Norte",
 "u": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/rodovia-padre-manoel-da-nobrega-registra-trafego-normal-na-tarde-deste-domingo-29.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:35",
+"t": "Temporais colocam SP em alerta até terça-feira e Defesa Civil indica áreas com risco de enchentes, rajadas de vento e queda de granizo",
+"p": "A Defesa Civil do Estado de São Paulo emitiu um alerta para a ocorrência de temporais entre domingo (29/11) e terça-feira (1º). A previsão indica chuva de moderada a forte intensidade em diferentes regiões paulistas. O aviso também chama a atenção para a possibilidade de descargas elétricas, rajadas de vento e…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/temporais-colocam-sp-em-alerta-ate-terca-feira-e-defesa-civil-indica-areas-com-risco-de-enchentes-rajadas-de-vento-e-queda-de-granizo/",
 "auto": true
 },
 {
