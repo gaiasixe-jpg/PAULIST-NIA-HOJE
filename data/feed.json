@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-11-29T13:57:04-03:00",
+"atualizado": "2026-11-29T14:54:14-03:00",
 "novos_nesta_coleta": 19,
 "fontes_ok": [
 "Agência Brasil",
@@ -29,7 +29,8 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diários Oficiais municipais (Querido Diário)"
+"Diário Oficial (via Alesp)",
+"Diários Oficiais municipais (Querido Diário, 82 cidades com edição recente)"
 ],
 "fontes_com_erro": [
 {
@@ -43,13 +44,174 @@
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Diário Oficial (via Alesp)",
-"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "14:43",
+"t": "Polícia apreende celular e arma de airsoft após ameaça de massacre a escola",
+"p": "Mensagens em grupos de estudantes levaram a denúncia de possível ameaça de ataque a tiros em escola estadual de Miracatu (SP)",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Miracatu"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/policia-apreende-celular-e-arma-de-airsoft-apos-ameaca-de-massacre-a-escola",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:36",
+"t": "Motorista embriagado bate na traseira de moto da GCM e fere agente na Avenida Philadelpho, em Rio Preto",
+"p": "Um guarda civil municipal de 41 anos ficou ferido após a motocicleta oficial da corporação ser atingida na traseira por um carro na noite deste sábado (28), na Avenida Philadelpho Manoel Gouveia Neto, em São José do Rio Preto. O condutor do automóvel, um montador de 46 anos, realizou o teste do bafômetro, que…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/motorista-embriagado-bate-na-traseira-de-moto-da-gcm-e-fere-agente-na-avenida-philadelpho-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:36",
+"t": "Prestador de serviços pega notebook de comércio e exige R$ 500 para devolver equipamento em Rio Preto",
+"p": "Um comerciante de 31 anos registrou um boletim de ocorrência por ameaça após um prestador de serviços retirar um notebook de sua empresa de delivery de comida japonesa e exigir R$ 500 para devolvê-lo, na manhã deste sábado (28), no bairro Parque Industrial, em São José do Rio Preto. O equipamento é avaliado em…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/prestador-de-servicos-pega-notebook-de-comercio-e-exige-r-500-para-devolver-equipamento-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:23",
+"t": "Sorteio especial da Quina premia duas apostas e entrega quase R$ 40 milhões para cada um dos bilhetes vencedores; veja os números",
+"p": "O concurso 7173 da Quina, realizado neste domingo (29), premiou duas apostas com quase R$ 40 milhões cada. O sorteio especial Quina Friday, criado em referência à Black Friday, distribuiu um prêmio total de R$ 79.284.066,58, que não acumulava. As dezenas sorteadas foram 01, 20, 54, 63 e 48. Os dois bilhetes…",
+"tema": "Investimentos",
+"s": "entregue",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/economia/sorteio-especial-da-quina-premia-duas-apostas-e-entrega-quase-r-40-milhoes-para-cada-um-dos-bilhetes-vencedores-veja-os-numeros/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:19",
+"t": "Goleiro defende dois pênaltis e vira herói do primeiro título do Jandaia no Amadorzão de Ribeirão Preto",
+"p": "Goleiro Wendel defendeu duas cobranças na disputa contra o Grêmio Avelino e foi decisivo na conquista inédita do Jandaia",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/esportes/goleiro-defende-dois-penaltis-e-vira-heroi-do-primeiro-titulo-do-jandaia-no-amadorzao-de-ribeirao-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:16",
+"t": "Morre Alvino Batista, conhecido como Sombra do Programa do Ratinho, aos 69 anos",
+"p": "Foto: Reprodução/ Instagram @oratinho Radialista trabalhou por mais de duas décadas ao lado de Carlos Massa, narrando notícias e anunciando convidados sem aparecer diante das câmeras; apresentador lamentou a morte nas redes sociais",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/noticias/morre-alvino-batista-sombra-programa-ratinho-69-anos/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:13",
+"t": "GCM fica ferido após motorista embriagado bater em moto em Rio Preto",
+"p": "Um guarda civil municipal de 41 anos ficou ferido após a motocicleta oficial em que estava ser atingida na traseira por um carro na noite de sábado (28/11), na Avenida Philadelpho Manoel Gouveia Neto, em Rio Preto. O motorista do automóvel, um montador de 46 anos, foi submetido ao teste do bafômetro, que apontou…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/gcm-fica-ferido-apos-motorista-embriagado-bater-em-moto-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:13",
+"t": "Comerciante paga R$ 500 para recuperar notebook em Rio Preto",
+"p": "Um comerciante de 31 anos registrou uma ocorrência de ameaça após um prestador de serviços retirar um notebook de seu estabelecimento e exigir R$ 500 para devolver o equipamento, em Rio Preto. O caso aconteceu na manhã de sábado (28/11), em uma empresa de delivery de comida japonesa, no Parque Industrial. De acordo…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/comerciante-paga-r-500-para-recuperar-notebook-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:13",
+"t": "Motorista de caminhão-pipa é agredido durante serviço de limpeza em Rio Preto",
+"p": "Um motorista de caminhão-pipa, de 37 anos, procurou a Polícia Civil após ser agredido durante um serviço de limpeza de rua no Jardim Alto Alegre, em Rio Preto. O episódio aconteceu na tarde de sexta-feira (27/11), nas proximidades de um estabelecimento comercial, onde eram realizados trabalhos relacionados a uma…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Alto Alegre",
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/motorista-de-caminhao-pipa-e-agredido-durante-servico-de-limpeza-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:11",
+"t": "Bala perdida atinge carro com casal em estacionamento de shopping de Campinas",
+"p": "Projétil foi encontrado por um segurança do Parque das Bandeiras após o disparo danificar o para-brisa do veículo; polícia investiga o caso",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/bala-perdida-atinge-carro-com-casal-em-estacionamento-de-shopping-de-campinas/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:08",
+"t": "Apostas do interior de SP acertam cinco números na Mega-Sena e levam mais de R$ 40 mil; veja o resultado",
+"p": "Concurso 3.092 da Mega-Sena não teve acertadores das seis dezenas e prêmio sobe para R$ 88 milhões no sorteio de terça-feira (1º de dezembro)",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/economia/apostas-do-interior-de-sp-acertam-cinco-numeros-na-mega-sena-e-levam-mais-de-r-40-mil-veja-o-resultado/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:00",
+"t": "Banco descontou dinheiro da conta sem autorização? Saiba quando a cobrança é permitida e como contestar",
+"p": "Um desconto inesperado na conta bancária pode surpreender o consumidor e comprometer o orçamento do mês. No entanto, nem toda cobrança que o cliente não reconhece é necessariamente irregular. As instituições financeiras podem realizar débitos quando existe autorização prévia do titular, inclusive em contratos de…",
+"tema": "Contas públicas",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/banco-descontou-dinheiro-da-conta-sem-autorizacao-saiba-quando-a-cobranca-e-permitida-e-como-contestar/",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "13:37",
@@ -55040,171 +55202,6 @@
 ],
 "src": "Metrópoles São Paulo",
 "u": "https://www.metropoles.com/sao-paulo/incendio-em-salto-fabrica-diz-que-prioridade-e-seguranca-dos-colaboradores",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:45",
-"t": "Ilhabela estabelece regras para ambulantes nas praias e prazo para licenças termina em novembro",
-"p": "Decreto define limites para equipamentos, locação de cadeiras e guarda-sóis, venda de alimentos e prestação de serviços; confira",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Ilhabela"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/ilhabela/ilhabela-estabelece-regras-para-ambulantes-nas-praias-e-prazo-para-licencas-termina-em-novembro.html",
-"auto": true,
-"org": "Prefeitura"
-},
-{
-"d": "2026-11-13",
-"h": "15:44",
-"t": "Tarcísio lamenta incêndio em Salto e diz acompanhar situação \"de perto\"",
-"p": "Incêndio atinge indústria química no interior de São Paulo nesta sexta-feira (13/11). Tarcísio de Freitas se manifestou pelas redes sociais",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Salto"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/tarcisio-lamenta-incendio-em-salto-e-diz-acompanhar-situacao-de-perto",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:43",
-"t": "Espaço Multiuso Parque dos Ipês é reinaugurado em Jundiaí com novas áreas de lazer e varejão noturno",
-"p": "Foto: Prefeitura de Jundiaí Parque dos Ipês, em Jundiaí, é reinaugurado com playground, mirante, câmeras de segurança e varejão noturno às quartas-feiras.",
-"tema": "Política",
-"s": "entregue",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/parque-dos-ipes-reinaugurado-jundiai/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:38",
-"t": "GCM aborda ciclistas e captura homem procurado pela Justiça em São Vicente",
-"p": "Agentes da Romu prendem homem procurado pela Justiça após abordagem a dois ciclistas, no bairro Vila Valença, em São Vicente",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Vicente"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/seguranca/gcm-aborda-ciclistas-e-captura-homem-procurado-pela-justica-em-sao-vicente.html",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:38",
-"t": "Fundec abre inscrições para processo seletivo do Instituto Municipal de Música de Sorocaba neste sábado (14)",
-"p": "A Fundação de Desenvolvimento Cultural de Sorocaba (Fundec) receberá, a partir deste sábado (14) até o dia 30 de novembro, as inscrições para o processo seletivo de cursos gratuitos nas áreas de música, teatro e canto, que serão oferecidos pelo Instituto Municipal de Música de Sorocaba (IMMS) em 2027. Os…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/fundec-abre-inscricoes-para-processo-seletivo-do-instituto-municipal-de-musica-de-sorocaba-neste-sabado-14/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:37",
-"t": "Guarujá oferece serviços gratuitos de saúde, esporte e lazer neste sábado no Santa Rosa",
-"p": "Movimenta CAEC ocorre a partir das 9h, com vacinação, testes de glicemia, atividades esportivas, feira de empreendedorismo e atrações para crianças",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Guarujá"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/guaruja/guaruja-oferece-servicos-gratuitos-de-saude-esporte-e-lazer-neste-sabado-no-santa-rosa.html",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:37",
-"t": "Prefeitura de Sorocaba abre inscrições para interessados em atuar como voluntários dos cursos de férias nos parques",
-"p": "A Prefeitura de Sorocaba, por meio da Secretaria do Meio Ambiente, Proteção e Bem-Estar Animal (Sema), já está recebendo as inscrições de pessoas que desejam atuar como voluntárias dos cursos de férias dos parques de Sorocaba no mês de janeiro de 2027. Os interessados deverão preencher, até o dia 22 de novembro, o…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-abre-inscricoes-para-interessados-em-atuar-como-voluntarios-dos-cursos-de-ferias-nos-parques/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:36",
-"t": "Palácio dos Bandeirantes recebe exposição de Francisco Rebolo e Gregório Gruber",
-"p": "O Palácio dos Bandeirantes recebe desde esta quinta-feira (12) a exposição “A Cidade em Dois Tempos”, com obras de Francisco Rebolo e Gregório Gruber. Apresentada pelo Acervo Artístico-Cultural dos Palácios do Governo do Estado de São Paulo, a mostra reúne, no Salão dos Pratos, pinturas que registram diferentes…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/palacio-dos-bandeirantes-recebe-exposicao-de-francisco-rebolo-e-gregorio-gruber/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:36",
-"t": "Governo de SP mobiliza 60 bombeiros e 22 viaturas no combate a incêndio em fábrica de produtos químicos em Salto",
-"p": "O Corpo de Bombeiros do Estado de São Paulo atua no combate a um incêndio em uma fábrica de produtos químicos localizada na Rodovia SP-73 (Estrada Velha Indaiatuba-Campinas), em Salto, no interior paulista. Até o momento, 22 viaturas e 60 bombeiros foram mobilizados para a ocorrência. O helicóptero Águia da Polícia…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Salto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/governo-de-sp-mobiliza-60-bombeiros-e-22-viaturas-no-combate-a-incendio-em-fabrica-de-produtos-quimicos-em-salto/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:36",
-"t": "Polícia de SP prende dois suspeitos de roubo a condomínio em Higienópolis, na capital",
-"p": "A Polícia Civil prendeu dois homens, de 23 e 31 anos, nesta sexta-feira (13), suspeitos de participação em um roubo a um condomínio residencial em Higienópolis, na região central de São Paulo. A identificação ocorreu por meio de imagens das câmeras de segurança do edifício. A investigação é conduzida por agentes da…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/policia-de-sp-prende-dois-suspeitos-de-roubo-a-condominio-em-higienopolis-na-capital/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:36",
-"t": "Qualifica SP oferece mais de 2,5 mil vagas em cursos gratuitos com inscrições até terça (17)",
-"p": "A Secretaria de Desenvolvimento Econômico (SDE) está com inscrições abertas para 2.595 vagas em cursos gratuitos de qualificação profissional do programa Qualifica SP. Os interessados têm até esta terça-feira (17) para se candidatar às oportunidades, as inscrições devem ser realizadas pelo portal Trampolim, no…",
-"tema": "Eleições",
-"s": "fato",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/qualifica-sp-oferece-mais-de-25-mil-vagas-em-cursos-gratuitos-com-inscricoes-ate-terca-17/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:36",
-"t": "Prefeitura de Sorocaba, em lado do Sebrae e de vários parceiros da iniciativa privada, realiza o 1º Fórum Impulsiona Mulher",
-"p": "Fotos: Rose Campos/Secom O evento, voltado ao empreendedorismo feminino, foi realizado no campus da UniFacens, nesta quarta-feira (11) O ecossistema de empreendedorismo feminino da Região Metropolitana de Sorocaba (RMS) recebeu, nesta quarta-feira (11) o 1º Fórum Impulsiona Mulher. Realizado pelo Sebrae Sorocaba em…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-em-lado-do-sebrae-e-de-varios-parceiros-da-iniciativa-privada-realiza-o-1o-forum-impulsiona-mulher/",
 "auto": true
 }
 ]
