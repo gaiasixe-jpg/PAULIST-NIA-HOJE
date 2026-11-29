@@ -1,12 +1,14 @@
 {
-"atualizado": "2026-11-29T03:09:57-03:00",
-"novos_nesta_coleta": 7,
+"atualizado": "2026-11-29T04:23:00-03:00",
+"novos_nesta_coleta": 8,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
+"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "Tribuna de Jundiaí",
 "NetCampos",
+"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
@@ -29,10 +31,6 @@
 ],
 "fontes_com_erro": [
 {
-"fonte": "Gazeta de S.Paulo",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -42,10 +40,6 @@
 },
 {
 "fonte": "A Tribuna",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Diário do Litoral",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
@@ -62,6 +56,18 @@
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "03:32",
+"t": "‘Lá na Minha Terra’: Aluísio faz ofertas e arma com sócio para tentar dominar negócios e dobrar rivais; veja o resumo de 30 de novembro a 05 de dezembro",
+"p": "O ator Gustavo Vaz atua na novela da Globo",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/variedades/la-na-minha-terra-aluisio-faz-ofertas-e-arma-com-socio-para-tentar-dominar-negocios-e-dobrar-rivais-veja-o-resumo-de-30-de-novembro-a-05-de-dezembro/",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "02:10",
@@ -55113,20 +55119,6 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/mariliaeregiao/advogado-de-marilia-e-reconhecido-por-um-dos-rankings-juridicos-mais-respeitados-do-mundo/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:33",
-"t": "Fuga de cinema: 2 suspeitos de roubar turistas no Tietê acabam presos",
-"p": "Carro usado pela dupla era monitorado pela polícia por envolvimento em assaltos nas imediações do Terminal Rodoviário do Tietê",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Tietê"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/fuga-de-cinema-2-suspeitos-de-roubar-turistas-no-tiete-acabam-presos",
 "auto": true
 }
 ]
