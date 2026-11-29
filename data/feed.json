@@ -1,11 +1,12 @@
 {
-"atualizado": "2026-11-29T11:57:39-03:00",
-"novos_nesta_coleta": 16,
+"atualizado": "2026-11-29T12:54:42-03:00",
+"novos_nesta_coleta": 18,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
 "Gazeta de S.Paulo",
 "Diário do Grande ABC",
+"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
 "Diário do Litoral",
@@ -13,12 +14,14 @@
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
+"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
 "Portal Sorocaba.com",
+"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -35,27 +38,124 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "O Diário de Mogi",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
 "fonte": "A Tribuna",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Gazeta de Rio Preto",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
-"fonte": "Jornal Ita News",
-"erro": "HTTP Error 415: Unsupported Media Type"
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "12:34",
+"t": "Terras raras e ensino superior público são temas das redações do vestibular da Unicamp",
+"p": "Exame começou neste domingo (29) em 23 cidades brasileiras; processo seletivo oferece 2.523 vagas e tem mais de 13,5 mil candidatos classificados para a segunda fase",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/terras-raras-e-ensino-superior-publico-sao-temas-das-redacoes-do-vestibular-da-unicamp/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:32",
+"t": "Justiça manda Conjunto Hospitalar de Sorocaba resolver falhas estruturais",
+"p": "Equipes de enfermagem e higienização deverão ser restabelecidas no prazo de 90 dias. Déficit de pessoal foi apontado pelo Ministério Público",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/justica-manda-conjunto-hospitalar-de-sorocaba-resolver-falhas-estruturais",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:12",
+"t": "1º Festival do Mel e da Abelha leva feira de produtores ao Parque Campolim neste sábado (28)",
+"p": "A primeira edição do Festival do Mel e da Abelha aconteceu neste sábado (28), no Parque “Carlos Alberto de Souza”, no Parque Campolim, com uma feira e comercialização de produtores locais. Os munícipes presentes contaram, ainda, com diversas atividades educativas, atrações musicais e praça de alimentação. Realizado…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/1o-festival-do-mel-e-da-abelha-leva-feira-de-produtores-ao-parque-campolim-neste-sabado-28/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:07",
+"t": "Inmet emite alerta de chuvas e risco de alagamentos em 11 estados",
+"p": "O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (29) alertas meteorológicos para diversas regiões do Brasil, indicando risco de chuvas intensas, alagamentos, transbordamentos de rios e deslizamentos de encostas. Os avisos atingem áreas de Minas Gerais, do Rio de Janeiro, de São Paulo, Goiás, Mato…",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/inmet-emite-alerta-de-chuvas-e-risco-de-alagamentos-em-11-estados",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:05",
+"t": "Frente fria fará litoral de SP sair dos 31 ºC para os 24 ºC na 1ª semana de dezembro; há risco para temporais e muitos raios",
+"p": "Santos tem aviso amarelo neste domingo, com 3,1 mm de chuva e 25 °C. A semana esquenta até 31 °C na quarta e cai para 24 °C na quinta, com 28 mm, o maior volume. A ZCAS mantém a chuva até sábado.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/frente-fria-fara-litoral-de-sp-sair-dos-31-oc-para-os-24-oc-na-1a-semana-de-dezembro-ha-risco-para-temporais-e-muitos-raios/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:00",
+"t": "Pé-de-Meia Universitário começa a ser pago em março e prevê bolsa de R$ 700 por mês e poupança de R$ 250 para estudantes",
+"p": "O Pé-de-Meia Universitário poderá garantir uma bolsa mensal de R$ 700 e uma poupança de R$ 10 mil para estudantes de baixa renda que concluírem a graduação. O programa deve começar em março de 2027, inicialmente nas universidades federais. O ministro da Educação, Leonardo Barchini, anunciou a previsão neste sábado…",
+"tema": "Educação",
+"s": "anunciado",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/pe-de-meia-universitario-comeca-a-ser-pago-em-marco-e-preve-bolsa-de-r-700-por-mes-e-poupanca-de-r-250-para-estudantes/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:00",
+"t": "Peruíbe passa a contar com DDM funcionando 24 horas por dia",
+"p": "Arquivo/Polícia Civil Na Baixada Santista, antes de Peruíbe, Santos, Praia Grande e Guarujá já tinham delegacias especializadas em funcionamento 24 horas.",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Guarujá",
+"Peruíbe"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/peruibe-passa-a-contar-com-ddm-funcionando-24-horas-por-dia/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:00",
+"t": "Fundo Social de PG produzirá panetones para ajudar famílias em situação de vulnerabilidade",
+"p": "Fred Casagrande/Divulgação Prefeitura de Praia Grande O Fundo Social de Solidariedade de Praia Grande começa, na próxima segunda-feira (30), a produção de panetones que beneficiam famílias atendidas pelos serviços sociais na Cidade.",
+"tema": "Assistência social",
+"s": "fato",
+"c": [
+"Praia Grande"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/fundo-social-de-pg-produzira-panetones-para-ajudar-familias-em-situacao-de-vulnerabilidade/",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "11:50",
@@ -237,6 +337,20 @@
 },
 {
 "d": "2026-11-29",
+"h": "10:50",
+"t": "Motorista de caminhão-pipa é agredido durante serviço de limpeza em Rio Preto",
+"p": "Trabalhador relata ter sido atacado com socos e chutes após discussão com comerciante; esposa do suspeito também teria participado das agressões",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/motorista-de-caminhao-pipa-e-agredido-durante-servico-de-limpeza-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
 "h": "10:47",
 "t": "Jundiaí conclui etapa de definição das propostas que irão compor o Plano Municipal de Educação 2026-2036",
 "p": "Foto: Prefeitura de Jundiaí Plenária realizada no Complexo Argos reuniu representantes da Educação e da sociedade civil para votar propostas que vão orientar as políticas educacionais do município até 2036",
@@ -265,6 +379,20 @@
 },
 {
 "d": "2026-11-29",
+"h": "10:31",
+"t": "Comerciante paga R$ 500 para recuperar notebook em Rio Preto",
+"p": "Ex-prestador de serviço teria levado equipamento avaliado em R$ 2,5 mil e exigido pagamento para devolvê-lo após divergência sobre valor de trabalho",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/comerciante-paga-r-500-para-recuperar-notebook-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
 "h": "10:29",
 "t": "1º pagamento do 13º salário: confira regras, calendário e como calcular a parcela sem descontos",
 "p": "Depósito da cota inicial deve ser feito até 30 de novembro sem retenções de impostos; segunda parcela com descontos ocorre até 18 de dezembro",
@@ -289,6 +417,20 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/policia/idoso-denuncia-divida-de-r-38-mil-apos-baixar-aplicativo-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "10:16",
+"t": "GCM fica ferido após motorista embriagado bater em moto em Rio Preto",
+"p": "Agente apoiava uma ocorrência de trânsito quando foi atingido",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/gcm-fica-ferido-apos-motorista-embriagado-bater-em-moto-em-rio-preto/",
 "auto": true
 },
 {
@@ -55059,155 +55201,6 @@
 ],
 "src": "Prefeitura de Sorocaba",
 "u": "https://noticias.sorocaba.sp.gov.br/gcm-prende-homem-por-agressao-com-taco-de-bilhar-a-ex-companheira-e-filha-em-brigadeiro-tobias/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:50",
-"t": "Incêndio em Salto: prefeito pede à população que só vá ao PS se for urgente",
-"p": "Incêndio em indústria química deixa ao menos nove feridos. Fogo começou na manhã nesta sexta-feira (13/11)",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Salto"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/incendio-em-salto-prefeito-pede-a-populacao-que-so-va-ao-ps-se-for-urgente",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:48",
-"t": "Veterinário alimenta tartaruga de quase 200 anos à mão e ajuda animal a recuperar a saúde",
-"p": "Quando o veterinário Joe Hollins encontrou Jonathan, em 2009, a tartaruga-gigante estava extremamente magra e mal conseguia se alimentar. Problemas de visão e olfato dificultavam a busca por comida, enquanto o bico enfraquecido impedia o animal de cortar os alimentos. Diante do quadro, Hollins passou a alimentar…",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/variedades/veterinario-alimenta-tartaruga-de-quase-200-anos-a-mao-e-ajuda-animal-a-recuperar-a-saude/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:48",
-"t": "Veterinário encontra tartaruga de quase 200 anos sem conseguir comer, começa a alimentá-la à mão e consegue recuperar sua saúde após 2 anos",
-"p": "Quando o veterinário Joe Hollins encontrou Jonathan, em 2009, a tartaruga-gigante estava extremamente magra e mal conseguia se alimentar. Problemas de visão e olfato dificultavam a busca por comida, enquanto o bico enfraquecido impedia o animal de cortar os alimentos. Diante do quadro, Hollins passou a alimentar…",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/variedades/veterinario-encontra-tartaruga-de-quase-200-anos-sem-conseguir-comer-comeca-a-alimenta-la-a-mao-e-consegue-recuperar-sua-saude-apos-2-anos/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:46",
-"t": "Bloco Afro Kekerê pode se tornar Patrimônio Cultural Imaterial de Jundiaí",
-"p": "Bloco Afro Kekerê foi realizado na Avenida União dos Ferroviários Com 10 anos de história, ritmo e celebração da ancestralidade, o \"Bloco da Paz\" aguarda votação histórica na Câmara Municipal",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/politica/bloco-afro-kekere-patrimonio-cultural-imaterial-jundiai/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:45",
-"t": "São Paulo é cobrado na Justiça por dívida de contratação “gratuita”",
-"p": "Crédito: Rubens Chiri/São Paulo FC A empresa solicitou o bonoquieio dos valores recebidos pelo São Paulo junto à Ticketmaster",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-cobrado-na-justica-por-divida-de-contratacao-gratuita/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:45",
-"t": "Apoio aéreo ajuda Polícia Civil a prender dois suspeitos de envolvimento em roubos",
-"p": "Dois homens suspeitos de cometer assaltos nas imediações dos terminais rodoviários do Tietê, na zona norte, e da Barra Funda, na zona oeste de São Paulo, foram detidos nesta sexta-feira (13) durante uma operação integrada da Polícia Civil. A ação contou com o suporte estratégico do helicóptero Pelicano, responsável…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Paulo",
-"Tietê"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/apoio-aereo-ajuda-policia-civil-a-prender-dois-suspeitos-de-envolvimento-em-roubos/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:45",
-"t": "Havan escolhe três cidades para construir megalojas em 2027 com investimento de R$ 300 milhões",
-"p": "Três cidades brasileiras receberão novas megalojas da Havan em 2027. Araguaína e Palmas, no Tocantins, e Tijucas, na Grande Florianópolis, em Santa Catarina, estão na lista da rede varejista. Os projetos anunciados por Luciano Hang somam R$ 300 milhões em investimentos e devem criar 600 empregos diretos. A maior…",
-"tema": "Investimentos",
-"s": "anunciado",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/havan-escolhe-tres-cidades-para-construir-megalojas-em-2027-com-investimento-de-r-300-milhoes/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:33",
-"t": "Chuva ganha força e estado de São Paulo recebe alerta para tempestade; veja previsão",
-"p": "Há previsão de intensificação das chuvas no domimgo (15), segundo a Climatempo",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/chuva-ganha-forca-e-estado-de-sao-paulo-recebe-alerta-para-tempestade-veja-previsao/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:25",
-"t": "Unifef abre processo seletivo para cadastro reserva de professores de Fonoaudiologia",
-"p": "O Centro Universitário de Fernandópolis (Unifef) abriu um processo seletivo para a formação de cadastro reserva de docentes destinados ao Centro de Ciências da Saúde e Qualidade de Vida da instituição. Regulamentada pelo Edital nº 23/2026, a oportunidade é voltada especificamente para profissionais interessados em…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/unifef-abre-processo-seletivo-para-cadastro-reserva-de-professores-de-fonoaudiologia/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:23",
-"t": "Píton de 2 metros aparece em banheiro de funcionários do Taj Mahal durante temporada de turistas e mobiliza equipe especializada para resgate",
-"p": ". Créditos: Times Of India Uma píton-indiana de cerca de 2,1 metros foi encontrada em um banheiro de seguranças do Taj Mahal, na Índia, e resgatada por especialistas sem deixar feridos.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/mais/mundo/piton-de-2-metros-aparece-em-banheiro-de-funcionarios-do-taj-mahal-durante-temporada-de-turistas-e-mobiliza-equipe-especializada-para-resgate/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:23",
-"t": "TJ determina reabertura de acesso à comunidade Campo Alegre em Valentim Gentil",
-"p": "O Tribunal de Justiça do Estado de São Paulo (TJSP) concedeu uma decisão liminar em segunda instância que obriga o Departamento de Estradas de Rodagem (DER/SP) a reabrir o acesso à comunidade rural Campo Alegre, em Valentim Gentil (SP). A determinação exige a retirada imediata das defensas metálicas instaladas na…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Valentim Gentil"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/tj-determina-reabertura-de-acesso-a-comunidade-campo-alegre-em-valentim-gentil/",
 "auto": true
 }
 ]

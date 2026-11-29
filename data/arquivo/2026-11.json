@@ -3,6 +3,115 @@
 "itens": [
 {
 "d": "2026-11-29",
+"h": "12:34",
+"t": "Terras raras e ensino superior público são temas das redações do vestibular da Unicamp",
+"p": "Exame começou neste domingo (29) em 23 cidades brasileiras; processo seletivo oferece 2.523 vagas e tem mais de 13,5 mil candidatos classificados para a segunda fase",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/terras-raras-e-ensino-superior-publico-sao-temas-das-redacoes-do-vestibular-da-unicamp/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:32",
+"t": "Justiça manda Conjunto Hospitalar de Sorocaba resolver falhas estruturais",
+"p": "Equipes de enfermagem e higienização deverão ser restabelecidas no prazo de 90 dias. Déficit de pessoal foi apontado pelo Ministério Público",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/justica-manda-conjunto-hospitalar-de-sorocaba-resolver-falhas-estruturais",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:12",
+"t": "1º Festival do Mel e da Abelha leva feira de produtores ao Parque Campolim neste sábado (28)",
+"p": "A primeira edição do Festival do Mel e da Abelha aconteceu neste sábado (28), no Parque “Carlos Alberto de Souza”, no Parque Campolim, com uma feira e comercialização de produtores locais. Os munícipes presentes contaram, ainda, com diversas atividades educativas, atrações musicais e praça de alimentação. Realizado…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/1o-festival-do-mel-e-da-abelha-leva-feira-de-produtores-ao-parque-campolim-neste-sabado-28/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:07",
+"t": "Inmet emite alerta de chuvas e risco de alagamentos em 11 estados",
+"p": "O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (29) alertas meteorológicos para diversas regiões do Brasil, indicando risco de chuvas intensas, alagamentos, transbordamentos de rios e deslizamentos de encostas. Os avisos atingem áreas de Minas Gerais, do Rio de Janeiro, de São Paulo, Goiás, Mato…",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/inmet-emite-alerta-de-chuvas-e-risco-de-alagamentos-em-11-estados",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:05",
+"t": "Frente fria fará litoral de SP sair dos 31 ºC para os 24 ºC na 1ª semana de dezembro; há risco para temporais e muitos raios",
+"p": "Santos tem aviso amarelo neste domingo, com 3,1 mm de chuva e 25 °C. A semana esquenta até 31 °C na quarta e cai para 24 °C na quinta, com 28 mm, o maior volume. A ZCAS mantém a chuva até sábado.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/frente-fria-fara-litoral-de-sp-sair-dos-31-oc-para-os-24-oc-na-1a-semana-de-dezembro-ha-risco-para-temporais-e-muitos-raios/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:00",
+"t": "Pé-de-Meia Universitário começa a ser pago em março e prevê bolsa de R$ 700 por mês e poupança de R$ 250 para estudantes",
+"p": "O Pé-de-Meia Universitário poderá garantir uma bolsa mensal de R$ 700 e uma poupança de R$ 10 mil para estudantes de baixa renda que concluírem a graduação. O programa deve começar em março de 2027, inicialmente nas universidades federais. O ministro da Educação, Leonardo Barchini, anunciou a previsão neste sábado…",
+"tema": "Educação",
+"s": "anunciado",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/pe-de-meia-universitario-comeca-a-ser-pago-em-marco-e-preve-bolsa-de-r-700-por-mes-e-poupanca-de-r-250-para-estudantes/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:00",
+"t": "Peruíbe passa a contar com DDM funcionando 24 horas por dia",
+"p": "Arquivo/Polícia Civil Na Baixada Santista, antes de Peruíbe, Santos, Praia Grande e Guarujá já tinham delegacias especializadas em funcionamento 24 horas.",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Guarujá",
+"Peruíbe"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/peruibe-passa-a-contar-com-ddm-funcionando-24-horas-por-dia/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:00",
+"t": "Fundo Social de PG produzirá panetones para ajudar famílias em situação de vulnerabilidade",
+"p": "Fred Casagrande/Divulgação Prefeitura de Praia Grande O Fundo Social de Solidariedade de Praia Grande começa, na próxima segunda-feira (30), a produção de panetones que beneficiam famílias atendidas pelos serviços sociais na Cidade.",
+"tema": "Assistência social",
+"s": "fato",
+"c": [
+"Praia Grande"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/fundo-social-de-pg-produzira-panetones-para-ajudar-familias-em-situacao-de-vulnerabilidade/",
+"auto": true
+},
+{
+"d": "2026-11-29",
 "h": "11:50",
 "t": "Buscas por argentina que desapareceu após chuva em Ubatuba entram no 6º dia",
 "p": "Estrangeira argentina foi arrastada por enxurrada ao tentar atravessar ponte de moto em Ubatuba durante temporal. Namorado foi achado morto",
@@ -182,6 +291,20 @@
 },
 {
 "d": "2026-11-29",
+"h": "10:50",
+"t": "Motorista de caminhão-pipa é agredido durante serviço de limpeza em Rio Preto",
+"p": "Trabalhador relata ter sido atacado com socos e chutes após discussão com comerciante; esposa do suspeito também teria participado das agressões",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/motorista-de-caminhao-pipa-e-agredido-durante-servico-de-limpeza-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
 "h": "10:47",
 "t": "Jundiaí conclui etapa de definição das propostas que irão compor o Plano Municipal de Educação 2026-2036",
 "p": "Foto: Prefeitura de Jundiaí Plenária realizada no Complexo Argos reuniu representantes da Educação e da sociedade civil para votar propostas que vão orientar as políticas educacionais do município até 2036",
@@ -210,6 +333,20 @@
 },
 {
 "d": "2026-11-29",
+"h": "10:31",
+"t": "Comerciante paga R$ 500 para recuperar notebook em Rio Preto",
+"p": "Ex-prestador de serviço teria levado equipamento avaliado em R$ 2,5 mil e exigido pagamento para devolvê-lo após divergência sobre valor de trabalho",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/comerciante-paga-r-500-para-recuperar-notebook-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
 "h": "10:29",
 "t": "1º pagamento do 13º salário: confira regras, calendário e como calcular a parcela sem descontos",
 "p": "Depósito da cota inicial deve ser feito até 30 de novembro sem retenções de impostos; segunda parcela com descontos ocorre até 18 de dezembro",
@@ -234,6 +371,20 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/policia/idoso-denuncia-divida-de-r-38-mil-apos-baixar-aplicativo-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "10:16",
+"t": "GCM fica ferido após motorista embriagado bater em moto em Rio Preto",
+"p": "Agente apoiava uma ocorrência de trânsito quando foi atingido",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/gcm-fica-ferido-apos-motorista-embriagado-bater-em-moto-em-rio-preto/",
 "auto": true
 },
 {
