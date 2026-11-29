@@ -1,13 +1,15 @@
 {
-"atualizado": "2026-11-29T18:57:01-03:00",
-"novos_nesta_coleta": 14,
+"atualizado": "2026-11-29T19:56:17-03:00",
+"novos_nesta_coleta": 15,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
+"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
+"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
@@ -27,14 +29,9 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
-{
-"fonte": "Gazeta de S.Paulo",
-"erro": "HTTP Error 403: Forbidden"
-},
 {
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
@@ -44,15 +41,109 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "Diário do Litoral",
+"fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "Jornal Cruzeiro do Sul",
-"erro": "HTTP Error 403: Forbidden"
+"fonte": "Diário Oficial (via Alesp)",
+"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "19:50",
+"t": "Justiça mantém prisão de cunhado de estudante morta por prima de 11 anos",
+"p": "Estudante de direito Layza de Souza Simião, de 22 anos, foi esfaqueada após briga familiar. Em resposta, cunhado atirou contra menor e irmã",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/justica-mantem-prisao-de-cunhado-de-estudante-morta-por-prima-de-11-anos",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "19:45",
+"t": "Com água 5°C acima da média, El Niño gera ondas gigantes, fecha 58 portos no mundo e leva marés ao maior nível em mais de 100 anos",
+"p": "O El Niño tem contribuído para a ocorrência de eventos climáticos extremos em diferentes regiões do planeta. No Sudeste Asiático, por exemplo, a seca e o atraso da estação chuvosa agravaram os incêndios florestais na Indonésia neste ano. Já em partes do continente africano, o fenômeno está associado a inundações em…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/com-agua-5c-acima-da-media-el-nino-gera-ondas-gigantes-fecha-58-portos-no-mundo-e-leva-mares-ao-maior-nivel-em-mais-de-100-anos/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "19:28",
+"t": "Polícia Militar de SP resgata aves silvestres mantidas em cativeiro ilegal em Paraisópolis",
+"p": "A Polícia Militar de São Paulo resgatou, neste sábado (28), dez aves silvestres mantidas ilegalmente em cativeiro na comunidade de Paraisópolis, na zona sul de São Paulo. A ação foi realizada por equipes do 16º Batalhão de Polícia Militar Metropolitano (BPM/M) e do Policiamento Ambiental, com foco no combate ao…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-militar-de-sp-resgata-aves-silvestres-mantidas-em-cativeiro-ilegal-em-paraisopolis/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "19:05",
+"t": "Bolão de 35 cotas ganhou 21 vezes na Quina Friday e soma R$ 39,8 milhões",
+"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Aposta de nove números feita na Bahia acertou as cinco dezenas do concurso 7173 e ainda levou 20 quadras; cada cota fica com cerca de R$ 1,13 milhão.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/loterias/quina-7173-aposta-serrinha-ba/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "19:03",
+"t": "Aposta de R$ 2,50 em cidade de 23 mil habitantes leva R$ 39,6 milhões na Quina Friday",
+"p": "Foto: Depositphotos Jogo simples de cinco números, feito em lotérica de Planalto (BA), acertou as dezenas do concurso 7173 e rendeu mais de 15,8 milhões de vezes o valor pago.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Planalto"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/loterias/quina-7173-aposta-planalto-ba/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "19:01",
+"t": "Aposta de R$ 6 em cidade de 13 mil habitantes fica a um número da Mega de R$ 82 milhões e leva R$ 40 mil",
+"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Jogo simples de seis números feito em lotérica de Rio Bonito do Iguaçu (PR) acertou cinco dezenas do concurso 3092 da Mega-Sena; o prêmio principal acumulou.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/loterias/mega-sena-3092-aposta-rio-bonito-do-iguacu-pr/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "18:58",
+"t": "Bilhete de R$ 168 recebe 18 prêmios e fica a um número da Mega-Sena de R$ 82 milhões",
+"p": "Foto: Depositphotos Aposta de oito números em lotérica de Manaus acertou cinco dezenas no concurso 3092 da Mega-Sena e levou 18 prêmios, entre três quinas e 15 quadras.",
+"tema": "Investimentos",
+"s": "entregue",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/loterias/mega-sena-3092-aposta-manaus-am/",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "18:26",
@@ -94,6 +185,18 @@
 ],
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/motorista-bate-em-carro-estacionado-e-capota-mulher-e-socorrida-ao-pronto-socorro/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "18:15",
+"t": "Rio Grande do Sul volta a ter previsão de tempestades com granizo e ventos acima de 90 km/h poucos dias após passagem de supercélula",
+"p": "O Rio Grande do Sul deve enfrentar uma nova sequência de temporais entre este domingo (29/11) e a próxima terça-feira (1º/12). A previsão inclui granizo, rajadas de vento superiores a 90 km/h e chuva intensa em diferentes regiões do Estado. O alerta foi atualizado pelo Centro de Monitoramento da Defesa Civil…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/rio-grande-do-sul-volta-a-ter-previsao-de-tempestades-com-granizo-e-ventos-acima-de-90-km-h-poucos-dias-apos-passagem-de-supercelula/",
 "auto": true
 },
 {
@@ -55107,112 +55210,6 @@
 ],
 "src": "Tribuna de Jundiaí",
 "u": "https://tribunadejundiai.com.br/politica/seguranca-digital-idosos-jundiai-iprejun-cijun/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:50",
-"t": "Suspeita de furtos em centro comercial de Santos é presa no Gonzaga",
-"p": "Mulher de 47 anos foi detida após investigação sobre furtos em lojas; Polícia Civil identificou dois mandados de prisão em aberto contra ela",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Santos"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/seguranca/suspeita-de-furtos-em-centro-comercial-de-santos-e-presa-no-gonzaga.html",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:49",
-"t": "Saev Ambiental realiza entrega de prêmios do Moeda Verde Digital na próxima terça-feira",
-"p": "Contemplados no primeiro sorteio do programa, realizado em 10 de novembro, receberão uma televisão de 50 polegadas e uma fritadeira elétrica. A Saev Ambiental realiza na próxima terça-feira (17.nov), às 8h30, no auditório da Autarquia, a entrega dos prêmios aos contemplados no primeiro sorteio do Moeda Verde…",
-"tema": "Geral",
-"s": "entregue",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/saev-ambiental-realiza-entrega-de-premios-do-moeda-verde-digital-na-proxima-terca-feira/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:48",
-"t": "Não disputar Prefeitura de SP em 2028 seria “livramento”, diz vice de Nunes",
-"p": "Em entrevista ao Metrópoles, Coronel Mello Araújo (PL) disse que a decisão sobre a disputa vai depender do ex-presidente Jair Bolsonaro (PL)",
-"tema": "Política",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/nao-disputar-prefeitura-de-sp-em-2028-seria-livramento-diz-vice-de-nunes",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:48",
-"t": "Polícia Civil prende dupla suspeita de invadir condomínio de luxo e roubar R$ 52 mil em joias",
-"p": "Dois homens, de 23 e 31 anos, foram presos pela Polícia Civil nesta sexta-feira (13) sob suspeita de envolvimento em uma invasão seguida de roubo a um condomínio residencial em Higienópolis, bairro nobre da região central de São Paulo. A identificação da dupla foi possível após a análise das imagens gravadas pelo…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/policia-civil-prende-dupla-suspeita-de-invadir-condominio-de-luxo-e-roubar-r-52-mil-em-joias/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:47",
-"t": "Motociclista e garupa morrem após batida de frente em rodovia de Olímpia",
-"p": "Acidente na Rodovia Assis Chateaubriand (SP-425) deixou duas vítimas fatais na noite desta quinta-feira (12); polícia aponta que motorista de carro realizava ultrapassagem em local proibido no momento da batida. Uma ultrapassagem em local proibido terminou em tragédia na noite desta quinta-feira (12.nov), na…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Olímpia"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/motociclista-e-garupa-morrem-apos-batida-de-frente-em-rodovia-de-olimpia/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:45",
-"t": "Funcionária que recebia comida em balde e era pressionada a ir a atos políticos será indenizada por danos morais",
-"p": "Justiça reconheceu práticas abusivas contra auxiliar de enfermagem pressionada a ir a reuniões políticas e submetida a condições precárias",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/funcionaria-que-recebia-comida-em-balde-e-era-pressionada-a-ir-a-atos-politicos-sera-indenizada-por-danos-morais/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:42",
-"t": "Rodovia Padre Manoel da Nóbrega registra tráfego normal nesta sexta (13)",
-"p": "Motoristas encontram trânsito livre nos dois sentidos da SP-055, nos trechos administrados pela Ecovias e pela Concessionária Novo Litoral",
-"tema": "Transporte",
-"s": "fato",
-"c": [],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/rodovia-padre-manoel-da-nobrega-registra-trafego-normal-nesta-sexta-13.html",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:41",
-"t": "CIEE oferece vagas de estágio e jovem aprendiz em Jundiaí com bolsas de até R$ 2,2 mil",
-"p": "Foto: Divulgação/CIEE Oportunidades contemplam estudantes do ensino médio e superior, além de jovens em busca do primeiro emprego na região.",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/economia/empregos/ciee-vagas-estagio-jovem-aprendiz-jundiai/",
 "auto": true
 }
 ]
