@@ -1,12 +1,11 @@
 {
-"atualizado": "2026-11-28T22:21:20-03:00",
-"novos_nesta_coleta": 15,
+"atualizado": "2026-11-28T23:58:06-03:00",
+"novos_nesta_coleta": 8,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
 "Gazeta de S.Paulo",
 "Diário do Grande ABC",
-"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
 "Diário do Litoral",
@@ -14,14 +13,12 @@
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
-"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
 "Portal Sorocaba.com",
-"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -38,15 +35,39 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "O Diário de Mogi",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
 "fonte": "A Tribuna",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Gazeta de Rio Preto",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
+"fonte": "Jornal Ita News",
+"erro": "HTTP Error 415: Unsupported Media Type"
 }
 ],
 "itens": [
+{
+"d": "2026-11-28",
+"h": "22:49",
+"t": "Mansão à venda em Miami por R$260 milhões tem garagem climatizada para 16 carros, câmara hiperbárica e doca privada para iate gigante",
+"p": "Uma mansão de alto padrão em Belle Meade Island, em Miami, nos Estados Unidos, foi anunciada por US$ 43,9 milhões (cerca de R$ 262 milhões). Batizada de The Light House, a propriedade pertence ao empresário e piloto de motonáutica Ross Romash e à esposa, Caroline Romash. O imóvel pode estabelecer um novo recorde de…",
+"tema": "Investimentos",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/mansao-a-venda-em-miami-por-r260-milhoes-tem-garagem-climatizada-para-16-carros-camara-hiperbarica-e-doca-privada-para-iate-gigante/",
+"auto": true
+},
 {
 "d": "2026-11-28",
 "h": "21:15",
@@ -55100,20 +55121,6 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/mariliaeregiao/presidente-do-hcfamema-e-alvo-de-inquerito-por-suspeita-de-sobreposicao-de-jornadas/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:26",
-"t": "Consultório Veterinário Móvel estará no Jardim Betânia na próxima semana",
-"p": "O Consultório Veterinário Móvel atenderá, na próxima semana, nos dias 16, 17 e 19 de novembro, das 8h30 às 14h, cães e gatos de tutores de Sorocaba no CEI-112 “Professora Izabel dos Santos Pereira”, localizado na Avenida Betsaida, 75, no Jardim Betânia. As vagas são limitadas e as inscrições devem ser feitas pelo…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/consultorio-veterinario-movel-estara-no-jardim-betania-na-proxima-semana/",
 "auto": true
 }
 ]
