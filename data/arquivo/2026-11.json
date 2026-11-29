@@ -2,6 +2,49 @@
 "mes": "2026-11",
 "itens": [
 {
+"d": "2026-11-29",
+"h": "02:10",
+"t": "Tomate nas alturas: disparada de preços assombra feirantes e clientes em SP",
+"p": "Excesso de chuva e ventos fortes têm provocado aumento no preço do tomate, assustando clientes e feirantes em São Paulo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/tomate-nas-alturas-disparada-de-precos-assombra-feirantes-e-clientes-em-sp",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "01:21",
+"t": "Produtor rural é picado por jararaca enquanto colhia jiló em sítio no interior de SP",
+"p": "Picada de jararaca aconteceu enquanto produtor colhia jiló, em Santa Salete Arquivo pessoal Um produtor rural de 42 anos foi picado por uma cobra jararaca na quinta-feira (26) enquanto trabalhava na colheita de jiló no sítio do pai dele, em Santa Salete, no interior de SP. Em relato ao g1, Ricardo Urbano Alves…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Santa Salete"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/produtor-rural-e-picado-por-jararaca-enquanto-colhia-jilo-em-sitio-no-interior-de-sp/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "01:21",
+"t": "Comerciante agride funcionário que limpava rua e exige ‘prioridade’ no serviço: ‘Muita humilhação’, diz vítima",
+"p": "Comerciante agride funcionário que limpava rua e exige prioridade no serviço em Rio Preto Um motorista de caminhão-pipa de 37 anos foi agredido com socos, chutes e ameaçado de morte enquanto trabalhava na limpeza de uma rua no bairro Jardim Alto Alegre, na tarde desta sexta-feira (27), em São José do Rio Preto…",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"São José do Rio Preto",
+"Alto Alegre"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/comerciante-agride-funcionario-que-limpava-rua-e-exige-prioridade-no-servico-muita-humilhacao-diz-vitima/",
+"auto": true
+},
+{
 "d": "2026-11-28",
 "h": "22:49",
 "t": "Mansão à venda em Miami por R$260 milhões tem garagem climatizada para 16 carros, câmara hiperbárica e doca privada para iate gigante",

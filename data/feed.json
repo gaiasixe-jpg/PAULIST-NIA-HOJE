@@ -1,11 +1,12 @@
 {
-"atualizado": "2026-11-29T01:04:31-03:00",
-"novos_nesta_coleta": 7,
+"atualizado": "2026-11-29T02:14:59-03:00",
+"novos_nesta_coleta": 10,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
 "Gazeta de S.Paulo",
 "Diário do Grande ABC",
+"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
 "Diário do Litoral",
@@ -13,12 +14,14 @@
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
+"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
 "Portal Sorocaba.com",
+"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -35,27 +38,58 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "O Diário de Mogi",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
 "fonte": "A Tribuna",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Gazeta de Rio Preto",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
-"fonte": "Jornal Ita News",
-"erro": "HTTP Error 415: Unsupported Media Type"
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "02:10",
+"t": "Tomate nas alturas: disparada de preços assombra feirantes e clientes em SP",
+"p": "Excesso de chuva e ventos fortes têm provocado aumento no preço do tomate, assustando clientes e feirantes em São Paulo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/tomate-nas-alturas-disparada-de-precos-assombra-feirantes-e-clientes-em-sp",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "01:21",
+"t": "Produtor rural é picado por jararaca enquanto colhia jiló em sítio no interior de SP",
+"p": "Picada de jararaca aconteceu enquanto produtor colhia jiló, em Santa Salete Arquivo pessoal Um produtor rural de 42 anos foi picado por uma cobra jararaca na quinta-feira (26) enquanto trabalhava na colheita de jiló no sítio do pai dele, em Santa Salete, no interior de SP. Em relato ao g1, Ricardo Urbano Alves…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Santa Salete"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/produtor-rural-e-picado-por-jararaca-enquanto-colhia-jilo-em-sitio-no-interior-de-sp/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "01:21",
+"t": "Comerciante agride funcionário que limpava rua e exige ‘prioridade’ no serviço: ‘Muita humilhação’, diz vítima",
+"p": "Comerciante agride funcionário que limpava rua e exige prioridade no serviço em Rio Preto Um motorista de caminhão-pipa de 37 anos foi agredido com socos, chutes e ameaçado de morte enquanto trabalhava na limpeza de uma rua no bairro Jardim Alto Alegre, na tarde desta sexta-feira (27), em São José do Rio Preto…",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"São José do Rio Preto",
+"Alto Alegre"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/comerciante-agride-funcionario-que-limpava-rua-e-exige-prioridade-no-servico-muita-humilhacao-diz-vitima/",
+"auto": true
+},
 {
 "d": "2026-11-28",
 "h": "22:49",
@@ -55078,49 +55112,6 @@
 ],
 "src": "Metrópoles São Paulo",
 "u": "https://www.metropoles.com/sao-paulo/fuga-de-cinema-2-suspeitos-de-roubar-turistas-no-tiete-acabam-presos",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:31",
-"t": "Polícia Civil prende três pessoas da mesma família durante operação contra o tráfico em Itararé",
-"p": "A Polícia Civil prendeu três pessoas da mesma família durante uma operação de combate ao tráfico de drogas realizada na manhã desta sexta-feira (13), no município de Itararé (SP). A ação foi conduzida pela Delegacia de Investigações Sobre Entorpecentes (DISE) de Itapeva. A operação é resultado de investigações que…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Itapeva",
-"Itararé"
-],
-"src": "Jornal Ita News",
-"u": "https://jornalitanews.com.br/trafico-drogas-itarare/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:29",
-"t": "TCE rejeita recurso e mantém parecer desfavorável às contas de 2024 de Daniel Alonso",
-"p": "Ex-prefeito atribui problemas na Educação a liminar judicial, afirma que déficit previdenciário é histórico e diz que ainda há recursos pendentes.",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/tce-rejeita-recurso-e-mantem-parecer-desfavoravel-as-contas-de-2024-de-daniel-alonso/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:28",
-"t": "Presidente do HCFamema é alvo de inquérito por suspeita de sobreposição de jornadas",
-"p": "Investigação apura supostas irregularidades em registros de frequência no hospital, na Famar e em clínica particular; Conselho Superior manteve apuração.",
-"tema": "Saúde",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/presidente-do-hcfamema-e-alvo-de-inquerito-por-suspeita-de-sobreposicao-de-jornadas/",
 "auto": true
 }
 ]
