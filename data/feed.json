@@ -1,22 +1,25 @@
 {
-"atualizado": "2026-11-29T17:57:25-03:00",
-"novos_nesta_coleta": 9,
+"atualizado": "2026-11-29T18:57:01-03:00",
+"novos_nesta_coleta": 14,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
 "Diário do Grande ABC",
+"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
+"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
 "Portal Sorocaba.com",
+"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -37,10 +40,6 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "O Diário de Mogi",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
 "fonte": "A Tribuna",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -51,17 +50,108 @@
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Gazeta de Rio Preto",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
-"fonte": "Jornal Ita News",
-"erro": "HTTP Error 415: Unsupported Media Type"
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "18:26",
+"t": "Homem sai de carro após colisão e morre atropelado na Rodovia Washington Luís",
+"p": "Um homem de 27 anos morreu na madrugada deste sábado (28) após se envolver em uma colisão entre dois carros, deixar o veículo a pé e ser atropelado na Rodovia Washington Luís (SP-310), em São José do Rio Preto (SP). Até a última atualização do registro, a identidade da vítima ainda não havia sido divulgada. […]",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/homem-sai-de-carro-apos-colisao-e-morre-atropelado-na-rodovia-washington-luis/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "18:23",
+"t": "Eleições no São Paulo: Oposição faz maioria no Conselho e Marcelinho vira favorito",
+"p": "Divulgação Confira todos os eleitos no São Paulo para o próximo triênio",
+"tema": "Eleições",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/eleicoes-no-sao-paulo-oposicao-faz-maioria-no-conselho-e-marcelinho-vira-favorito/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "18:22",
+"t": "Motorista bate em carro estacionado e capota; mulher é socorrida ao pronto-socorro",
+"p": "Uma mulher ficou ferida na manhã desta sexta-feira (27) após perder o controle da direção, atingir a traseira de um veículo estacionado e capotar o automóvel na Rua Porangaba, em Araçatuba (SP). O acidente ocorreu por volta das 10h48 e teve a dinâmica registrada por uma câmera de segurança nas proximidades. A…",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Araçatuba",
+"Porangaba"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/motorista-bate-em-carro-estacionado-e-capota-mulher-e-socorrida-ao-pronto-socorro/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "18:13",
+"t": "Polícia Civil estoura ponto de distribuição de drogas e apreende quase 200 kg de maconha",
+"p": "A Polícia Civil do Estado de São Paulo identificou um imóvel utilizado para o armazenamento e a distribuição de entorpecentes e apreendeu 199 quilos de maconha nesta quinta-feira (26), em Araraquara, no interior paulista. Durante a ação policial, um homem e uma mulher foram presos em flagrante, e os agentes…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Araraquara"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-civil-estoura-ponto-de-distribuicao-de-drogas-e-apreende-quase-200-kg-de-maconha/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "18:08",
+"t": "PM prende nove pessoas e apreende 21 kg de drogas em operação de fiscalização de adegas",
+"p": "Nove pessoas foram presas, incluindo dois foragidos da Justiça, durante uma megaoperação da Polícia Militar de São Paulo voltada à fiscalização de 154 adegas na capital paulista entre o fim da tarde de sexta-feira (27) e a madrugada deste sábado (28). Batizada de Operação Impacto Paz e Proteção, a mobilização…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/pm-prende-nove-pessoas-e-apreende-21-kg-de-drogas-em-operacao-de-fiscalizacao-de-adegas/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "18:00",
+"t": "Suspeito tenta assaltar motociclista e é morto por policial na Rodovia Anchieta",
+"p": "Reprodução/Artesp Um homem de 23 anos foi morto a tiros após tentar assaltar um motociclista, neste sábado (28), na Rodovia Anchieta, na altura de Santos.",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/santos-baixada/suspeito-tenta-assaltar-motociclista-e-e-morto-por-policial-na-rodovia-anchieta/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "17:55",
+"t": "Polícia Militar resgata dez aves silvestres mantidas em cativeiro ilegal",
+"p": "Equipes da Polícia Militar de São Paulo resgataram, neste sábado (28), dez aves silvestres que eram mantidas ilegalmente em cativeiro na comunidade de Paraisópolis, na zona sul da capital paulista. A operação contou com a atuação conjunta de agentes do 16º Batalhão de Polícia Militar Metropolitano (BPM/M) e do…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-militar-resgata-dez-aves-silvestres-mantidas-em-cativeiro-ilegal/",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "17:35",
@@ -55123,100 +55213,6 @@
 ],
 "src": "Tribuna de Jundiaí",
 "u": "https://tribunadejundiai.com.br/economia/empregos/ciee-vagas-estagio-jovem-aprendiz-jundiai/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:36",
-"t": "Engavetamento entre três caminhões provoca lentidão na Campinas-Mogi",
-"p": "Acidente aconteceu nesta sexta-feira (13), no km 162 da Rodovia Governador Adhemar Pereira de Barros, sentido Campinas; ninguém ficou ferido e trânsito já foi normalizado",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/engavetamento-entre-tres-caminhoes-provoca-lentidao-na-campinas-mogi/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:35",
-"t": "Veteranos do PL formam maioria contra novato na presidência da Alesp",
-"p": "Substituição de André do Prado (PL) tem gerado mal estar no partido após atual presidente querer indicar Rogério Franco (PL) para o cargo",
-"tema": "Política",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/veteranos-do-pl-formam-maioria-contra-novato-na-presidencia-da-alesp",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:35",
-"t": "Rodovia Presidente Dutra registra tráfego normal nesta sexta-feira (13)",
-"p": "Motoristas encontram trânsito livre no trecho consultado entre Seropédica, no Rio de Janeiro, e São Paulo, conforme atualização das 16 horas",
-"tema": "Transporte",
-"s": "fato",
-"c": [],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/br-116-dutra/rodovia-presidente-dutra-registra-trafego-normal-nesta-sexta-feira-13.html",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:30",
-"t": "São Bernardo ultrapassa 70 mil pontos de luz após ampliar iluminação em avenidas e bairros",
-"p": "A cidade de São Bernardo do Campo ultrapassou a marca de 70 mil pontos de iluminação pública após a instalação de mais de 10 mil novas estruturas desde janeiro de 2025. Segundo a Prefeitura, a rede contava com aproximadamente 60 mil pontos até dezembro de 2024. A etapa mais recente de expansão contemplou 504 pontos […]",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São Bernardo do Campo"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/sao-bernardo-ultrapassa-70-mil-pontos-de-luz-apos-ampliar-iluminacao-em-avenidas-e-bairros/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:28",
-"t": "\"Cumpri dever funcional\", diz vice após denúncia de contratos da prefeitura",
-"p": "O vice-prefeito de São Paulo Coronel Mello Araújo (PL) afirmou estar isolado dentro da gestão Nunes e que esperava defesa do prefeito",
-"tema": "Política",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/cumpri-dever-funcional-diz-vice-apos-denuncia-de-contratos-da-prefeitura",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:28",
-"t": "Conselheiro Marco Bertaiolli defende transparência e publicidade legal durante o 1º Fórum Nacional da Transparência",
-"p": "O conselheiro-corregedor do Tribunal de Contas do Estado de São Paulo (TCESP), Marco Aurélio Bertaiolli, foi um dos destaques do 1º Fórum Nacional da Transparência, realizado em 9 de novembro de 2026, no Blue Note, em São Paulo. Promovido pela Associação Brasileira das Agências e Veículos Especializados em…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/conselheiro-marco-bertaiolli-defende-transparencia-e-publicidade-legal-durante-o-1o-forum-nacional-da-transparencia/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:27",
-"t": "VÍDEO: Vítimas de naufrágio são resgatadas a 19 km da costa de Bertioga",
-"p": "Segundo a Polícia Militar, um dos tripulantes conseguiu entrar em contato com a esposa e enviar a localização aproximada",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Bertioga"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/brasil-e-mundo/vitimas-de-naufragio-sao-resgatadas-a-19-km-da-costa-de-bertioga/",
 "auto": true
 }
 ]
