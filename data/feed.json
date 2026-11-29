@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-11-29T05:58:48-03:00",
-"novos_nesta_coleta": 7,
+"atualizado": "2026-11-29T06:59:11-03:00",
+"novos_nesta_coleta": 9,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -47,6 +47,35 @@
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "06:52",
+"t": "São Paulo realiza eleição para renovar Conselho e “iniciar” a presidencial",
+"p": "Foto: Felipe Iruatã / saopaulofc.net Cerca de 6,6 mil associados estão aptos a votar; Vinícius de Medeiros e Marcelo Portugal Gouvêa disputam a presidência, que será definida em uma segunda etapa",
+"tema": "Eleições",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-realiza-eleicao-para-renovar-conselho-e-iniciar-a-presidencial/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "06:00",
+"t": "Ato celebra ancestralidade e cultura afro-brasileira no Centro de Santos",
+"p": "Francisco Arrais/Divulgação Prefeitura de Santos A valorização da ancestralidade, da cultura popular e das tradições afro-brasileiras marcou a sexta-feira (27), na Praça Mauá.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santos",
+"Mauá"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/1077-fm/ato-celebra-ancestralidade-e-cultura-afro-brasileira-no-centro-de-santos/",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "03:32",
@@ -55082,34 +55111,6 @@
 ],
 "src": "Costa Norte",
 "u": "https://costanorte.com.br/cidades/guaruja/guaruja-recebe-shows-de-humor-e-peca-infantil-neste-fim-de-semana-veja-a-programacao.html",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:36",
-"t": "Carga se desloca e faz carreta tombar em curva da rodovia Anchieta, em Cubatão",
-"p": "Acidente ocorreu no km 43, na manhã desta sexta-feira (13), e provocou a interdição de uma das faixas por mais de duas horas, segundo a Ecovias",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Cubatão"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/sistema-anchieta-imigrantes/carga-se-desloca-e-faz-carreta-tombar-em-curva-da-rodovia-anchieta-em-cubatao.html",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "10:35",
-"t": "Advogado de Marília é reconhecido por um dos rankings jurídicos mais respeitados do mundo",
-"p": "Especialista em reestruturação empresarial integra a 17ª edição do The Best Lawyers in Brazil e inicia nova fase com um escritório que integra direito, gestão e finanças para dar mais segurança aos negócios.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/advogado-de-marilia-e-reconhecido-por-um-dos-rankings-juridicos-mais-respeitados-do-mundo/",
 "auto": true
 }
 ]
