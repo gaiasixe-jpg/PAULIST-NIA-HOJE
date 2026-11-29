@@ -3,6 +3,34 @@
 "itens": [
 {
 "d": "2026-11-29",
+"h": "17:35",
+"t": "Inmet publica aviso de perigo potencial para chuva e rajadas de vento em Ribeirão Preto",
+"p": "Mudança no tempo ocorre neste domingo (29) com previsão de ventos entre 40 km/h e 60 km/h; veja até quando vai o alerta do Inmet",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-publica-aviso-de-perigo-potencial-para-chuva-e-rajadas-de-vento-em-ribeirao-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:56",
+"t": "Homem é preso com revólver de numeração suprimida em Ubatuba",
+"p": "Polícia Militar encontrou arma calibre .38 e quatro munições escondidas debaixo de uma geladeira em imóvel no bairro Ipiranguinha",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Ubatuba"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/homem-e-preso-com-revolver-de-numeracao-suprimida-em-ubatuba.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
 "h": "16:38",
 "t": "Homem invade casa, quebra tornozelo e ameaça ex-mulher com faca",
 "p": "Vítima de 42 anos já havia registrado 15 boletins de ocorrência contra o ex-companheiro; homem foi desarmado pela Polícia Militar",

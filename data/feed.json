@@ -1,14 +1,12 @@
 {
-"atualizado": "2026-11-29T17:01:38-03:00",
-"novos_nesta_coleta": 16,
+"atualizado": "2026-11-29T17:57:25-03:00",
+"novos_nesta_coleta": 9,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
-"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "Tribuna de Jundiaí",
 "NetCampos",
-"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
@@ -31,6 +29,10 @@
 ],
 "fontes_com_erro": [
 {
+"fonte": "Gazeta de S.Paulo",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -40,6 +42,10 @@
 },
 {
 "fonte": "A Tribuna",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Diário do Litoral",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
@@ -56,6 +62,34 @@
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "17:35",
+"t": "Inmet publica aviso de perigo potencial para chuva e rajadas de vento em Ribeirão Preto",
+"p": "Mudança no tempo ocorre neste domingo (29) com previsão de ventos entre 40 km/h e 60 km/h; veja até quando vai o alerta do Inmet",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-publica-aviso-de-perigo-potencial-para-chuva-e-rajadas-de-vento-em-ribeirao-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "16:56",
+"t": "Homem é preso com revólver de numeração suprimida em Ubatuba",
+"p": "Polícia Militar encontrou arma calibre .38 e quatro munições escondidas debaixo de uma geladeira em imóvel no bairro Ipiranguinha",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Ubatuba"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/homem-e-preso-com-revolver-de-numeracao-suprimida-em-ubatuba.html",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "16:38",
@@ -55183,32 +55217,6 @@
 ],
 "src": "O Diário de Mogi",
 "u": "https://www.odiariodemogi.net.br/brasil-e-mundo/vitimas-de-naufragio-sao-resgatadas-a-19-km-da-costa-de-bertioga/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:24",
-"t": "Drone revela interior de motel abandonado associado a Vera Verão no interior de SP",
-"p": "Um antigo motel conhecido por sua suposta ligação com um dos personagens mais marcantes da televisão brasileira voltou a chamar a atenção nas redes sociais. Imagens feitas por um drone revelaram o estado atual do Royal Palace, empreendimento localizado às margens da Rodovia Raposo Tavares, em Araçoiaba da Serra, no…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Araçoiaba da Serra"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/drone-revela-interior-de-motel-abandonado-associado-a-vera-verao-no-interior-de-sp/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:21",
-"t": "Após viver 6 anos nas ruas de Brasília, homem de 62 anos volta a estudar, conclui ensino fundamental e tenta vaga em Psicologia na UnB",
-"p": "Aos 62 anos, Raimundo dos Santos Nascimento tem um objetivo que mudou sua rotina: conquistar uma vaga no curso de Psicologia da Universidade de Brasília (UnB). Antes de voltar aos estudos, ele passou cerca de seis anos em situação de rua no Plano Piloto, região central da capital federal. Hoje, frequenta um…",
-"tema": "Educação",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/estilo-de-vida/apos-viver-6-anos-nas-ruas-de-brasilia-homem-de-62-anos-volta-a-estudar-conclui-ensino-fundamental-e-tenta-vaga-em-psicologia-na-unb/",
 "auto": true
 }
 ]
