@@ -3,6 +3,48 @@
 "itens": [
 {
 "d": "2026-11-28",
+"h": "21:15",
+"t": "Inmet emite alerta de perigo para chuvas intensas em São Paulo, Minas Gerais e Rio de Janeiro",
+"p": "",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371342/inmet-emite-alerta-de-perigo-para-chuvas-intensas-em-sao-paulo-minas-gerais-e-rio-de-janeiro",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "21:13",
+"t": "Polícia investiga últimos passos de jovem encontrado morto em Guarulhos",
+"p": "Higor Frontelli era estagiário na Escola Estadual Professor Silverio Bertoni e desapareceu em 19/11. Ele foi achado morto nessa sexta",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Guarulhos"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/policia-investiga-ultimos-passos-de-jovem-encontrado-morto-em-guarulhos",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "21:06",
+"t": "Patrocinadores do Automobilismo Brasileiro: Grandes Marcas, Pilotos e Competições",
+"p": "O automobilismo brasileiro atrai empresas dos setores bancário, de telecomunicações, energia, seguros e entretenimento esportivo. Os contratos de patrocínio ajudam a financiar grandes eventos, pilotos profissionais e equipes que disputam campeonatos nacionais e internacionais. No Grande Prêmio de São Paulo de…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/post/patrocinadores-do-automobilismo-brasileiro-grandes-marcas-pilotos-e-competicoes/",
+"auto": true
+},
+{
+"d": "2026-11-28",
 "h": "20:41",
 "t": "Registro conquista Selo Ouro Alimentar o Futuro pelo segundo ano consecutivo",
 "p": "segurança alimentar e nutricional",
@@ -73,6 +115,30 @@
 },
 {
 "d": "2026-11-28",
+"h": "20:00",
+"t": "Professor vai à PRF resolver multa de trânsito e acaba preso por dívida de pensão alimentícia de R$ 28 mil acumulada em quatro anos",
+"p": "Um professor de 50 anos foi preso na manhã de quinta-feira (26/11) após comparecer à Superintendência da Polícia Rodoviária Federal (PRF), em Curitiba, no Paraná, para resolver uma multa de trânsito. Durante o atendimento, os policiais identificaram um mandado de prisão civil em aberto contra ele por dívida de…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/professor-vai-a-prf-resolver-multa-de-transito-e-acaba-preso-por-divida-de-pensao-alimenticia-de-r-28-mil-acumulada-em-quatro-anos/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "19:45",
+"t": "Vídeo ensina a transformar 4 tampinhas de garrafa PET em pequenas botas do Papai Noel para decorar a árvore de Natal e supera 2,2 milhões de visualizações",
+"p": "Antes de descartar as tampinhas de garrafa PET que sobram na cozinha, vale a pena pensar duas vezes. Aquilo que normalmente acaba no lixo pode se transformar em um enfeite de Natal criativo, econômico e cheio de personalidade, capaz de renovar a decoração da casa sem pesar no orçamento. Uma técnica compartilhada…",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/estilo-de-vida/enfeites-de-natal-com-tampinhas-de-garrafa-pet/",
+"auto": true
+},
+{
+"d": "2026-11-28",
 "h": "19:06",
 "t": "Ônibus SP Por Todas leva rede de proteção às mulheres à Avenida Paulista neste domingo (29)",
 "p": "O Governo de São Paulo participa, neste domingo (29), da 9ª Caminhada pelo Fim da Violência contra Mulheres e Meninas, promovida pelo Grupo Mulheres do Brasil. A mobilização terá início às 9h, na Avenida Paulista, nº 2.424, na capital, e contará com a presença do Ônibus SP Por Todas, que oferece acolhimento e…",
@@ -111,6 +177,20 @@
 },
 {
 "d": "2026-11-28",
+"h": "19:02",
+"t": "Justiça dá prazo à Sabesp após histórico de falta de água e cobra explicações sobre abastecimento durante temporada de verão no Litoral de SP",
+"p": "A Sabesp terá de apresentar, em até 72 horas, informações detalhadas sobre o plano de contingência para garantir o abastecimento de água em Santos durante a temporada de verão 2026/2027. A determinação foi feita pela 3ª Vara Cível de Santos, em decisão publicada na última quarta-feira (25). A medida atende a uma…",
+"tema": "Saneamento",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/justica-da-prazo-a-sabesp-apos-historico-de-falta-de-agua-e-cobra-explicacoes-sobre-abastecimento-durante-temporada-de-verao-no-litoral-de-sp/",
+"auto": true
+},
+{
+"d": "2026-11-28",
 "h": "18:46",
 "t": "GCM recupera moto durante Operação 'Sono Tranquilo' em Santo André",
 "p": "Ações foram de fiscalização e combate à perturbação do sossego público, pancadões e irregularidades de trânsito",
@@ -121,6 +201,18 @@
 ],
 "src": "Diário do Grande ABC",
 "u": "https://www.dgabc.com.br/Noticia/4371317/gcm-recupera-moto-durante-operacao-sono-tranquilo-em-santo-andre",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "18:40",
+"t": "Diagnosticado com depressão aos 16 anos, jovem começa a escrever por orientação da psicóloga, vende 20 mil livros e chega aos 25 com 8 obras publicadas",
+"p": "Para celebrar os cinco anos da primeira edição de “Até que a Morte nos Ampare”, o escritor Marcos Martinz, em parceria com a Editora Principis, está lançando um novo exemplar do livro, sucesso, principalmente, entre os adolescentes. O autor da Baixada Santista trouxe novidades interessantes ao leitor, como um…",
+"tema": "Investimentos",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/variedades/diagnosticado-com-depressao-aos-16-anos-jovem-comeca-a-escrever-por-orientacao-da-psicologa-vende-20-mil-livros-e-chega-aos-25-com-8-obras-publicadas/",
 "auto": true
 },
 {
@@ -286,6 +378,20 @@
 ],
 "src": "Tribuna de Jundiaí",
 "u": "https://tribunadejundiai.com.br/cidades/louveira/21-dias-ativismo-fim-violencia-contra-mulher-louveira/",
+"auto": true
+},
+{
+"d": "2026-11-28",
+"h": "16:32",
+"t": "GCM de Suzano apreende 10kg de drogas no Jardim Alterópolis",
+"p": "Ação foi realizada na noite da última quarta-feira (25)",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Suzano"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/suzano/gcm-de-suzano-apreende-10kg-de-drogas-no-jardim-alteropolis/",
 "auto": true
 },
 {
