@@ -3,6 +3,87 @@
 "itens": [
 {
 "d": "2026-11-29",
+"h": "08:30",
+"t": "Guarujá ativa protocolo especial contra deslizamentos e enchentes por conta do El Niño e estende atuação da Defesa Civil até abril de 2027",
+"p": "Com a previsão de eventos climáticos extremos associados ao El Niño, Guarujá colocou em vigor um protocolo especial de prevenção e resposta a situações de risco. A medida começou neste domingo (1º) e seguirá até 30 de abril de 2027, ampliando o período de atuação do Plano Preventivo de Defesa Civil (PPDC), que…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Guarujá"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/guaruja-ativa-protocolo-especial-contra-deslizamentos-e-enchentes-por-conta-do-el-nino-e-estende-atuacao-da-defesa-civil-ate-abril-de-2027/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "08:05",
+"t": "Após quase um ano de viagens gratuitas, VLT no litoral de SP começa a cobrar passagem e pode custar cerca de R$ 250 por mês a trabalhadores",
+"p": "Após quase um ano de viagens gratuitas, os passageiros que utilizam o segundo trecho do Veículo Leve sobre Trilhos (VLT) de Santos, no litoral de São Paulo, terão uma nova despesa no orçamento. A partir de terça-feira (1º de dezembro), a linha passará a cobrar tarifa de R$ 5,60 por embarque. A informação foi…",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"São Paulo",
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/apos-quase-um-ano-de-viagens-gratuitas-vlt-no-litoral-de-sp-comeca-a-cobrar-passagem-e-pode-custar-cerca-de-r-250-por-mes-a-trabalhadores/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "08:00",
+"t": "Ar-condicionado pingando água dentro de casa? Descubra o que pode estar provocando o problema e quais soluções ajudam a evitar gastos com consertos",
+"p": "Conheça os sinais de falhas no sistema de drenagem e saiba quando é necessário procurar assistência técnica",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/estilo-de-vida/ar-condicionado-pingando-agua-dentro-de-casa-descubra-o-que-pode-estar-provocando-o-problema-e-quais-solucoes-ajudam-a-evitar-gastos-com-consertos/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "08:00",
+"t": "Obras do BRT interditam faixa de avenida no Centro a partir de segunda-feira",
+"p": "Intervenção será realizada em frente ao Paço Municipal; motoristas devem utilizar caminhos alternativos durante os trabalhos",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/obras-do-brt-interditam-faixa-de-avenida-no-centro-a-partir-de-segunda-feira/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "08:00",
+"t": "Campinas terá domingo nublado e com previsão de pancadas de chuva à tarde; veja a previsão",
+"p": "Segundo o Cepagri da Unicamp, além do tempo nublado, há possibilidade de chuva localizada na região",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/campinas-tera-domingo-nublado-e-com-previsao-de-pancadas-de-chuva-a-tarde-veja-a-previsao/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "07:28",
+"t": "SP, MG e RJ têm perigo de chuva forte neste domingo (29), alerta Inmet",
+"p": "",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371358/sp-mg-e-rj-tem-perigo-de-chuva-forte-neste-domingo-29-alerta-inmet",
+"auto": true
+},
+{
+"d": "2026-11-29",
 "h": "07:21",
 "t": "Entre aplausos e cobranças: a corajosa missão de ser síndico",
 "p": "No Dia do Síndico, o especialista Márcio Spimpolo aborda os desafios da função, a aplicação das regras e a importância de respeitar os limites pessoais do gestor condominial",
@@ -27,6 +108,18 @@
 ],
 "src": "ACidade ON Ribeirão Preto",
 "u": "https://www.acidadeon.com/ribeiraopreto/politica/nevio-archibald/camara-de-ribeirao-preto-escolhe-novo-presidente-nesta-segunda-feira-30/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "07:00",
+"t": "Pariu na piscina e não sai mais da água com o filhote, o primeiro hipopótamo em seis anos nasce e a mãe reforça o vínculo aquático",
+"p": "A fêmea de 13 anos deu à luz na piscina do recinto e desde então permanece na água com o recém-nascido, longe do restante do grupo, num gesto que a equipe de manejo classifica como comportamento natural de proteção. O nascimento, registrado em 22 de novembro de 2026, interrompeu um intervalo de seis anos sem […]",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/mundo/pariu-na-piscina-e-nao-sai-mais-da-agua-com-o-filhote-o-primeiro-hipopotamo-em-seis-anos-nasce-e-a-mae-reforca-o-vinculo-aquatico/",
 "auto": true
 },
 {
@@ -2166,6 +2259,60 @@
 "src": "Diário do Litoral",
 "u": "https://www.diariodolitoral.com.br/politica/tabuleiro-politico-de-sao-vicente-comeca-a-ficar-mais-nitido/",
 "auto": true
+},
+{
+"d": "2026-11-28",
+"h": "06:00",
+"t": "Poloni: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 28/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Poloni"
+],
+"src": "Diário Oficial de Poloni",
+"u": "https://data.queridodiario.ok.org.br/3539905/2026-11-28/5ba0623e757568e32392ab1c03c0fc36ab882194.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 28/11",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-28",
+"h": "06:00",
+"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 381.000,00 e dá outras providências",
+"p": "Decreto nº 442, publicado no Diário Oficial do município em 28/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Salto"
+],
+"src": "Diário Oficial de Salto",
+"u": "https://data.queridodiario.ok.org.br/3545209/2026-11-28/391a36f4f8c9e634c5d13faaa467f0c57f93ebb3.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 442",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-28",
+"h": "06:00",
+"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 319.000,00 e dá outras providências",
+"p": "Decreto nº 443, publicado no Diário Oficial do município em 28/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Salto"
+],
+"src": "Diário Oficial de Salto",
+"u": "https://data.queridodiario.ok.org.br/3545209/2026-11-28/391a36f4f8c9e634c5d13faaa467f0c57f93ebb3.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 443",
+"qd": true,
+"mun": true
 },
 {
 "d": "2026-11-28",
@@ -6601,6 +6748,294 @@
 "auto": true,
 "org": "Prefeitura",
 "num": "Créditos 27/11",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Barbosa: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 27/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Barbosa"
+],
+"src": "Diário Oficial de Barbosa",
+"u": "https://data.queridodiario.ok.org.br/3505104/2026-11-27/2cbbcf5a8327bbe8cf8973a3d4dafc0541323d1c.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 27/11",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Alto Alegre: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 27/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Alto Alegre"
+],
+"src": "Diário Oficial de Alto Alegre",
+"u": "https://data.queridodiario.ok.org.br/3501103/2026-11-27/1af897cd8a4e97130930b810d1d152870f554a1a.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 27/11",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Campinas: Aprova os Planos de Arruamento e Loteamento da Gleba 18, Quarteirão 30.019, objeto da matrícula nº 226.335 do 3º Registro de Imóveis de Cam- pinas, de propriedade de ALEXANDRE ITO, CINTIA ITO e…",
+"p": "Decreto nº 24.754, publicado no Diário Oficial do município em 27/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Campinas"
+],
+"src": "Diário Oficial de Campinas",
+"u": "https://data.queridodiario.ok.org.br/3509502/2026-11-27/6602a3e0c47d977fa28f49fb12fe1234f2a20fbb.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 24.754",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Bragança Paulista: Dispõe sobre a autor ização excepcional e temporária para a instalação de enfeites e decorações natalinas nos passeios públicos pelo comércio em geral, por ocasião das festividades do \"Natal de…",
+"p": "Decreto nº 5.095, publicado no Diário Oficial do município em 27/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Bragança Paulista"
+],
+"src": "Diário Oficial de Bragança Paulista",
+"u": "https://data.queridodiario.ok.org.br/3507605/2026-11-27/ba2008daf2c1a5347a5b78674cc82b8705dd5b88.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 5.095",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Botucatu: Dispõe sobre criação de Escola Municipal de Educação Especial",
+"p": "Decreto nº 14.048, publicado no Diário Oficial do município em 27/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Botucatu"
+],
+"src": "Diário Oficial de Botucatu",
+"u": "https://data.queridodiario.ok.org.br/3507506/2026-11-27/61ddbde06d2549984a36e82e292a0584c5f389ef.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 14.048",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Botucatu: Dispõe sobre permissão de uso de áreas à Ecovita Incorporadora e Construtora Ltda",
+"p": "Decreto nº 14.036, publicado no Diário Oficial do município em 27/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Botucatu"
+],
+"src": "Diário Oficial de Botucatu",
+"u": "https://data.queridodiario.ok.org.br/3507506/2026-11-27/61ddbde06d2549984a36e82e292a0584c5f389ef.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 14.036",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Charqueada: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 27/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Charqueada"
+],
+"src": "Diário Oficial de Charqueada",
+"u": "https://data.queridodiario.ok.org.br/3511706/2026-11-27/8048505a75207d40a54529dec9907ad860cb1602.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 27/11",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Iepê: Aprova o Plano Nacional de Educação – PNE",
+"p": "Decreto nº 12.686, publicado no Diário Oficial do município em 27/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Iepê"
+],
+"src": "Diário Oficial de Iepê",
+"u": "https://data.queridodiario.ok.org.br/3519907/2026-11-27/0cb9e525b1330089f3d1faa6671ad5029ba61eef.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 12.686",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Jaboticabal: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 27/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Jaboticabal"
+],
+"src": "Diário Oficial de Jaboticabal",
+"u": "https://data.queridodiario.ok.org.br/3524303/2026-11-27/962db9868edf6b85aa0a9c1183dd686d30d53b05.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 27/11",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Itobi: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 27/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Itobi"
+],
+"src": "Diário Oficial de Itobi",
+"u": "https://data.queridodiario.ok.org.br/3523800/2026-11-27/116d7fbd037b4930d318098e712cc639ae1a3057.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 27/11",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Palmital: Institui a Política Municipal de Educação Integral em Tempo Integral no âmbito da Rede Municipal de Ensino de Palmital, estabelece diretrizes para sua organização, implementação, gestão,…",
+"p": "Decreto nº 5.427, publicado no Diário Oficial do município em 27/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Palmital"
+],
+"src": "Diário Oficial de Palmital",
+"u": "https://data.queridodiario.ok.org.br/3535309/2026-11-27/5ed8711299ae46b7acabf480ef5ca4f459d0b22f.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 5.427",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Ourinhos: Dispõe sobre a Reestruturação Orçamentária e Programática das peças de planejamento do Município de Ourinhos para o ajuste à estrutura organizacional decorrente da Lei Complementar nº 1.232, de 08…",
+"p": "Decreto nº 8.254, publicado no Diário Oficial do município em 27/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Ourinhos"
+],
+"src": "Diário Oficial de Ourinhos",
+"u": "https://data.queridodiario.ok.org.br/3534708/2026-11-27/36bab628e20204f8d5f622d6472c9540e342e62f.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 8.254",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Nova Castilho: Declara Ponto Facultativo nas repartições públicas e dá outras providências)",
+"p": "Decreto nº 084, publicado no Diário Oficial do município em 27/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Nova Castilho"
+],
+"src": "Diário Oficial de Nova Castilho",
+"u": "https://data.queridodiario.ok.org.br/3532868/2026-11-27/0935765be27f232b00b142009ac4b398548fcde2.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 084",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 50.000,00 e dá outras providências",
+"p": "Decreto nº 441, publicado no Diário Oficial do município em 27/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Salto"
+],
+"src": "Diário Oficial de Salto",
+"u": "https://data.queridodiario.ok.org.br/3545209/2026-11-27/ccb331b1684a1f39362b59a2ca137d62cfff4cb1.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 441",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "São Manuel: Dispõe sobre feriados e pontos facultativos nas repartições públicas municipais no exercício de 2027",
+"p": "Decreto nº 4517, publicado no Diário Oficial do município em 27/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"São Manuel"
+],
+"src": "Diário Oficial de São Manuel",
+"u": "https://data.queridodiario.ok.org.br/3550100/2026-11-27/19b9cf1cf9377f93bb0b7e708fed55b36f247973.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 4517",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-11-27",
+"h": "06:00",
+"t": "Taubaté: Aprova o modelo oficial de Carteira de Identificação Funcional dos Agentes de Trânsito Municipais integrantes da Secretaria de Mobilidade Urbana e estabelece normas para sua expedição e uso",
+"p": "Decreto nº 16.532, publicado no Diário Oficial do município em 27/11/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Taubaté"
+],
+"src": "Diário Oficial de Taubaté",
+"u": "https://data.queridodiario.ok.org.br/3554102/2026-11-27/8574f3a543a759993f0d29bcbc59d7405ebae487.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 16.532",
 "qd": true,
 "mun": true
 },
