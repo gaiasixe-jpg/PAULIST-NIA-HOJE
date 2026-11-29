@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-11-29T12:54:42-03:00",
-"novos_nesta_coleta": 18,
+"atualizado": "2026-11-29T13:57:04-03:00",
+"novos_nesta_coleta": 19,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -29,7 +29,6 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
@@ -44,9 +43,150 @@
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Diário Oficial (via Alesp)",
+"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "13:37",
+"t": "Recebeu cobrança por Pix da Taxa do Lixo em Caraguatatuba? É golpe; veja como emitir o boleto oficial",
+"p": "Secretaria da Fazenda reforça que não envia links nem solicita transferências instantâneas aos contribuintes; boleto deve ser emitido pelo portal oficial",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Caraguatatuba"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/cubatao/recebeu-cobranca-por-pix-da-taxa-do-lixo-em-caraguatatuba-e-golpe-veja-como-emitir-o-boleto-oficial.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "13:28",
+"t": "Viajantes relaxam e contemplam a beleza de cachoeiras do oeste paulista",
+"p": "Nosso Campo Em Iepê (SP), uma cachoeira escondida entre plantações de soja atrai turistas que buscam tranquilidade e beleza rural. Mensalmente, 400 visitantes passam pela queda d’água. O município é referência no turismo rural e, com a temporada de férias se aproximando, as propriedades […]",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Iepê"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/viajantes-relaxam-e-contemplam-a-beleza-de-cachoeiras-do-oeste-paulista/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "13:28",
+"t": "De aulas de inglês a consertos elétricos, voluntários transformam rotina de quase 200 crianças",
+"p": "Trabalho voluntário transforma a rotina de quase 200 crianças em Rio Preto Autodidata da língua inglesa, Marco Antônio Ferreira da Silva, de São José do Rio Preto (SP), decidiu dedicar um dia da semana para ensinar o idioma a crianças atendidas por uma entidade do município que oferece atividades no contraturno…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/de-aulas-de-ingles-a-consertos-eletricos-voluntarios-transformam-rotina-de-quase-200-criancas/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "13:21",
+"t": "Siga Fácil entra em operação em Colina nesta terça-feira (1º) para melhorar a fluidez e a segurança viária",
+"p": "O Siga Fácil entra em funcionamento em Colina, na Rodovia Brigadeiro Faria Lima (SP-326), nesta terça-feira (1º). O sistema de cobrança eletrônica do Governo de São Paulo substituirá a praça física localizada no km 407+479 e ocorre em paralelo a investimentos em infraestrutura e atendimento aos usuários, com…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Colina"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/siga-facil-entra-em-operacao-em-colina-nesta-terca-feira-1o-para-melhorar-a-fluidez-e-a-seguranca-viaria/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "13:21",
+"t": "Virada Inclusiva 2026 em São Paulo tem início com música, dança, esporte e cultura acessível",
+"p": "A Virada Inclusiva de 2026 teve início com muito show, dança, esporte e cultura voltado às pessoas com deficiência e suas famílias. Promovida pelo Governo do Estado, celebra o Dia Internacional da Pessoa com Deficiência, lembrado em 3 de dezembro, e reforça a importância da participação das pessoas com deficiência…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/virada-inclusiva-2026-em-sao-paulo-tem-inicio-com-musica-danca-esporte-e-cultura-acessivel/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "13:05",
+"t": "Saiu o resultado! Confira os números da Mega Sena, Quina, Lotofácil, Timemania e Dia de Sorte deste domingo (29)",
+"p": "As Loterias da Caixa sortearam na manhã deste domingo (29), os prêmios de concursos da Mega Sena, Quina, Lotofácil, Timemania e Dia de Sorte. Os sorteios do dia movimentaram jogadores em todo o país, com valores acumulados que atraem quem busca mudar de vida com uma única aposta. Veja os números sorteados da Mega…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/economia/saiu-o-resultado-confira-os-numeros-da-mega-sena-quina-lotofacil-timemania-e-dia-de-sorte-deste-domingo-29/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "13:03",
+"t": "Ao lado de Leila Pereira, Marcelo Teixeira abre o jogo sobre SAF e projeta um Santos “sustentável, profissionalizado e, principalmente, competitivo”",
+"p": "O presidente do Santos, Marcelo Teixeira, abriu o jogo sobre os planos para o futuro do clube durante um evento promovido pela Confederação Brasileira de Futebol (CBF), nesta quarta-feira (25), em São Paulo. Ao lado de Leila Pereira, presidente do Palmeiras, e do advogado Rodrigo Monteiro de Castro, coautor da Lei…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo",
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/esportes/ao-lado-de-leila-pereira-marcelo-teixeira-abre-o-jogo-sobre-saf-e-projeta-um-santos-sustentavel-profissionalizado-e-principalmente-competitivo/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "13:00",
+"t": "Avenida Brasil terá bloqueio para programação de Natal nesta segunda",
+"p": "Interdição será realizada em frente à Universidade Mackenzie, a partir das 19h; sete linhas de ônibus terão itinerários alterados",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/avenida-brasil-tera-bloqueio-para-programacao-de-natal-nesta-segunda/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:56",
+"t": "Seis garis interrompem coleta de lixo para salvar homem que cortou artéria mais importante do corpo com lata de metal",
+"p": "Seis trabalhadores da coleta de lixo interromperam o serviço para salvar a vida de um homem que cortou uma artéria do pulso com a tampa de uma lata de ração para cachorro, na Inglaterra. Jack Moxon, de 34 anos, sofreu o acidente enquanto colocava materiais na lixeira de casa e começou a perder muito sangue. […]",
+"tema": "Geral",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/seis-garis-interrompem-coleta-de-lixo-para-salvar-homem-que-cortou-arteria-mais-importante-do-corpo-com-lata-de-metal/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:48",
+"t": "Bazar de Natal em Guarujá reúne artesanato, brechó e panificação com entrada gratuita a partir de terça (1º)",
+"p": "Valor arrecadado com as vendas fortalece os programas sociais e cursos mantidos para população do município ao longo do ano",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Guarujá"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/guaruja/bazar-de-natal-em-guaruja-reune-artesanato-brecho-e-panificacao-com-entrada-gratuita-a-partir-de-terca-1.html",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "12:34",
@@ -73,6 +213,32 @@
 ],
 "src": "Metrópoles São Paulo",
 "u": "https://www.metropoles.com/sao-paulo/justica-manda-conjunto-hospitalar-de-sorocaba-resolver-falhas-estruturais",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:30",
+"t": "Defesa Civil de SP alerta para risco de deslizamentos e inundações",
+"p": "",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371388/defesa-civil-de-sp-alerta-para-risco-de-deslizamentos-e-inundacoes",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "12:30",
+"t": "Rocha de 20 toneladas se desprende de encosta e atinge carros em São Sebastião",
+"p": "Defesa Civil havia recomendado demolição preventiva do bloco em abril de 2025; rocha atingiu dois veículos no Morro do Abrigo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Sebastião"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/rocha-de-20-toneladas-se-desprende-de-encosta-e-atinge-carros-em-sao-sebastiao.html",
 "auto": true
 },
 {
@@ -55039,168 +55205,6 @@
 ],
 "src": "Prefeitura de Sorocaba",
 "u": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-em-lado-do-sebrae-e-de-varios-parceiros-da-iniciativa-privada-realiza-o-1o-forum-impulsiona-mulher/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:32",
-"t": "Quase metade das Delegacias da Mulher em SP não funciona 24h, então como pedir ajuda?",
-"p": "Quase metade das Delegacias de Defesa da Mulher (DDMs) do estado de São Paulo não oferece atendimento 24 horas, apesar de a modalidade ser obrigatória por lei federal. A irregularidade foi identificada em uma fiscalização surpresa realizada pelo Tribunal de Contas do Estado de São Paulo (TCE-SP), na última…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/quase-metade-das-delegacias-da-mulher-em-sp-nao-funciona-24h-entao-como-pedir-ajuda/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:30",
-"t": "Beach Park inaugura novo resort de luxo com 226 quartos, spa e academia com investimento de R$ 150 milhões",
-"p": "O Ohana Beach Park Resort foi inaugurado oficialmente nesta quarta-feira (11/11), no Ceará, com investimento de R$ 150 milhões, o maior já realizado pelo grupo. O novo empreendimento amplia a estrutura turística do Beach Park e aposta em uma experiência de hospedagem que combina conforto, lazer, gastronomia, arte e…",
-"tema": "Investimentos",
-"s": "entregue",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/entretenimento/beach-park-inaugura-novo-resort-de-luxo-com-226-quartos-spa-e-academia-com-investimento-de-r-150-milhoes/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:30",
-"t": "Inmet emite alerta amarelo para tempestades com ventos de até 60 km/h e granizo nesta sexta-feira e coloca 15 estados em atenção; veja se o seu está na lista",
-"p": "O avanço de áreas de instabilidade deve mudar o tempo em boa parte do Brasil nesta sexta-feira (13). Diante desse cenário, o Instituto Nacional de Meteorologia (Inmet) emitiu um alerta amarelo para tempestades e colocou 15 estados em atenção para a ocorrência de chuvas intensas, ventos fortes e queda de granizo.…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/nacional/inmet-emite-alerta-amarelo-para-tempestades-com-ventos-de-ate-60-km-h-e-granizo-nesta-sexta-feira-e-coloca-15-estados-em-atencao-veja-se-o-seu-esta-na-lista/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:28",
-"t": "‘Gato de energia’: consumo baixo chama atenção e CPFL descobre ligação irregular em academia de Jundiaí",
-"p": "Foto: CPFL Irregularidade foi constatada nesta sexta-feira (13), no Anhangabaú; Polícia Civil e Perícia Criminal foram acionadas",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/ligacao-irregular-energia-academia-jundiai/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:22",
-"t": "Terminal de etanol em Ribeirão Preto passa para o controle total da Petrobras em negócio de R$ 620 milhões",
-"p": "Operação integra a malha de dutos da empresa à estrutura da estatal; negócio ainda depende do aval do Cade e será pago em três parcelas",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/economia/terminal-de-etanol-em-ribeirao-preto-passa-para-o-controle-total-da-petrobras-em-negocio-de-r-620-milhoes/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:16",
-"t": "Codemar faz falta? Prefeito explica situação dos buracos em Marília",
-"p": "Vinicius atribui problemas no asfalto às chuvas, afirma que terceirização reduziu custos e anuncia reforço nos reparos.",
-"tema": "Meio ambiente",
-"s": "anunciado",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mntv/codemar-faz-falta-prefeito-explica-situacao-dos-buracos-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:15",
-"t": "Santos abre inscrições para concurso que vai eleger Corte Carnavalesca",
-"p": "Francisco Arrais/Arquivo Prefeitura de Santos A Secretaria de Cultura de Santos abre, na próxima segunda-feira (16), as inscrições gratuitas para os concursos que vão eleger o Rei Momo, a Rainha e a Princesa do Carnaval 2027.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/especiais-santa-portal/santos-abre-inscricoes-para-concurso-que-vai-eleger-corte-carnavalesca/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:01",
-"t": "\"Eu teria pedido desculpas\", diz Nunes sobre denúncias de vice-prefeito",
-"p": "Fala aconteceu durante evento que marcou autorização para obras do VLE, na sede da Prefeitura de São Paulo, no centro da capital paulista",
-"tema": "Investimentos",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/eu-teria-pedido-desculpas-diz-nunes-sobre-denuncias-de-vice-prefeito",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:00",
-"t": "Cinema gratuito no Centro exibe três filmes neste fim de semana; veja quais",
-"p": "Programação gratuita do Cineteatro Bento Quirino reúne dois longas-metragens e uma mostra com cinco documentários sobre Carlos Gomes",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/lazer-e-cultura/cinema-gratuito-no-centro-exibe-tres-filmes-neste-fim-de-semana-veja-quais/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:00",
-"t": "Corridas de rua em Santos terão novas regras para percursos, horários e número de participantes",
-"p": "Divulgação/Prefeitura de Santos O limite de 15 provas anuais na orla poderá ser ampliado excepcionalmente, mediante avaliação da Semes.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/santos-baixada/corridas-de-rua-em-santos-terao-novas-regras-para-percursos-horarios-e-numero-de-participantes/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:59",
-"t": "Recém-nascido abandonado em Atibaia é encontrado em caixa de papelão; mãe é identificada",
-"p": "Foto: Reprodução Recém-nascido abandonado em Atibaia é encontrado em caixa de papelão na UPA. Polícia identifica a mãe e investiga o caso.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Atibaia"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/policia/recem-nascido-abandonado-atibaia/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:59",
-"t": "GCM prende homem por agressão com taco de bilhar à ex-companheira e filha em Brigadeiro Tobias",
-"p": "A Guarda Civil Municipal (GCM) prendeu, na tarde de quinta-feira (12), um homem de 29 anos por suspeita de agressão à sua ex-companheira, de 35 anos, e à filha dela, no bairro Brigadeiro Tobias, na Zona Leste de Sorocaba. A mulher alega que o indivíduo teria invadido a casa dela e atacado as duas com […]",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/gcm-prende-homem-por-agressao-com-taco-de-bilhar-a-ex-companheira-e-filha-em-brigadeiro-tobias/",
 "auto": true
 }
 ]
