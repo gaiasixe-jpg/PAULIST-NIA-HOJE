@@ -3,6 +3,91 @@
 "itens": [
 {
 "d": "2026-11-29",
+"h": "11:50",
+"t": "Buscas por argentina que desapareceu após chuva em Ubatuba entram no 6º dia",
+"p": "Estrangeira argentina foi arrastada por enxurrada ao tentar atravessar ponte de moto em Ubatuba durante temporal. Namorado foi achado morto",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ubatuba"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/buscas-por-argentina-que-desapareceu-apos-chuva-em-ubatuba-entram-no-6o-dia",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:42",
+"t": "Câmara de Campinas aprova reforma da Previdência em primeira votação durante sessão remota",
+"p": "Proposta aumenta a idade mínima para aposentadoria dos servidores municipais; discussão presencial foi cancelada na sexta-feira (27) em meio a protesto que fechou as entradas da Câmara",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/politica/camara-de-campinas-aprova-reforma-da-previdencia-em-primeira-votacao-durante-sessao-remota/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:36",
+"t": "Unimar abre inscrições para mestrado profissional em Administração",
+"p": "Programa tem duração de dois anos e processo seletivo composto por prova escrita e entrevista.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/unimar-abre-inscricoes-para-mestrado-profissional-em-administracao/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:33",
+"t": "Marília registra maior número de mortes associadas à meningite em cinco anos",
+"p": "Balanço epidemiológico aponta cenário distinto dos anos anteriores; idade e condições de saúde das vítimas chamam a atenção.",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/marilia-registra-maior-numero-de-mortes-associadas-a-meningite-em-cinco-anos/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:20",
+"t": "Maternidades de Marília terão reforço de quase R$ 1 milhão",
+"p": "Três unidades hospitalares foram contempladas pelo Ministério da Saúde; confira quanto cada uma receberá.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/maternidades-de-marilia-terao-reforco-de-quase-r-1-milhao/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:18",
+"t": "Semana começa com SP em alerta laranja, e a chuva pode somar 130 mm até quarta (2); frente fria está chegando",
+"p": "Oito regiões de São Paulo estão em alerta laranja do INMET neste domingo, com 50 a 100 mm por dia. A Defesa Civil ativou o gabinete de crise do El Niño e projeta chuva persistente até terça. Campinas pode somar 113 mm até quarta.",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"São Paulo",
+"Campinas"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/semana-comeca-com-sp-em-alerta-laranja-e-a-chuva-pode-somar-130-mm-ate-quarta-2-frente-fria-esta-chegando/",
+"auto": true
+},
+{
+"d": "2026-11-29",
 "h": "11:08",
 "t": "Prefeitura de Itu abre concurso público com 94 vagas e salários de até R$ 18,8 mil",
 "p": "Foto: Depositphotos Oportunidades contemplam 95 cargos e exigem escolaridade que vai do ensino fundamental incompleto ao superior; inscrições seguem até fevereiro de 2027",
@@ -41,6 +126,30 @@
 ],
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/motorista-embriagado-bate-na-traseira-de-moto-da-gcm-e-fere-agente-na-avenida-philadelpho-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:00",
+"t": "Pedágio na Anchieta-Imigrantes passa a ser cobrado por pórticos em 1º de dezembro e terá tarifa de até R$ 40,60",
+"p": "O Sistema Anchieta-Imigrantes (SAI) começa a operar com pórticos eletrônicos de cobrança em 1º de dezembro, substituindo as praças físicas nas rodovias Anchieta e Imigrantes. Com a mudança, veículos de passeio pagarão R$ 20,30 por sentido. O valor total de ida e volta continuará em R$ 40,60. A nova tecnologia…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/pedagio-na-anchieta-imigrantes-passa-a-ser-cobrado-por-porticos-em-1o-de-dezembro-e-tera-tarifa-de-ate-r-4060/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:00",
+"t": "Construção civil supera 200 mil novos empregos em 2026 e litoral de SP vive expectativa com obras residenciais e projetos bilionários",
+"p": "A construção civil brasileira encerrou os primeiros nove meses de 2026 com saldo positivo de 207.434 empregos com carteira assinada, segundo dados do Novo Cadastro Geral de Empregados e Desempregados (Novo Caged), do Ministério do Trabalho e Emprego (MTE). O desempenho coloca o setor entre os principais…",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/construcao-civil-supera-200-mil-novos-empregos-em-2026-e-litoral-de-sp-vive-expectativa-com-obras-residenciais-e-projetos-bilionarios/",
 "auto": true
 },
 {
@@ -139,6 +248,18 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/policia/homem-furta-chocolates-e-volta-ao-mesmo-supermercado-em-menos-de-duas-horas/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "10:13",
+"t": "El Niño prepara Natal com calor até 6 ºC acima da média no Brasil; Sul deve sofrer com chuvas",
+"p": "Dezembro de 2026 deve ter calor de 1 °C a 3 °C acima da média em quase todo o Brasil, com picos de 6 °C na primeira semana. A chuva se concentra no Sul, e o Natal deve ser quente, com tempo mais seco no restante do país, segundo o ECMWF.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/el-nino-prepara-natal-com-calor-ate-6-o-acima-da-media-no-brasil-sul-deve-sofrer-com-chuvas/",
 "auto": true
 },
 {

@@ -1,12 +1,14 @@
 {
-"atualizado": "2026-11-29T11:13:45-03:00",
-"novos_nesta_coleta": 17,
+"atualizado": "2026-11-29T11:57:39-03:00",
+"novos_nesta_coleta": 16,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
+"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "Tribuna de Jundiaí",
 "NetCampos",
+"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
@@ -29,10 +31,6 @@
 ],
 "fontes_com_erro": [
 {
-"fonte": "Gazeta de S.Paulo",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -42,10 +40,6 @@
 },
 {
 "fonte": "A Tribuna",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Diário do Litoral",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
@@ -62,6 +56,91 @@
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "11:50",
+"t": "Buscas por argentina que desapareceu após chuva em Ubatuba entram no 6º dia",
+"p": "Estrangeira argentina foi arrastada por enxurrada ao tentar atravessar ponte de moto em Ubatuba durante temporal. Namorado foi achado morto",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ubatuba"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/buscas-por-argentina-que-desapareceu-apos-chuva-em-ubatuba-entram-no-6o-dia",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:42",
+"t": "Câmara de Campinas aprova reforma da Previdência em primeira votação durante sessão remota",
+"p": "Proposta aumenta a idade mínima para aposentadoria dos servidores municipais; discussão presencial foi cancelada na sexta-feira (27) em meio a protesto que fechou as entradas da Câmara",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/politica/camara-de-campinas-aprova-reforma-da-previdencia-em-primeira-votacao-durante-sessao-remota/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:36",
+"t": "Unimar abre inscrições para mestrado profissional em Administração",
+"p": "Programa tem duração de dois anos e processo seletivo composto por prova escrita e entrevista.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/unimar-abre-inscricoes-para-mestrado-profissional-em-administracao/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:33",
+"t": "Marília registra maior número de mortes associadas à meningite em cinco anos",
+"p": "Balanço epidemiológico aponta cenário distinto dos anos anteriores; idade e condições de saúde das vítimas chamam a atenção.",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/marilia-registra-maior-numero-de-mortes-associadas-a-meningite-em-cinco-anos/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:20",
+"t": "Maternidades de Marília terão reforço de quase R$ 1 milhão",
+"p": "Três unidades hospitalares foram contempladas pelo Ministério da Saúde; confira quanto cada uma receberá.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/maternidades-de-marilia-terao-reforco-de-quase-r-1-milhao/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:18",
+"t": "Semana começa com SP em alerta laranja, e a chuva pode somar 130 mm até quarta (2); frente fria está chegando",
+"p": "Oito regiões de São Paulo estão em alerta laranja do INMET neste domingo, com 50 a 100 mm por dia. A Defesa Civil ativou o gabinete de crise do El Niño e projeta chuva persistente até terça. Campinas pode somar 113 mm até quarta.",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"São Paulo",
+"Campinas"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/semana-comeca-com-sp-em-alerta-laranja-e-a-chuva-pode-somar-130-mm-ate-quarta-2-frente-fria-esta-chegando/",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "11:08",
@@ -102,6 +181,30 @@
 ],
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/motorista-embriagado-bate-na-traseira-de-moto-da-gcm-e-fere-agente-na-avenida-philadelpho-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:00",
+"t": "Pedágio na Anchieta-Imigrantes passa a ser cobrado por pórticos em 1º de dezembro e terá tarifa de até R$ 40,60",
+"p": "O Sistema Anchieta-Imigrantes (SAI) começa a operar com pórticos eletrônicos de cobrança em 1º de dezembro, substituindo as praças físicas nas rodovias Anchieta e Imigrantes. Com a mudança, veículos de passeio pagarão R$ 20,30 por sentido. O valor total de ida e volta continuará em R$ 40,60. A nova tecnologia…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/pedagio-na-anchieta-imigrantes-passa-a-ser-cobrado-por-porticos-em-1o-de-dezembro-e-tera-tarifa-de-ate-r-4060/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:00",
+"t": "Construção civil supera 200 mil novos empregos em 2026 e litoral de SP vive expectativa com obras residenciais e projetos bilionários",
+"p": "A construção civil brasileira encerrou os primeiros nove meses de 2026 com saldo positivo de 207.434 empregos com carteira assinada, segundo dados do Novo Cadastro Geral de Empregados e Desempregados (Novo Caged), do Ministério do Trabalho e Emprego (MTE). O desempenho coloca o setor entre os principais…",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/construcao-civil-supera-200-mil-novos-empregos-em-2026-e-litoral-de-sp-vive-expectativa-com-obras-residenciais-e-projetos-bilionarios/",
 "auto": true
 },
 {
@@ -200,6 +303,18 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/policia/homem-furta-chocolates-e-volta-ao-mesmo-supermercado-em-menos-de-duas-horas/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "10:13",
+"t": "El Niño prepara Natal com calor até 6 ºC acima da média no Brasil; Sul deve sofrer com chuvas",
+"p": "Dezembro de 2026 deve ter calor de 1 °C a 3 °C acima da média em quase todo o Brasil, com picos de 6 °C na primeira semana. A chuva se concentra no Sul, e o Natal deve ser quente, com tempo mais seco no restante do país, segundo o ECMWF.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/el-nino-prepara-natal-com-calor-ate-6-o-acima-da-media-no-brasil-sul-deve-sofrer-com-chuvas/",
 "auto": true
 },
 {
@@ -55093,130 +55208,6 @@
 ],
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/tj-determina-reabertura-de-acesso-a-comunidade-campo-alegre-em-valentim-gentil/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:19",
-"t": "Atividades físicas nas UBSs de Sorocaba beneficiam saúde física e mental de pessoas idosas",
-"p": "Programa favorece a prevenção de doenças crônicas e a autonomia dos participantes A Prefeitura de Sorocaba oferece atividades físicas voltadas a pessoas idosas em suas Unidades Básicas de Saúde (UBSs), que movimentam participantes em diferentes bairros da cidade. Mais do que os benefícios ao corpo, como a…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/atividades-fisicas-nas-ubss-de-sorocaba-beneficiam-saude-fisica-e-mental-de-pessoas-idosas/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:10",
-"t": "\"Se houver recurso irá ao plenário\", diz Gilmar Mendes sobre 2º turno no RJ",
-"p": "Ministro do STF, Gilmar Mendes participou nesta sexta-feira (13/11) no IDP Debates em SP e comentou sobre as eleições no Rio de Janeiro",
-"tema": "Eleições",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/se-houver-recurso-ira-ao-plenario-diz-gilmar-mendes-sobre-2o-turno-no-rj",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:08",
-"t": "Em meio à crise na PF, Gilmar diz confiar no \"discernimento\" de Andrei",
-"p": "Gilmar Mendes, ministro do STF, afirmou durante evento em São Paulo nesta sexta-feira (13/11) que confia na Polícia Federal (PF)",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/em-meio-a-crise-na-pf-gilmar-diz-confiar-no-discernimento-de-andrei",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:02",
-"t": "Justiça suspende eleição on-line de Conselhos Participativos de São Paulo",
-"p": "Juíza determinou nessa quinta-feira (12/11), a suspensão da votação on-line para os Conselhos Participativos da capital paulista",
-"tema": "Eleições",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/justica-suspende-eleicao-on-line-de-conselhos-participativos-de-sao-paulo",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "14:01",
-"t": "Soluções para as cidades são foco do segundo dia do Fomenta 2026",
-"p": "Segurança, sustentabilidade e crédito foram temas discutidos no encontro; evento recebeu ontem o governador do Estado",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/conteudo-patrocinado/amppesp/solucoes-para-as-cidades-sao-foco-do-segundo-dia-do-fomenta-2026/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "13:56",
-"t": "Inmet emite alerta de tempestade para região durante o fim de semana",
-"p": "Aviso amarelo prevê chuva intensa, ventos de até 60 km/h e possibilidade de granizo, principalmente no domingo (15)",
-"tema": "Meio ambiente",
-"s": "anunciado",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/inmet-emite-alerta-de-tempestade-para-regiao-durante-o-fim-de-semana/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "13:55",
-"t": "Seminário do Café discutirá produção e mercado no Vale do Ribeira",
-"p": "Cafeicultura",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Ribeira"
-],
-"src": "Prefeitura de Registro",
-"u": "https://registro.sp.gov.br/seminario-do-cafe-discutira-producao-e-mercado-no-vale-do-ribeira/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "13:50",
-"t": "Taubaté oferece 12 vagas de emprego; salários chegam a R$3,9 mil",
-"p": "Lista atualizada pelo PAT reúne oportunidades em 12 funções, com exigências que variam entre ensino fundamental e médio e experiência de até seis meses",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Taubaté"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/vale-do-paraiba/taubate-oferece-12-vagas-de-emprego-salarios-chegam-a-r39-mil.html",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "13:47",
-"t": "Mogi-Bertioga tem interdição parcial entre os quilômetros 75 e 92 nesta sexta-feira (13)",
-"p": "Trecho em Bertioga recebe obras na pista; demais segmentos monitorados apresentam tráfego normal e tempo encoberto nos dois sentidos",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Bertioga"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/rodoviamogibertioga/mogi-bertioga-tem-interdicao-parcial-entre-os-quilometros-75-e-92-nesta-sexta-feira-13.html",
 "auto": true
 }
 ]
