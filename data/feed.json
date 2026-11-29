@@ -1,11 +1,12 @@
 {
-"atualizado": "2026-11-29T08:56:08-03:00",
-"novos_nesta_coleta": 33,
+"atualizado": "2026-11-29T10:09:36-03:00",
+"novos_nesta_coleta": 23,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
 "Gazeta de S.Paulo",
 "Diário do Grande ABC",
+"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
 "Diário do Litoral",
@@ -13,12 +14,14 @@
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
+"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
 "Portal Sorocaba.com",
+"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -27,16 +30,12 @@
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
 "Diário Oficial (via Alesp)",
-"Diários Oficiais municipais (Querido Diário, 82 cidades com edição recente)"
+"Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
 {
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "O Diário de Mogi",
-"erro": "HTTP Error 415: Unsupported Media Type"
 },
 {
 "fonte": "A Tribuna",
@@ -45,17 +44,207 @@
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Gazeta de Rio Preto",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
-"fonte": "Jornal Ita News",
-"erro": "HTTP Error 415: Unsupported Media Type"
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "10:00",
+"t": "Encontros para discutir sobre o futuro dos museus paulistas acontece a partir desta semana",
+"p": "Atividades serão realizadas em Campinas nos dias 1º e 2 de dezembro, na Unicamp e na Prefeitura; encontros vão reunir profissionais do setor para discutir políticas públicas e preservação de acervos",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/lazer-e-cultura/encontros-para-discutir-sobre-o-futuro-dos-museus-paulistas-acontece-a-partir-desta-semana/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:58",
+"t": "Obituário | Falecimentos registrados neste domingo (29/11) em Marília e região",
+"p": "Serviços funerários divulgaram os falecimentos registrados em Marília e região neste domingo, 29 de novembro de 2026.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-neste-domingo-29-11-em-marilia-e-regiao/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:51",
+"t": "Previsão do tempo em Ribeirão Preto: domingo (29) tem máxima de 31°C e chuva",
+"p": "Climatempo aponta acumulado de 10,4 milímetros durante o dia e à noite; Defesa Civil alerta para raios, rajadas de vento e queda de granizo em pontos isolados de São Paulo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto",
+"São Paulo"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/previsao-do-tempo-em-ribeirao-preto-domingo-29-tem-maxima-de-31c-e-chuva/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:50",
+"t": "Homem causa tumulto em Upa, danifica porta e tenta atacar médico em Rio Preto",
+"p": "Homem de 38 anos acompanhava uma mulher em atendimento quando se exaltou",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/homem-causa-tumulto-em-upa-danifica-porta-e-tenta-atacar-medico-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:48",
+"t": "Festa da Uva 2027: Jundiaí se prepara para celebrar suas tradições em janeiro",
+"p": "Festa da Uva celebra a safra da Uva Niagara Rosada de Jundiahy - Foto: Prefeitura de Jundiaí 42ª edição da Festa da Uva e 13ª Expo Vinhos será realizada de 14 de janeiro a 7 de fevereiro, no Parque da Uva, com entrada gratuita, atrações culturais, gastronomia e atividades para toda a família",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/noticias/festa-da-uva-2027-jundiai-programacao-janeiro-fevereiro/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:41",
+"t": "Suspeito de agredir companheira com cabos de vassoura é preso em Itaquaquecetuba",
+"p": "Vítima conseguiu acionar a Polícia Militar utilizando um pedido de pizza como código de socorro",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Itaquaquecetuba"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/policia/suspeito-de-agredir-companheira-com-cabos-de-vassoura-e-preso-em-itaquaquecetuba/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:30",
+"t": "Mega-Sena 3092 sorteia R$ 82 milhões neste domingo; veja horário e como jogar",
+"p": "Foto: Depositphotos Prêmio acumulou após o concurso 3091; extração é às 11h, no Espaço da Sorte, em São Paulo",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/loterias/sorteio-mega-sena-concurso-3092/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:28",
+"t": "Quina Friday 7173 sorteia R$ 80 milhões neste domingo; apostas vão até as 10h30",
+"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Concurso especial da Quina tem aposta simples a R$ 2,50 e prêmio que não acumula; sorteio é às 11h",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/loterias/sorteio-quina-concurso-7173/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:14",
+"t": "Balsa de Ilhabela tem tempo padrão de espera nesta manhã de domingo (29)",
+"p": "Travessia registra 30 minutos de espera em ambos os lados e opera com seis embarcações sob chuva; aviso da Acquavias pede atenção à maré",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/balsas/ilhabela/balsa-de-ilhabela-tem-tempo-padrao-de-espera-nesta-manha-de-domingo-29.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:09",
+"t": "Polícia recupera dois caminhões com cargas de R$ 1 milhão em São Bernardo",
+"p": "Ação do 24º Batalhão de Polícia Militar Metropolitano, sediado em Diadema, por meio da Força Tática, prenderam ainda um homem",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Diadema",
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371368/policia-recupera-dois-caminhoes-com-cargas-de-rs-1-milhao-em-sao-bernardo",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:00",
+"t": "Após 41 anos de espera, 49 famílias do Loteamento Antenor Azzoni recebem matrículas de seus imóveis",
+"p": "Entrega de matrículas aos moradores do Loteamento Antenor Azzoni – Mato Dentro - Foto: Prefeitura de Jundiaí Moradores do bairro Mato Dentro receberam os documentos de propriedade neste sábado (28); regularização garante segurança jurídica e encerra uma espera iniciada há mais de quatro décadas",
+"tema": "Política",
+"s": "entregue",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/49-familias-recebem-matriculas-imoveis-loteamento-antenor-azzoni-jundiai/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:00",
+"t": "ZCAS deve provocar chuva volumosa em SP na primeira semana de dezembro; veja previsão",
+"p": "ZCAS deve provocar chuva frequente entre 29 de novembro e 5 de dezembro, com acumulados que podem chegar a 200 milímetros em regiões do estado de SP",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/zcas-deve-provocar-chuva-volumosa-em-sp-na-primeira-semana-de-dezembro-veja-previsao/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "09:00",
+"t": "Câmara de Campinas realiza três sessões online neste domingo para votar reforma da Previdência",
+"p": "Reuniões da Câmara serão online e também vão analisar mudanças na Lei Orgânica para adequação às novas regras do Sistema Tributário Nacional",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/politica/camara-de-campinas-realiza-tres-sessoes-online-neste-domingo-para-votar-reforma-da-previdencia/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "08:58",
+"t": "Rodovia dos Tamoios tem dois trechos bloqueados devido a prova de ciclismo nesta, manhã de domingo (29)",
+"p": "Serra nova e contornos têm bloqueio para prova; tráfego no sentido São José dos Campos usa a serra antiga e liberação ocorre às 9h30 e às 12h",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São José dos Campos"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/rodoviasdostamoios/rodovia-dos-tamoios-tem-dois-trechos-bloqueados-devido-a-prova-de-ciclismo-nesta-manha-de-domingo-29.html",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "08:30",
@@ -68,6 +257,20 @@
 ],
 "src": "Diário do Litoral",
 "u": "https://www.diariodolitoral.com.br/brasil/guaruja-ativa-protocolo-especial-contra-deslizamentos-e-enchentes-por-conta-do-el-nino-e-estende-atuacao-da-defesa-civil-ate-abril-de-2027/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "08:10",
+"t": "Moradores do Jardim Oratório realizam sonho de aprender a ler após os 60 anos em Mauá",
+"p": "População contam histórias na busca pelo ensino",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Mauá"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371354/moradores-do-jardim-oratorio-realizam-sonho-de-aprender-a-ler-apos-os-60-anos-em-maua",
 "auto": true
 },
 {
@@ -123,6 +326,18 @@
 ],
 "src": "ACidade ON Campinas",
 "u": "https://www.acidadeon.com/campinas/cotidiano/campinas-tera-domingo-nublado-e-com-previsao-de-pancadas-de-chuva-a-tarde-veja-a-previsao/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "07:55",
+"t": "Defesa Civil: SP tem chuvas persistentes com risco de deslizamentos e inundações",
+"p": "",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371360/defesa-civil-sp-tem-chuvas-persistentes-com-risco-de-deslizamentos-e-inundacoes",
 "auto": true
 },
 {
@@ -54981,224 +55196,6 @@
 ],
 "src": "Prefeitura de Sorocaba",
 "u": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-supera-media-nacional-em-avaliacao-de-transparencia-publica/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:40",
-"t": "Governo de SP oferece transporte gratuito para 70 mil estudantes da rede estadual no segundo dia do Enem",
-"p": "A Secretaria da Educação do Estado de São Paulo (Seduc-SP) repetirá neste domingo (15) a oferta de transporte gratuito para cerca de 70 mil alunos da rede estadual que participam do segundo e último dia de provas do Exame Nacional do Ensino Médio (Enem). Para garantir que os candidatos cheguem aos locais de exame…",
-"tema": "Educação",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/governo-de-sp-oferece-transporte-gratuito-para-70-mil-estudantes-da-rede-estadual-no-segundo-dia-do-enem/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:38",
-"t": "Mudanças de comportamento em idosos podem ser o primeiro sinal de pneumonia, alertam especialistas",
-"p": "O envelhecimento natural do sistema imunológico torna a população idosa mais suscetível a infecções respiratórias graves, exigindo atenção redobrada de familiares e cuidadores. Segundo especialistas do Instituto de Assistência Médica ao Servidor Público Estadual (Iamspe) de São Paulo, a pneumonia nessa faixa etária…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/mudancas-de-comportamento-em-idosos-podem-ser-o-primeiro-sinal-de-pneumonia-alertam-especialistas/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:36",
-"t": "Marília revitaliza praça na Vila Jardim e anuncia melhorias na iluminação",
-"p": "Serviços incluem pintura de calçadas e muretas e plantio de grama; melhorias na iluminação pública ainda serão realizadas.",
-"tema": "Geral",
-"s": "anunciado",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/marilia-revitaliza-praca-na-vila-jardim-e-anuncia-melhorias-na-iluminacao/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:35",
-"t": "Governo de São Paulo prevê investimento recorde de R$ 44,7 bilhões no orçamento de 2027",
-"p": "A proposta orçamentária do Governo de São Paulo para o exercício de 2027 projeta um volume histórico de R$ 44,7 bilhões em investimentos públicos, o maior valor já registrado pelo Estado. O montante previsto equivale a mais que o dobro do aplicado em 2023, primeiro ano da atual gestão, e supera em mais de quatro […]",
-"tema": "Contas públicas",
-"s": "anunciado",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/governo-de-sao-paulo-preve-investimento-recorde-de-r-447-bilhoes-no-orcamento-de-2027/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:31",
-"t": "Égua foge de pasto, se assusta com veículos e cai de 1,60 metro sobre laje de casa em construção; bombeiros levam 3 horas para resgatá-la em Minas Gerais",
-"p": "Uma égua que havia escapado de um pasto protagonizou uma ocorrência incomum na manhã de quinta-feira, 12 de novembro de 2026, em Governador Valadares, no interior de Minas Gerais. Depois de entrar em uma garagem em construção e aparentemente se assustar com a movimentação de veículos, o animal correu e caiu sobre a…",
-"tema": "Política",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/egua-foge-de-pasto-se-assusta-com-veiculos-e-cai-de-160-metro-sobre-laje-de-casa-em-construcao-bombeiros-levam-3-horas-para-resgata-la-em-minas-gerais/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:24",
-"t": "Tomate dispara e quilo chega a R$ 21; preço pesa no bolso do consumidor",
-"p": "Alta no preço do tomate está relacionada ao frio e às chuvas nas regiões produtoras; para o consumidor final, o quilo pode chegar a R$ 21",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/economia/tomate-dispara-e-quilo-chega-a-r-21-preco-pesa-no-bolso-do-consumidor/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:20",
-"t": "Prefeitura de Mogi das Cruzes realiza mutirão de limpeza e atende 24 famílias atingidas pela chuva",
-"p": "De acordo com a Defesa Civil Estadual, Mogi foi a segunda cidade mais atingidas pela chuva em São Paulo, atrás apenas da capital",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Mogi das Cruzes",
-"São Paulo"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/alto-tiete/prefeitura-de-mogi-das-cruzes-realiza-mutirao-de-limpeza-e-atende-24-familias-atingidas-pela-chuva/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:20",
-"t": "Tomate sobe quase 90% no Brasil e chega a R$ 14 em Santo André",
-"p": "No País, alimento acumula aumento de 89,76% em 2026, segundo o IBGE; excesso de chuvas prejudicou a produção e reduziu a oferta",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Santo André"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4368628/tomate-sobe-quase-90-no-brasil-e-chega-a-rs-14-em-santo-andre",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:18",
-"t": "Minha Casa, Minha Vida: prefeitura convoca selecionados para novo residencial; veja lista de documentos",
-"p": "Famílias pré-selecionadas para empreendimento do Minha Casa, Minha Vida devem apresentar documentos para análise da Caixa; veja como a Prefeitura fará o contato",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/economia/minha-casa-minha-vida-prefeitura-convoca-selecionados-para-novo-residencial-veja-lista-de-documentos/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:14",
-"t": "Marília investirá R$ 1 milhão em reforma de escola infantil na zona oeste",
-"p": "Intervenção inclui troca do telhado, reforma de banheiros e climatização das salas de aula.",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/marilia-investira-r-1-milhao-em-reforma-de-escola-infantil-na-zona-oeste/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:11",
-"t": "Tradição de Jundiaí, Festa da Uva conquista prêmio nacional de sustentabilidade",
-"p": "Foto: Prefeitura de Jundiaí Premiação nacional reconheceu iniciativa que reúne tradição agrícola, turismo, acessibilidade e participação de produtores e entidades socioassistenciais.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/tradicao-de-jundiai-festa-da-uva-conquista-premio-nacional-de-sustentabilidade/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:00",
-"t": "São Caetano incentiva idosos a utilizar serviço de saúde on-line",
-"p": "UBS Digital oferece atendimento 24 horas para casos de baixa gravidade; município tem mais de 40 mil moradores com 60 anos ou mais",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São Caetano do Sul"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4368621/sao-caetano-incentiva-idosos-a-utilizar-servico-de-saude-on-line",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "11:57",
-"t": "Ana Maria Braga: “O amor é poder baixar a guarda em um mundo que faz da vida um ringue.”",
-"p": "A sociedade contemporânea transformou a existência numa competição exaustiva. Um verdadeiro ringue de UFC onde somos constantemente compelidos a vestir armaduras pesadas. Erguer os punhos e defender a nossa reputação contra as críticas, a hostilidade e a cobrança implacável por desempenho. Vivenciamos os dias na…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/entretenimento/ana-maria-braga-o-amor-e-poder-baixar-a-guarda-em-um-mundo-que-faz-da-vida-um-ringue/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "11:48",
-"t": "Cruzamento em Santo André registra acidentes com motos em dois dias seguidos",
-"p": "Colisões aconteceram na quarta (11) e quinta-feira (12), no cruzamento da Avenida Áurea com a Rua Braúna; Secretário de Mobilidade Urbana afirma que local recebeu revitalização e reforço na sinalização",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Santo André",
-"Braúna"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4368614/cruzamento-em-santo-andre-registra-acidentes-com-motos-em-dois-dias-seguidos",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "11:48",
-"t": "Prefeitura de Jundiaí acompanha obras da TIC Trens e cobra melhorias para a cidade",
-"p": "Foto: Prefeitura de Jundiaí Durante vistoria, prefeito Gustavo Martinelli pediu ampliação de passagem inferior e recursos de compensação ambiental para o município.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/obras-tic-jundiai-melhorias/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "11:45",
-"t": "Mansão de R$ 94,5 milhões leva Neymar pai à Justiça por disputa envolvendo casa em Alphaville",
-"p": "O empresário Neymar da Silva Santos, pai do jogador Neymar, enfrenta uma ação judicial de R$ 58,9 milhões movida pela empresa que vendeu a ele uma mansão de R$ 94,5 milhões em Santana de Parnaíba, na Grande São Paulo. A disputa envolve uma casa avaliada em R$ 32 milhões, oferecida pelo empresário como parte do […]",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Santana de Parnaíba"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/mansao-de-r-945-milhoes-leva-neymar-pai-a-justica-por-disputa-envolvendo-casa-em-alphaville/",
 "auto": true
 }
 ]
