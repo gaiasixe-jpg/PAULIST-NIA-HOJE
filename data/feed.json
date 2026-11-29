@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-11-29T14:54:14-03:00",
-"novos_nesta_coleta": 19,
+"atualizado": "2026-11-29T16:01:35-03:00",
+"novos_nesta_coleta": 15,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -30,7 +30,7 @@
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
 "Diário Oficial (via Alesp)",
-"Diários Oficiais municipais (Querido Diário, 82 cidades com edição recente)"
+"Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
 {
@@ -47,6 +47,114 @@
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "15:37",
+"t": "Rodovia Padre Manoel da Nóbrega registra tráfego normal na tarde deste domingo (29)",
+"p": "Motoristas encontram trânsito livre nos dois sentidos da SP-055, nos trechos administrados pela Ecovias e pela Concessionária Novo Litoral",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/rodovia-padre-manoel-da-nobrega-registra-trafego-normal-na-tarde-deste-domingo-29.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:32",
+"t": "Saco suspeito em rio onde jovem desapareceu mobiliza GCM em Ubatuba, mas conteúdo surpreende",
+"p": "Objeto encontrado no rio Indaiá continha mandioca; buscas por Keila chegam ao sétimo dia neste domingo (29), com reforço de equipes e drones",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Ubatuba"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/saco-suspeito-em-rio-onde-jovem-desapareceu-mobiliza-gcm-em-ubatuba-mas-conteudo-surpreende.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:30",
+"t": "Programação de Natal em Ferraz reúne decoração temática, cantatas e passeios de trenzinho",
+"p": "Evento começa nesta quinta-feira (3), com a abertura do Mercado de Natal",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/programacao-de-natal-em-ferraz-reune-decoracao-tematica-cantatas-e-passeios-de-trenzinho/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:28",
+"t": "Conheça os melhores cafés de São Paulo eleitos em concurso estadual de 2026",
+"p": "Premiação realizada na capital paulista reuniu 80 municípios e elegeu os 50 cafés com maior pontuação nas modalidades arábica e canephora",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/economia/conheca-os-melhores-cafes-de-sao-paulo-eleitos-em-concurso-estadual-de-2026/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:08",
+"t": "Morre Sombra, voz marcante do Programa do Ratinho, aos 69 anos; apresentador lamenta perda de amigo com mais de 30 anos de parceria",
+"p": "O locutor Alvino Batista Soares, conhecido como Sombra do Programa do Ratinho, morreu neste domingo (29/11), aos 69 anos. A morte foi anunciada pelo apresentador Carlos Massa, o Ratinho, que publicou uma homenagem nas redes sociais. Alvino também integrava o programa de rádio Tribuna da Massa, transmitido pela…",
+"tema": "Geral",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/entretenimento/morre-sombra-voz-marcante-do-programa-do-ratinho-aos-69-anos-apresentador-lamenta-perda-de-amigo-com-mais-de-30-anos-de-parceria/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:03",
+"t": "Vereadores da oposição acionam Justiça contra sessões remotas que aprovaram reforma da Previdência em Campinas",
+"p": "Parlamentares questionam a realização das reuniões sem autorização prévia do plenário; projetos foram aprovados em primeira discussão neste domingo (29), sem a participação da oposição",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/politica/vereadores-da-oposicao-acionam-justica-contra-sessoes-remotas-que-aprovaram-reforma-da-previdencia-em-campinas/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:54",
+"t": "PT rejeita anistia a golpistas após anúncio de reunião entre Lula e Valdemar Costa Neto",
+"p": "Foto: Tânia Rêgo/Agência Brasil Presidente da sigla, Edinho Silva, afirma que governo busca apoio no Congresso, mas estabelece limites claros e nega perdão aos envolvidos nos atos de 8 de janeiro",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/politica/pt-rejeita-anistia-8-de-janeiro-reuniao-lula-valdemar/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:53",
+"t": "Santo André entrega matrículas para 270 famílias no Jardim Alzira Franco",
+"p": "Ação para moradores do Conjunto Habitacional dos Estados faz parte do programa A Casa é Sua",
+"tema": "Geral",
+"s": "entregue",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371405/santo-andre-entrega-matriculas-para-270-familias-no-jardim-alzira-franco",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "14:43",
@@ -55092,116 +55200,6 @@
 ],
 "src": "Prefeitura de Sorocaba",
 "u": "https://noticias.sorocaba.sp.gov.br/sorocaba-recebe-selo-bronze-do-programa-de-boas-praticas-em-hiv-aids/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:02",
-"t": "Autoconhecimento e espiritualidade: a importância de olhar para si antes de cuidar do outro",
-"p": "“Você cuida de todo mundo. Mas quem cuida de você?” A pergunta traz à tona uma realidade vivida por muitas pessoas: aquelas que se tornam o principal apoio emocional da família, estão sempre disponíveis para ouvir, ajudam a resolver problemas e, quase sem perceber, deixam a própria saúde emocional em segundo plano.…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/canal/viver-bem/autoconhecimento-e-espiritualidade-a-importancia-de-olhar-para-si-antes-de-cuidar-do-outro/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:02",
-"t": "Evento de adoção de cães do Canil Municipal de Sorocaba é levado ao Carrefour Sônia Maria neste sábado (14)",
-"p": "A Prefeitura de Sorocaba, por meio da Secretaria do Meio Ambiente, Proteção e Bem-Estar Animal (Sema), realizará, neste sábado (14), das 9h às 13h, o evento de adoção de cães do Canil Municipal no Carrefour Sônia Maria, localizado na Avenida Brasil, 376, na Vila Carvalho. A campanha municipal de adoção responsável…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/evento-de-adocao-de-caes-do-canil-municipal-de-sorocaba-e-levado-ao-carrefour-sonia-maria-neste-sabado-14/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:00",
-"t": "Polícia Civil prende dupla suspeita de invadir condomínio de luxo e roubar R$ 52 mil em joias",
-"p": "Dois homens, de 23 e 31 anos, foram presos pela Polícia Civil nesta sexta-feira (13) sob suspeita de envolvimento em uma invasão seguida de roubo a um condomínio residencial em Higienópolis, bairro nobre da região central de São Paulo. A identificação da dupla foi possível após a análise das imagens gravadas pelo…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/policia-civil-prende-dupla-suspeita-de-invadir-condominio-de-luxo-e-roubar-r-52-mil-em-joias/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:00",
-"t": "Cubatão recebe espetáculo em homenagem a Edmundo Villani-Côrtes",
-"p": "Divulgação/Prefeitura de Cubatão O Teatro Municipal Zanzalá, em Cubatão, apresenta neste sábado (14), a partir das 19h, o espetáculo “Edmundo Entre Villas e Côrtes”.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Cubatão"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/1077-fm/cubatao-recebe-espetaculo-em-homenagem-a-edmundo-villani-cortes/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:00",
-"t": "Super Park chega a São Vicente trazendo atrações de lazer",
-"p": "Divulgação/Prefeitura de São Vicente Além das atrações voltadas para quem gosta de adrenalina, o Super Park em São Vicente também contará com brinquedos infantis.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São Vicente"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/noticias/super-park-chega-a-sao-vicente-trazendo-atracoes-de-lazer/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:59",
-"t": "GCM prende homem por tráfico de drogas no Jardim Nova Manchester",
-"p": "A Guarda Civil Municipal (GCM) de Sorocaba prendeu um homem, de 41 anos de idade, por tráfico de drogas, na noite desta quinta-feira (12), durante patrulhamento preventivo no Jardim Nova Manchester, Zona Oeste da cidade. A equipe foi procurada por um munícipe, que relatou movimentação suspeita na Rua Januário…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/gcm-prende-homem-por-trafico-de-drogas-no-jardim-nova-manchester/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:57",
-"t": "Instabilidade, temporais e abafamento: próximos 3 dias no litoral de SP obrigam as pessoas a usar um guarda-chuva; sensação térmica chega aos 30 ºC",
-"p": "Três dias de instabilidade, temporais e abafamento. Desse sábado, dia 14 de novembro, até a segunda, dia 16, quem for sair de casa no litoral de SP deve levar o guarda-chuva. Toda a região poderá ter temporais se formando a qualquer hora do dia ou da noite graças a um corredor de umidade na atmosfera. […]",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/instabilidade-temporais-e-abafamento-proximos-3-dias-no-litoral-de-sp-obrigam-as-pessoas-a-usar-um-guarda-chuva-sensacao-termica-chega-aos-30-oc/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "15:53",
-"t": "Incêndio em Salto: fábrica diz que prioridade é segurança dos colaboradores",
-"p": "Empresa de tintas e solventes afirmou que acompanha o caso junto às autoridades e que prioridade é o bem-estar de todos os envolvidos",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Salto"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/incendio-em-salto-fabrica-diz-que-prioridade-e-seguranca-dos-colaboradores",
 "auto": true
 }
 ]

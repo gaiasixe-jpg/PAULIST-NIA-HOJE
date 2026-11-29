@@ -3,6 +3,114 @@
 "itens": [
 {
 "d": "2026-11-29",
+"h": "15:37",
+"t": "Rodovia Padre Manoel da Nóbrega registra tráfego normal na tarde deste domingo (29)",
+"p": "Motoristas encontram trânsito livre nos dois sentidos da SP-055, nos trechos administrados pela Ecovias e pela Concessionária Novo Litoral",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/rodovia-padre-manoel-da-nobrega-registra-trafego-normal-na-tarde-deste-domingo-29.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:32",
+"t": "Saco suspeito em rio onde jovem desapareceu mobiliza GCM em Ubatuba, mas conteúdo surpreende",
+"p": "Objeto encontrado no rio Indaiá continha mandioca; buscas por Keila chegam ao sétimo dia neste domingo (29), com reforço de equipes e drones",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Ubatuba"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/saco-suspeito-em-rio-onde-jovem-desapareceu-mobiliza-gcm-em-ubatuba-mas-conteudo-surpreende.html",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:30",
+"t": "Programação de Natal em Ferraz reúne decoração temática, cantatas e passeios de trenzinho",
+"p": "Evento começa nesta quinta-feira (3), com a abertura do Mercado de Natal",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/programacao-de-natal-em-ferraz-reune-decoracao-tematica-cantatas-e-passeios-de-trenzinho/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:28",
+"t": "Conheça os melhores cafés de São Paulo eleitos em concurso estadual de 2026",
+"p": "Premiação realizada na capital paulista reuniu 80 municípios e elegeu os 50 cafés com maior pontuação nas modalidades arábica e canephora",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/economia/conheca-os-melhores-cafes-de-sao-paulo-eleitos-em-concurso-estadual-de-2026/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:08",
+"t": "Morre Sombra, voz marcante do Programa do Ratinho, aos 69 anos; apresentador lamenta perda de amigo com mais de 30 anos de parceria",
+"p": "O locutor Alvino Batista Soares, conhecido como Sombra do Programa do Ratinho, morreu neste domingo (29/11), aos 69 anos. A morte foi anunciada pelo apresentador Carlos Massa, o Ratinho, que publicou uma homenagem nas redes sociais. Alvino também integrava o programa de rádio Tribuna da Massa, transmitido pela…",
+"tema": "Geral",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/entretenimento/morre-sombra-voz-marcante-do-programa-do-ratinho-aos-69-anos-apresentador-lamenta-perda-de-amigo-com-mais-de-30-anos-de-parceria/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "15:03",
+"t": "Vereadores da oposição acionam Justiça contra sessões remotas que aprovaram reforma da Previdência em Campinas",
+"p": "Parlamentares questionam a realização das reuniões sem autorização prévia do plenário; projetos foram aprovados em primeira discussão neste domingo (29), sem a participação da oposição",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/politica/vereadores-da-oposicao-acionam-justica-contra-sessoes-remotas-que-aprovaram-reforma-da-previdencia-em-campinas/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:54",
+"t": "PT rejeita anistia a golpistas após anúncio de reunião entre Lula e Valdemar Costa Neto",
+"p": "Foto: Tânia Rêgo/Agência Brasil Presidente da sigla, Edinho Silva, afirma que governo busca apoio no Congresso, mas estabelece limites claros e nega perdão aos envolvidos nos atos de 8 de janeiro",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/politica/pt-rejeita-anistia-8-de-janeiro-reuniao-lula-valdemar/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "14:53",
+"t": "Santo André entrega matrículas para 270 famílias no Jardim Alzira Franco",
+"p": "Ação para moradores do Conjunto Habitacional dos Estados faz parte do programa A Casa é Sua",
+"tema": "Geral",
+"s": "entregue",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4371405/santo-andre-entrega-matriculas-para-270-familias-no-jardim-alzira-franco",
+"auto": true
+},
+{
+"d": "2026-11-29",
 "h": "14:43",
 "t": "Polícia apreende celular e arma de airsoft após ameaça de massacre a escola",
 "p": "Mensagens em grupos de estudantes levaram a denúncia de possível ameaça de ataque a tiros em escola estadual de Miracatu (SP)",
