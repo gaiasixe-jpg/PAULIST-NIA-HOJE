@@ -1,27 +1,22 @@
 {
-"atualizado": "2026-11-29T10:09:36-03:00",
-"novos_nesta_coleta": 23,
+"atualizado": "2026-11-29T11:13:45-03:00",
+"novos_nesta_coleta": 17,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
-"Gazeta de S.Paulo",
 "Diário do Grande ABC",
-"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
-"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
-"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
 "Portal Sorocaba.com",
-"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -34,19 +29,179 @@
 ],
 "fontes_com_erro": [
 {
+"fonte": "Gazeta de S.Paulo",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "O Diário de Mogi",
+"erro": "HTTP Error 415: Unsupported Media Type"
 },
 {
 "fonte": "A Tribuna",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "Diário do Litoral",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Gazeta de Rio Preto",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
+"fonte": "Jornal Ita News",
+"erro": "HTTP Error 415: Unsupported Media Type"
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "11:08",
+"t": "Prefeitura de Itu abre concurso público com 94 vagas e salários de até R$ 18,8 mil",
+"p": "Foto: Depositphotos Oportunidades contemplam 95 cargos e exigem escolaridade que vai do ensino fundamental incompleto ao superior; inscrições seguem até fevereiro de 2027",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Itu"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/economia/empregos/concurso-publico-itu-94-vagas-salarios-ate-18-mil/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:03",
+"t": "Prestador de serviços pega notebook de comércio e exige R$ 500 para devolver equipamento em Rio Preto",
+"p": "Um comerciante de 31 anos registrou um boletim de ocorrência por ameaça após um prestador de serviços retirar um notebook de sua empresa de delivery de comida japonesa e exigir R$ 500 para devolvê-lo, na manhã deste sábado (28), no bairro Parque Industrial, em São José do Rio Preto. O equipamento é avaliado em…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/prestador-de-servicos-pega-notebook-de-comercio-e-exige-r-500-para-devolver-equipamento-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "11:01",
+"t": "Motorista embriagado bate na traseira de moto da GCM e fere agente na Avenida Philadelpho, em Rio Preto",
+"p": "Um guarda civil municipal de 41 anos ficou ferido após a motocicleta oficial da corporação ser atingida na traseira por um carro na noite deste sábado (28), na Avenida Philadelpho Manoel Gouveia Neto, em São José do Rio Preto. O condutor do automóvel, um montador de 46 anos, realizou o teste do bafômetro, que…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/motorista-embriagado-bate-na-traseira-de-moto-da-gcm-e-fere-agente-na-avenida-philadelpho-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "10:59",
+"t": "Mega-Sena sorteia R$ 82 milhões neste domingo (29); acompanhe ao vivo",
+"p": "Concurso 3.092 da Mega-Sena ocorre às 11h, em São Paulo, após prêmio acumular na última quinta-feira; aposta simples custa R$ 6,00 e pode ser feita com seis números",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/economia/mega-sena-sorteia-82-milhoes-neste-domingo-29-acompanhe-ao-vivo/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "10:54",
+"t": "Justiça de SP manda barragem abrir comportas em temporais sob pena de multa",
+"p": "Operada pela empresa Raízen, a Barragem Leopoldina fica na região do Rio Capivari, entre Rafard e Capivari, no interior de São Paulo",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Rafard"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/justica-de-sp-manda-barragem-abrir-comportas-em-temporais-sob-pena-de-multa",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "10:47",
+"t": "Jundiaí conclui etapa de definição das propostas que irão compor o Plano Municipal de Educação 2026-2036",
+"p": "Foto: Prefeitura de Jundiaí Plenária realizada no Complexo Argos reuniu representantes da Educação e da sociedade civil para votar propostas que vão orientar as políticas educacionais do município até 2036",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/plano-municipal-educacao-jundiai-2026-2036-2/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "10:31",
+"t": "Mãe de Lorenzo emociona com vídeo em homenagem ao filho que faria oito anos",
+"p": "Menino assassinado em fevereiro de 2024, no distrito de Lácio, teve a memória eternizada no nome da escola onde estudava.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/mae-de-lorenzo-emociona-com-video-em-homenagem-ao-filho-que-faria-oito-anos/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "10:29",
+"t": "1º pagamento do 13º salário: confira regras, calendário e como calcular a parcela sem descontos",
+"p": "Depósito da cota inicial deve ser feito até 30 de novembro sem retenções de impostos; segunda parcela com descontos ocorre até 18 de dezembro",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/economia/1o-pagamento-do-13o-salario-regras-calendario-calculos/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "10:20",
+"t": "Idoso denuncia dívida de R$ 38 mil após baixar aplicativo em Marília",
+"p": "Ocorrência foi registrada na CPJ e será apurada pela Polícia Civil de Marília Vítima diz que precisou trocar de celular e constatou movimentações financeiras não reconhecidas na conta bancária.",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/idoso-denuncia-divida-de-r-38-mil-apos-baixar-aplicativo-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "10:15",
+"t": "Homem furta chocolates e volta ao mesmo supermercado em menos de duas horas",
+"p": "Suspeito foi preso pela Polícia Militar Acusado foi preso na segunda tentativa; gerente relatou episódio semelhante seis dias antes.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/homem-furta-chocolates-e-volta-ao-mesmo-supermercado-em-menos-de-duas-horas/",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "10:00",
@@ -55062,140 +55217,6 @@
 ],
 "src": "Costa Norte",
 "u": "https://costanorte.com.br/estradas/rodoviamogibertioga/mogi-bertioga-tem-interdicao-parcial-entre-os-quilometros-75-e-92-nesta-sexta-feira-13.html",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "13:39",
-"t": "Rodovia Oswaldo Cruz mantém tráfego normal nesta sexta-feira (13)",
-"p": "Motoristas encontram boas condições de circulação entre Taubaté e Ubatuba; trecho de serra permanece sujeito à formação de neblina",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Taubaté",
-"Ubatuba"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/sp-125-oswaldo-cruz/rodovia-oswaldo-cruz-mantem-trafego-normal-nesta-sexta-feira-13.html",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "13:33",
-"t": "Justiça manda SP pagar traslado e funeral de jovem morto rendido por PMs",
-"p": "Corpo de Jeferson de Sousa Santos está há mais de um ano no IML esperando traslado para Alagoas. PMs irão a Tribunal do Júri",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/justica-manda-sp-pagar-traslado-e-funeral-de-jovem-morto-rendido-por-pms",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "13:31",
-"t": "GCM detém rapaz de 19 anos com 170 porções de drogas no Jd. Alegria",
-"p": "Foto: GCM A Guarda Civil Municipal (GCM) de Sorocaba deteve, na manhã de quinta-feira (12), um rapaz de 19 anos, por tráfico de drogas no Jd. Alegria, região do Éden, Zona Leste da cidade. Com ele, foram encontradas 170 porções de entorpecentes. A equipe realizava patrulhamento nos arredores do Centro de Educação…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/gcm-detem-rapaz-de-19-anos-com-170-porcoes-de-drogas-no-jd-alegria/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "13:00",
-"t": "Após ajuste fiscal, Kassab diz confiar em equipe econômica do governo Lula",
-"p": "Presidente nacional do PSD afirmou que proposta de ajuste fiscal está alinhada “com as aspirações das pessoas que geram riqueza” no país",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/apos-ajuste-fiscal-kassab-diz-confiar-em-equipe-economica-do-governo-lula",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "13:00",
-"t": "Defesa Civil emite alerta severo para chuva com raios, vento e granizo em SP",
-"p": "A Defesa Civil emitiu um alerta severo para chuva nas zonas oeste e central de São Paulo nesta sexta-feira (13/11), com possibilidade de raios, ventos fortes e granizo. A instabilidade também pode atingir municípios vizinhos. O órgão orienta a população a buscar abrigo durante a passagem da chuva e evitar…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/defesa-civil-emite-alerta-severo-para-chuva-com-raios-vento-e-granizo-em-sp/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "13:00",
-"t": "Geraldo Alckmin manda recado para Drauzio Varella após eleição do médico para a Academia Brasileira de Letras",
-"p": "O vice-presidente Geraldo Alckmin homenageou o médico e escritor Drauzio Varella nesta quinta-feira (12), após sua eleição para a Academia Brasileira de Letras (ABL). Também formado em medicina, Alckmin destacou a capacidade do novo imortal de aproximar temas relacionados à saúde do cotidiano dos brasileiros. Em…",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/politica/geraldo-alckmin-manda-recado-para-drauzio-varella-apos-eleicao-do-medico-para-a-academia-brasileira-de-letras/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:53",
-"t": "Cão da GCM de Sorocaba localiza maconha durante operação policial em Pilar do Sul",
-"p": "A Guarda Civil Municipal (GCM) de Sorocaba, na manhã de quinta-feira (12), prestou apoio à Polícia Civil e à Guarda Civil Municipal de Pilar do Sul,. Na ocasião, a equipe do Canil da GCM de Sorocaba localizou um ‘tijolo’ de maconha, dentro de residência na zona rural. As buscas, realizadas durante o cumprimento de…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Pilar do Sul",
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/cao-da-gcm-de-sorocaba-localiza-maconha-durante-operacao-policial-em-pilar-do-sul/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:52",
-"t": "SP tem transporte gratuito para 70 mil estudantes no 2º dia do Enem",
-"p": "Operação mobiliza cerca de 7.000 ônibus em 500 cidades sem previsão de gratuidade para atender a cerca de 70.000 estudantes no domingo",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/sp-tem-transporte-gratuito-para-70-mil-estudantes-no-2o-dia-do-enem/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:45",
-"t": "Defesa Civil de SP emite alerta severo de chuva para capital e região metropolitana",
-"p": "",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4368635/defesa-civil-de-sp-emite-alerta-severo-de-chuva-para-capital-e-regiao-metropolitana",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "12:43",
-"t": "Prefeitura de Sorocaba supera média nacional em avaliação de transparência pública",
-"p": "A Prefeitura de Sorocaba, por meio da Controladoria-Geral do Município (CGM), alcançou índice de 86,07% no Programa Nacional de Transparência Pública (PNTP). O resultado supera a média nacional, que foi de 69,6% nessa edição. O ranking foi divulgado no dia 10 de novembro, pela Associação dos Membros dos Tribunais…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-supera-media-nacional-em-avaliacao-de-transparencia-publica/",
 "auto": true
 }
 ]
