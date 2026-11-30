@@ -3,6 +3,270 @@
 "itens": [
 {
 "d": "2026-11-30",
+"h": "15:10",
+"t": "Confira como será feita a duplicação da Rio-Santos entre Bertioga e Santos",
+"p": "As intervenções previstas ao longo de aproximadamente 37 quilômetros, entre a Riviera de São Lourenço e a Rodovia Cônego Domênico Rangoni.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Bertioga"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/duplicacao-da-rio-santos/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "15:02",
+"t": "Café com açúcar, adoçante ou puro: qual é a melhor opção para a saúde?",
+"p": "Presente no café da manhã, nas pausas do trabalho e até depois das refeições, o café faz parte da rotina de muitos brasileiros. O jeito de tomar a bebida varia conforme o paladar de cada pessoa. Há quem acrescente açúcar ou adoçante para suavizar o amargor e quem prefira tomar sem adoçar, apreciando o aroma […]",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/viver-bem/cafe-com-acucar-adocante-ou-puro-qual-e-a-melhor-opcao-para-a-saude/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "15:00",
+"t": "Santos inicia campanha de prevenção ao HIV e sífilis nesta terça-feira",
+"p": "Francisco Arrais/Divulgação Prefeitura de Santos Testes gratuitos, rápidos e sigilosos de HIV e sífilis, distribuição de autotestes e ações educativas integram a programação da campanha Fique Sabendo em Santos.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/santos-inicia-campanha-de-prevencao-ao-hiv-e-sifilis-nesta-terca-feira/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:59",
+"t": "Câmara elege novo presidente na última sessão antes do recesso",
+"p": "Além da eleição, a sessão ainda terá votação do de ampliação da isenção de IPTU para pessoas com doenças graves e um financiamento de R$ 49,9 milhões para a Saúde",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/camara-elege-novo-presidente-na-ultima-sessao-antes-do-recesso/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:58",
+"t": "Jundiaí registra mais de 1,2 mil casos de HIV desde 2015 e amplia ações de prevenção",
+"p": "Autoteste é rápido, gratuito e acessível a toda a população - Foto: Prefeitura de Jundiaí Campanha Fique Sabendo intensifica a oferta de testes rápidos e leva orientações sobre prevenção às ISTs a diferentes regiões da cidade durante o mês de dezembro",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai-amplia-prevencao-hiv-sifilis-testes-gratuitos/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:51",
+"t": "Inmet alerta para tempestades e semana será de chuva na região",
+"p": "Calor e umidade devem manter o tempo instável nos primeiros dias de dezembro.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/inmet-alerta-para-tempestades-e-semana-sera-de-chuva-na-regiao/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:51",
+"t": "Segunda rodada da Copa Dezembrão de Futsal agita Macedônia nesta segunda-feira",
+"p": "Após uma abertura movimentada que somou 19 gols, a 2ª Copa Dezembrão de Futsal 2026 tem sequência nesta segunda-feira (30), em Macedônia (SP), com dois jogos programados na Quadra Poliesportiva Nivardo da Silva Castro, conhecida como “Vadim”. A rodada começa às 19h, com o duelo entre Elite e Bola de Ouro. Na…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Macedônia"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/segunda-rodada-da-copa-dezembrao-de-futsal-agita-macedonia-nesta-segunda-feira/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:51",
+"t": "Feira Africanidade valoriza cultura afro-brasileira em escola de Guarani d’Oeste",
+"p": "A EMEF “Professora Alzira do Carmo Dias Moreira”, em Guarani d’Oeste (SP), promoveu na sexta-feira (27) a terceira edição da Feira Africanidade, em uma manhã dedicada à reflexão, ao aprendizado e à valorização da cultura afro-brasileira. O encontro destacou a ancestralidade, o respeito à diversidade e o papel dos…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Guarani d'Oeste"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/feira-africanidade-valoriza-cultura-afro-brasileira-em-escola-de-guarani-doeste/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:51",
+"t": "Ouroeste promove encontros de acompanhamento para hipertensos e diabéticos em dezembro",
+"p": "A Secretaria Municipal da Saúde de Ouroeste (SP) abriu o convite para que moradores com hipertensão e diabetes participem das reuniões do Grupo de Hipertensos e Diabéticos programadas ao longo do mês de dezembro. A iniciativa busca incentivar o monitoramento contínuo da saúde, orientar sobre a adoção de hábitos…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Ouroeste"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/ouroeste-promove-encontros-de-acompanhamento-para-hipertensos-e-diabeticos-em-dezembro/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:51",
+"t": "Rua Gastronômica Artesanal integra programação do Fernatal em Fernandópolis",
+"p": "A agenda do Fernatal 2026 contará com um espaço voltado à gastronomia em Fernandópolis (SP). Entre os dias 14 e 23 de dezembro, a Rua São Paulo sediará a Rua Gastronômica Artesanal, reunindo mais de 20 expositores do município. A proposta busca transformar o trecho da via em ponto de encontro para moradores e…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/rua-gastronomica-artesanal-integra-programacao-do-fernatal-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:50",
+"t": "Moradores de Fernandópolis reclamam de fogos com barulho e cobram fiscalização",
+"p": "Moradores de diferentes bairros de Fernandópolis (SP) relatam revolta com a soltura de fogos de artifício com estampido. Segundo os relatos, diversos cachorros ficaram assustados, agitados e chegaram a passar mal com o som das explosões. A queixa também envolve o impacto sobre crianças com autismo, idosos e pessoas…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/moradores-de-fernandopolis-reclamam-de-fogos-com-barulho-e-cobram-fiscalizacao/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:39",
+"t": "Jovem morto em Guarulhos: polícia aguarda Justiça para periciar celular",
+"p": "Higor Miranda Frontelli, de 19 anos, foi encontrado morto após oito dias desaparecido. Polícia investiga circunstâncias do caso",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Guarulhos"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/jovem-morto-em-guarulhos-policia-aguarda-justica-para-periciar-celular",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:37",
+"t": "Hospital de Várzea Paulista inicia exames de colonoscopia",
+"p": "Foto: Prefeitura de Várzea Paulista Procedimentos começaram nesta segunda-feira (30), com estrutura equipada e acompanhamento de equipes médicas especializadas; iniciativa amplia o acesso da população ao exame, importante para a prevenção e o diagnóstico precoce do câncer colorretal",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Várzea Paulista"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/varzea-paulista/hospital-varzea-paulista-inicia-exames-colonoscopia/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:30",
+"t": "Cientistas encontram forma de vida dentro de um vulcão submarino na Grécia capaz de sobreviver a metais tóxicos e a doses altas de antibióticos",
+"p": "Um vulcão submarino no Mar Egeu, na Grécia, está ajudando cientistas a investigar um dos maiores desafios da saúde pública mundial: a resistência a antibióticos. Mesmo em um ambiente marcado por alta acidez, concentrações elevadas de metais e emissões de dióxido de carbono, microrganismos conseguem sobreviver e se…",
+"tema": "Saúde",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/cientistas-encontram-forma-de-vida-dentro-de-um-vulcao-submarino-na-grecia-capaz-de-sobreviver-a-metais-toxicos-e-a-doses-altas-de-antibioticos/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:29",
+"t": "Circuito de Inclusão Unimed encerra temporada 2026 em Rio Preto",
+"p": "O esporte como espaço de participação, convivência e inclusão marca a última etapa do Circuito de Inclusão Instituto Unimed 2026, que será realizada no dia 6 de dezembro, em Rio Preto. Depois de passar por Fernandópolis, Votuporanga e Olímpia, o projeto encerra sua jornada regional com uma programação que reúne…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Fernandópolis",
+"Votuporanga",
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/circuito-de-inclusao-unimed-encerra-temporada-2026-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:29",
+"t": "Beraká 2027 terá programação especial para celebrar 30 anos de história",
+"p": "O Beraká chega à sua 30ª edição em 2027 com expectativa de reunir aproximadamente 30 mil pessoas em Rio Preto. O encontro católico, com entrada gratuita, será realizado no dia 30 de maio, domingo, no Recinto de Exposições Alberto Bertelli Lucato. Promovido pela Renovação Carismática Católica da Arquidiocese de São…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/beraka-2027-tera-programacao-especial-para-celebrar-30-anos-de-historia/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:24",
+"t": "Pompeia terá evento especial de Natal na Praça da Matriz",
+"p": "Prefeitura prepara programação para reunir a população; horários e atrações ainda serão divulgados.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/pompeia-tera-evento-especial-de-natal-na-praca-da-matriz/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:20",
+"t": "Com orçamento de R$ 2,2 bilhões, quanto Marília poderá investir em obras?",
+"p": "Orçamento cresce 16,4%, mas composição das receitas e despesas ajuda a entender o que está ao alcance do município.",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/com-orcamento-de-r-22-bilhoes-quanto-marilia-podera-investir-em-obras/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "14:15",
+"t": "Filhotes de onça-pintada preta nascem no interior de SP, encantam pela pelagem escura e ajudam no programa para preservar a espécie ameaçada",
+"p": "Filhotes de onça-pintada preta",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/filhotes-de-onca-pintada-preta-nascem-no-interior-de-sp-encantam-pela-pelagem-escura-e-ajudam-no-programa-para-preservar-a-especie-ameacada/",
+"auto": true
+},
+{
+"d": "2026-11-30",
 "h": "14:04",
 "t": "Batida em poste pode custar até R$ 14 mil; Ribeirão teve 151 casos em 2026",
 "p": "Motorista identificado paga pela troca do poste; ocorrências também interrompem energia de casas, hospitais e escolas na região",
@@ -140,6 +404,18 @@
 ],
 "src": "Costa Norte",
 "u": "https://costanorte.com.br/estradas/sp-125-oswaldo-cruz/rodovia-oswaldo-cruz-tem-trafego-normal-nesta-segunda-feira-30.html",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "13:40",
+"t": "Luciano Hang, dono da Havan, revela doações de R$ 8 milhões na saúde e R$ 29 milhões nos esportes: “Oportunidades para toda a sociedade”",
+"p": "O empresário Luciano Hang anunciou em suas redes sociais um resumo dos investimentos da Havan no decorrer de 2026. Entre os setores beneficiados estão a área de saúde, com R$ 8 milhões; cultura, com R$ 12 milhões; e o esporte, com R$ 29 milhões. Na postagem no Instagram, Hang explicou que os investimentos também…",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/luciano-hang-dono-da-havan-revela-doacoes-de-r-8-milhoes-na-saude-e-r-29-milhoes-nos-esportes-oportunidades-para-toda-a-sociedade/",
 "auto": true
 },
 {
