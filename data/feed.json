@@ -1,22 +1,19 @@
 {
-"atualizado": "2026-11-30T01:28:12-03:00",
-"novos_nesta_coleta": 7,
+"atualizado": "2026-11-30T03:27:54-03:00",
+"novos_nesta_coleta": 8,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
-"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
-"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
 "Gazeta de Rio Preto",
 "Diário de Votuporanga",
-"Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
@@ -34,6 +31,10 @@
 ],
 "fontes_com_erro": [
 {
+"fonte": "Gazeta de S.Paulo",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -42,11 +43,33 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "Diário do Litoral",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Informa Noroeste",
+"erro": "<urlopen error timed out>"
 }
 ],
 "itens": [
+{
+"d": "2026-11-30",
+"h": "02:00",
+"t": "Lista de lugares que Tarcísio quer leiloar inclui cadeia e área de pesquisa",
+"p": "Projeto apresentado pelo governador à Assembleia Legislativa de São Paulo (Alesp) pede autorização para vender 58 imóveis e terrenos",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/lista-de-lugares-que-tarcisio-quer-leiloar-inclui-cadeia-e-area-de-pesquisa",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "20:43",
@@ -55194,20 +55217,6 @@
 ],
 "src": "ACidade ON Campinas",
 "u": "https://www.acidadeon.com/campinas/cotidiano/ciclista-morre-apos-ser-atingido-por-veiculo-na-anhanguera/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:55",
-"t": "Secretaria da Mulher certifica primeiras participantes do projeto de defesa pessoal para mulheres",
-"p": "Fotos: Divulgação/Secom A iniciativa, voltada para o público feminino, de prevenção e combate à violência contra a mulher conta com a parceria da Academia Gracie Barra, que participou do evento de entrega dos certificados A Prefeitura de Sorocaba, por meio da Secretaria da Mulher, ofereceu às primeiras…",
-"tema": "Política",
-"s": "entregue",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/secretaria-da-mulher-certifica-primeiras-participantes-do-projeto-de-defesa-pessoal-para-mulheres/",
 "auto": true
 }
 ]
