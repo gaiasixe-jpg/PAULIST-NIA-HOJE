@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-11-29T20:54:48-03:00",
-"novos_nesta_coleta": 9,
+"atualizado": "2026-11-29T22:28:00-03:00",
+"novos_nesta_coleta": 7,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -26,7 +26,8 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)"
+"Diário Oficial (via Alesp)",
+"Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
 {
@@ -52,10 +53,6 @@
 {
 "fonte": "Jornal Ita News",
 "erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
-"fonte": "Diários Oficiais municipais (Querido Diário)",
-"erro": "The read operation timed out | The read operation timed out | curl: curl: (28) Operation timed out after 60001 milliseconds with 0 bytes received\n"
 }
 ],
 "itens": [
