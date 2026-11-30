@@ -3,6 +3,88 @@
 "itens": [
 {
 "d": "2026-11-30",
+"h": "05:47",
+"t": "Ribeirão Preto tem previsão de temporal e semana com até 200 mm de chuva; veja como fica o tempo",
+"p": "Termômetros variam entre 21°C e 30°C neste início de semana com previsão de temporal à noite; corredor de umidade mantém instabilidade na região nos próximos dias",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ribeirao-preto-tem-previsao-de-temporal-e-semana-com-ate-200-mm-de-chuva-veja-como-fica-o-tempo/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "05:45",
+"t": "Ana Maria Braga: ‘a maior professora da vida é a experiência, ela cobra caro, mas explica bem’ — a reflexão sobre os aprendizados da vida",
+"p": "Apresentadora Ana Maria Braga",
+"tema": "Educação",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/entretenimento/ana-maria-braga-a-maior-professora-da-vida-e-a-experiencia-ela-cobra-caro-mas-explica-bem-a-reflexao-sobre-os-aprendizados-da-vida/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "05:00",
+"t": "Mulher morre atropelada por motocicleta na Padre Manoel da Nóbrega",
+"p": "Reprodução/Artesp Uma mulher de 54 anos morreu após ser atropelada por uma motocicleta neste domingo (29), na Rodovia Padre Manoel da Nóbrega, na altura de Itanhaém.",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Itanhaém"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/mulher-morre-atropelada-por-motocicleta-na-padre-manoel-da-nobrega/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "02:46",
+"t": "Polícia Militar resgata dez aves silvestres mantidas em cativeiro ilegal",
+"p": "Equipes da Polícia Militar de São Paulo resgataram, neste sábado (28), dez aves silvestres que eram mantidas ilegalmente em cativeiro na comunidade de Paraisópolis, na zona sul da capital paulista. A operação contou com a atuação conjunta de agentes do 16º Batalhão de Polícia Militar Metropolitano (BPM/M) e do…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-militar-resgata-dez-aves-silvestres-mantidas-em-cativeiro-ilegal/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "02:46",
+"t": "PM prende nove pessoas e apreende 21 kg de drogas em operação de fiscalização de adegas",
+"p": "Nove pessoas foram presas, incluindo dois foragidos da Justiça, durante uma megaoperação da Polícia Militar de São Paulo voltada à fiscalização de 154 adegas na capital paulista entre o fim da tarde de sexta-feira (27) e a madrugada deste sábado (28). Batizada de Operação Impacto Paz e Proteção, a mobilização…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/pm-prende-nove-pessoas-e-apreende-21-kg-de-drogas-em-operacao-de-fiscalizacao-de-adegas/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "02:46",
+"t": "Polícia Civil estoura ponto de distribuição de drogas e apreende quase 200 kg de maconha",
+"p": "A Polícia Civil do Estado de São Paulo identificou um imóvel utilizado para o armazenamento e a distribuição de entorpecentes e apreendeu 199 quilos de maconha nesta quinta-feira (26), em Araraquara, no interior paulista. Durante a ação policial, um homem e uma mulher foram presos em flagrante, e os agentes…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Araraquara"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-civil-estoura-ponto-de-distribuicao-de-drogas-e-apreende-quase-200-kg-de-maconha/",
+"auto": true
+},
+{
+"d": "2026-11-30",
 "h": "02:00",
 "t": "Lista de lugares que Tarcísio quer leiloar inclui cadeia e área de pesquisa",
 "p": "Projeto apresentado pelo governador à Assembleia Legislativa de São Paulo (Alesp) pede autorização para vender 58 imóveis e terrenos",
@@ -13,6 +95,20 @@
 ],
 "src": "Metrópoles São Paulo",
 "u": "https://www.metropoles.com/sao-paulo/lista-de-lugares-que-tarcisio-quer-leiloar-inclui-cadeia-e-area-de-pesquisa",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "01:28",
+"t": "Muralha Paulista leva à prisão de indiciado por sequestro, tortura e morte de PM",
+"p": "A Polícia Militar prendeu, na madrugada deste domingo (29), na zona sul de São Paulo, um homem, conhecido como “Boy”, indiciado pela participação no sequestro, tortura e morte da soldado PM Juliane dos Santos Duarte, em agosto de 2018. A identificação foi possível por meio do reconhecimento facial do programa…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/muralha-paulista-leva-a-prisao-de-indiciado-por-sequestro-tortura-e-morte-de-pm/",
 "auto": true
 },
 {

@@ -1,19 +1,22 @@
 {
-"atualizado": "2026-11-30T03:27:54-03:00",
-"novos_nesta_coleta": 8,
+"atualizado": "2026-11-30T05:54:03-03:00",
+"novos_nesta_coleta": 14,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
+"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
+"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
 "Gazeta de Rio Preto",
 "Diário de Votuporanga",
+"Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
@@ -31,10 +34,6 @@
 ],
 "fontes_com_erro": [
 {
-"fonte": "Gazeta de S.Paulo",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -43,19 +42,93 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "Diário do Litoral",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Informa Noroeste",
-"erro": "<urlopen error timed out>"
 }
 ],
 "itens": [
+{
+"d": "2026-11-30",
+"h": "05:47",
+"t": "Ribeirão Preto tem previsão de temporal e semana com até 200 mm de chuva; veja como fica o tempo",
+"p": "Termômetros variam entre 21°C e 30°C neste início de semana com previsão de temporal à noite; corredor de umidade mantém instabilidade na região nos próximos dias",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ribeirao-preto-tem-previsao-de-temporal-e-semana-com-ate-200-mm-de-chuva-veja-como-fica-o-tempo/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "05:45",
+"t": "Ana Maria Braga: ‘a maior professora da vida é a experiência, ela cobra caro, mas explica bem’ — a reflexão sobre os aprendizados da vida",
+"p": "Apresentadora Ana Maria Braga",
+"tema": "Educação",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/entretenimento/ana-maria-braga-a-maior-professora-da-vida-e-a-experiencia-ela-cobra-caro-mas-explica-bem-a-reflexao-sobre-os-aprendizados-da-vida/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "05:00",
+"t": "Mulher morre atropelada por motocicleta na Padre Manoel da Nóbrega",
+"p": "Reprodução/Artesp Uma mulher de 54 anos morreu após ser atropelada por uma motocicleta neste domingo (29), na Rodovia Padre Manoel da Nóbrega, na altura de Itanhaém.",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Itanhaém"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/mulher-morre-atropelada-por-motocicleta-na-padre-manoel-da-nobrega/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "02:46",
+"t": "Polícia Militar resgata dez aves silvestres mantidas em cativeiro ilegal",
+"p": "Equipes da Polícia Militar de São Paulo resgataram, neste sábado (28), dez aves silvestres que eram mantidas ilegalmente em cativeiro na comunidade de Paraisópolis, na zona sul da capital paulista. A operação contou com a atuação conjunta de agentes do 16º Batalhão de Polícia Militar Metropolitano (BPM/M) e do…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-militar-resgata-dez-aves-silvestres-mantidas-em-cativeiro-ilegal/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "02:46",
+"t": "PM prende nove pessoas e apreende 21 kg de drogas em operação de fiscalização de adegas",
+"p": "Nove pessoas foram presas, incluindo dois foragidos da Justiça, durante uma megaoperação da Polícia Militar de São Paulo voltada à fiscalização de 154 adegas na capital paulista entre o fim da tarde de sexta-feira (27) e a madrugada deste sábado (28). Batizada de Operação Impacto Paz e Proteção, a mobilização…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/pm-prende-nove-pessoas-e-apreende-21-kg-de-drogas-em-operacao-de-fiscalizacao-de-adegas/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "02:46",
+"t": "Polícia Civil estoura ponto de distribuição de drogas e apreende quase 200 kg de maconha",
+"p": "A Polícia Civil do Estado de São Paulo identificou um imóvel utilizado para o armazenamento e a distribuição de entorpecentes e apreendeu 199 quilos de maconha nesta quinta-feira (26), em Araraquara, no interior paulista. Durante a ação policial, um homem e uma mulher foram presos em flagrante, e os agentes…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Araraquara"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-civil-estoura-ponto-de-distribuicao-de-drogas-e-apreende-quase-200-kg-de-maconha/",
+"auto": true
+},
 {
 "d": "2026-11-30",
 "h": "02:00",
@@ -68,6 +141,20 @@
 ],
 "src": "Metrópoles São Paulo",
 "u": "https://www.metropoles.com/sao-paulo/lista-de-lugares-que-tarcisio-quer-leiloar-inclui-cadeia-e-area-de-pesquisa",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "01:28",
+"t": "Muralha Paulista leva à prisão de indiciado por sequestro, tortura e morte de PM",
+"p": "A Polícia Militar prendeu, na madrugada deste domingo (29), na zona sul de São Paulo, um homem, conhecido como “Boy”, indiciado pela participação no sequestro, tortura e morte da soldado PM Juliane dos Santos Duarte, em agosto de 2018. A identificação foi possível por meio do reconhecimento facial do programa…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/muralha-paulista-leva-a-prisao-de-indiciado-por-sequestro-tortura-e-morte-de-pm/",
 "auto": true
 },
 {
@@ -55121,102 +55208,6 @@
 ],
 "src": "Diário do Litoral",
 "u": "https://www.diariodolitoral.com.br/santos/aquario-municipal-de-santos-tem-reabertura-prevista-para-dezembro/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "17:07",
-"t": "Vai chover no domingo? Defesa Civil alerta para temporais e granizo em todo o Estado",
-"p": "Previsão do tempo indica pancadas de chuva com raios e possibilidade de queda de granizo em pontos isolados do Estado; confira alerta da Defesa Civil",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/vai-chover-no-domingo-defesa-civil-alerta-para-temporais-e-granizo-em-todo-o-estado/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "17:07",
-"t": "Teatro tinterativo leva educação sobre o trânsito para crianças",
-"p": "Iniciativa leva noções de cidadania, segurança viária e respeito à mobilidade urbana para estudantes da rede pública através da arte e da brincadeira",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/conteudo-patrocinado/grupo-komedi/teatro-interativo-leva-educacao-sobre-o-transito-para-criancas/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "17:00",
-"t": "Chuvas deixam 26 desalojados em SP e provocam estragos em dez cidades",
-"p": "As fortes chuvas que atingiram o estado de São Paulo entre quinta-feira (12/11) e sexta-feira (13/11) deixaram 26 pessoas desalojadas, uma desabrigada e uma ferida, segundo balanço da Defesa Civil estadual. Foram registradas dez ocorrências em dez municípios, sem mortes ou desaparecidos. No Vale do Ribeira, o órgão…",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"Ribeira"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/chuvas-deixam-26-desalojados-em-sp-e-provocam-estragos-em-dez-cidades/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:58",
-"t": "Faxina malfeita dentro de casa inspirou empresária a criar rede apostando em treinamento e perfume exclusivo que já fatura R$ 42 milhões; conheça a história",
-"p": "Uma faxina que não saiu como esperado levou a empresária paraibana Jéssica Ramalho a abrir mais um negócio. Ao contratar o serviço para casa, ela ficou insatisfeita e descobriu que a profissional nunca teve treinamento. Como já comandava a rede de cuidadores Acuidar, Jéssica decidiu levar sua experiência de gestão…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/variedades/faxina-malfeita-dentro-de-casa-inspirou-empresaria-a-criar-rede-apostando-em-treinamento-e-perfume/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:56",
-"t": "Milton Leite se torna réu por suspeita de ligação com o PCC",
-"p": "A Justiça de São Paulo acatou denúncia do Ministério Público e tornou Milton Leite e mais 13 pessoas réus por suspeita de ligação com a facção criminosa Primeiro Comando da Capital (PCC). Leite é ex-vereador e ex-presidente da Câmara Municipal de São Paulo e está preso. O político filiado ao partido União Brasil…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Agência Brasil",
-"u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/milton-leite-se-torna-reu-por-suspeita-de-ligacao-com-o-pcc",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:56",
-"t": "Legaliza Diadema soma 4,3 mil acordos; prazo termina em dezembro",
-"p": "Programa de regularização fiscal contabiliza R$ 22,2 milhões em débitos negociados; contribuintes têm até 10 de dezembro para aderir",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Diadema"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4368701/legaliza-diadema-soma-4-3-mil-acordos-prazo-termina-em-dezembro",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:55",
-"t": "Ciclista morre após ser atingido por veículo na Anhanguera",
-"p": "Acidente aconteceu na tarde desta sexta-feira (13), na marginal da rodovia, na altura do km 112; segundo a concessionária, vítima foi arremessada para uma canaleta no canteiro central",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/ciclista-morre-apos-ser-atingido-por-veiculo-na-anhanguera/",
 "auto": true
 }
 ]
