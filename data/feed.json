@@ -1,15 +1,13 @@
 {
-"atualizado": "2026-11-30T09:14:11-03:00",
-"novos_nesta_coleta": 35,
+"atualizado": "2026-11-30T10:35:46-03:00",
+"novos_nesta_coleta": 28,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
-"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
-"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
@@ -34,6 +32,10 @@
 ],
 "fontes_com_erro": [
 {
+"fonte": "Gazeta de S.Paulo",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -42,11 +44,276 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "Diário do Litoral",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
 }
 ],
 "itens": [
+{
+"d": "2026-11-30",
+"h": "10:32",
+"t": "Operação da Polícia Civil em Mesópolis apreende cartões bancários, drogas, munição e carro",
+"p": "Uma operação conduzida pela Polícia Civil na última quinta-feira (26), em Mesópolis (SP), resultou na apreensão de diversos cartões bancários, aparelhos eletrônicos, porções de droga, uma munição e um automóvel Volkswagen Golf. A ofensiva foi realizada pela Delegacia de Polícia do município, com o apoio operacional…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Mesópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/operacao-da-policia-civil-em-mesopolis-apreende-cartoes-bancarios-drogas-municao-e-carro/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:30",
+"t": "Força Tática captura homem procurado pela Justiça em Votuporanga",
+"p": "Um homem que estava foragido da Justiça foi preso pela Polícia Militar na sexta-feira (28), durante um patrulhamento de rotina realizado na Zona Oeste de Votuporanga (SP). A captura ocorreu quando uma equipe da Força Tática visualizou o indivíduo e notou que suas características físicas coincidiam com as de um…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/forca-tatica-captura-homem-procurado-pela-justica-em-votuporanga-3/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:30",
+"t": "Motociclista é preso em flagrante por adulteração de chassi após acidente de trânsito em Votuporanga",
+"p": "Um homem foi preso em flagrante pela Polícia Militar no sábado (28) após se envolver em um acidente de trânsito entre um carro e uma motocicleta em Votuporanga (SP). Durante o atendimento da colisão, os policiais descobriram que a moto utilizada por ele possuía baixa permanente por leilão e estava com a numeração…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/motociclista-e-preso-em-flagrante-por-adulteracao-de-chassi-apos-acidente-de-transito-em-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:28",
+"t": "Zona Azul começa a operar nas praias dos Pescadores, Sonho e Cibratel em 1º de dezembro",
+"p": "O sistema permanecerá até o dia 28 de fevereiro, com tarifa de R$ 2,60 por hora",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/zona-azul-comeca-a-operar-nas-praias-dos-pescadores-sonho-e-cibratel-em-1o-de-dezembro/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:21",
+"t": "Juventus da Mooca é penhorado por dívida milionária com a Prefeitura de SP",
+"p": "Segundo a decisão da Justiça, havia uma determinação de bloqueio de bens, mas nada foi encontradas nas contas bancárias do Juventus",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/juventus-da-mooca-e-penhorado-por-divida-milionaria-com-a-prefeitura-de-sp",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:21",
+"t": "Dois ônibus BRT quebram novamente e causam transtornos na John Boyd Dunlop",
+"p": "Veículos das linhas BRT21 e BRT25 apresentaram falhas nesta segunda-feira (30); passageiros precisaram desembarcar e houve registro de trânsito na região",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/dois-onibus-brt-quebram-novamente-e-causam-transtornos-na-john-boyd-dunlop/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:20",
+"t": "Distribuição solidária de alimentos em Jundiaí será integrada à rede de assistência social; entenda",
+"p": "Foto: Divulgação/PMJ Cadastro gratuito busca organizar a distribuição de refeições e ampliar o acesso da população vulnerável aos serviços públicos.",
+"tema": "Assistência social",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/decreto-voluntarios-jundiai/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:18",
+"t": "Aeroporto de Guarujá recebe vistoria da Cetesb",
+"p": "A vistoria faz parte do processo de licenciamento ambiental do equipamento e complementa os estudos e laudos solicitados pelo órgão estadual e apresentados pela Prefeitura",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Guarujá"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/aeroporto-de-guaruja-recebe-vistoria-da-cetesb/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:17",
+"t": "Estudantes da Unimar são premiadas por pesquisa sobre proteção e segurança da mulher",
+"p": "Estudantes do 1º ano de Inteligência Artificial desenvolveram sistema para otimizar o atendimento às medidas protetivas de urgência.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/estudantes-da-unimar-sao-premiadas-por-pesquisa-sobre-protecao-e-seguranca-da-mulher/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:14",
+"t": "PM prende homem com mais de 600 porções de drogas na zona norte de Marília",
+"p": "Caso foi atendido pela Polícia Militar em Marília Desempregado de 47 anos tentou fugir a pé durante operação da Polícia Militar no Parque das Nações, mas foi preso em flagrante.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/pm-prende-homem-com-mais-de-600-porcoes-de-drogas-na-zona-norte-de-marilia/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:14",
+"t": "Homem causa tumulto, ofende equipe médica e danifica porta de UPA",
+"p": "Um homem de 38 anos provocou tumulto, ofendeu profissionais de saúde e danificou a porta de alumínio da recepção da Unidade de Pronto Atendimento (UPA) Norte, no bairro Jardim Antunes, em São José do Rio Preto (SP), na madrugada deste domingo (29). O suspeito deixou o prédio antes da chegada da Guarda Civil…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/homem-causa-tumulto-ofende-equipe-medica-e-danifica-porta-de-upa/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:11",
+"t": "Mongaguá conquista Selo Bronze por ações de segurança alimentar na infância",
+"p": "Município está entre as 18 cidades paulistas reconhecidas pela Fiesp por iniciativas voltadas à alimentação saudável e à segurança nutricional de crianças de 0 a 10 anos",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Mongaguá"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/mongagua-conquista-selo-bronze-por-acoes-de-seguranca-alimentar-na-infancia/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:07",
+"t": "Condenado por tráfico se entrega para a polícia em Marília",
+"p": "Caso foi registrado na CPJ de Marília Condenado pela Justiça de Presidente Prudente, desempregado compareceu espontaneamente ao plantão policial.",
+"tema": "Segurança",
+"s": "entregue",
+"c": [
+"Presidente Prudente",
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/condenado-por-trafico-se-entrega-para-a-policia-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "09:53",
+"t": "Afegãs ficam sem acesso à saúde e pedem tratamento médico em meio à repressão do Talibã, diz jornal",
+"p": "Foto: Divulgação Pacientes denunciam interrupção de tratamentos, enquanto profissionais de saúde relatam ameaças de prisão e novas restrições.",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/mundo/taliba-restringe-atendimento-medico-mulheres-afeganistao/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "09:53",
+"t": "Confira a previsão do tempo para Marília nesta segunda-feira (30/11)",
+"p": "Calor, períodos de sol e chuva marcam o encerramento de novembro no município.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/confira-a-previsao-do-tempo-para-marilia-nesta-segunda-feira-30-11/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "09:47",
+"t": "Socorristas salvam turista afogado após mais de 50 minutos de reanimação",
+"p": "Equipes de resgate usaram desfibrilador para reanimar homem de 30 anos. Ele foi levado ao hospital, onde foi estabilizado na emergência",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/socorristas-salvam-turista-afogado-apos-mais-de-50-minutos-de-reanimacao",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "09:45",
+"t": "Confira as ofertas de emprego no PAT Marília nesta segunda-feira (30/11)",
+"p": "Relação inclui 300 postos para operador de telemarketing e 100 para auxiliar de logística - Setores de alimentação, comércio, agricultura, logística e conservação de rodovias concentram oportunidades.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/confira-as-ofertas-de-emprego-no-pat-marilia-nesta-segunda-feira-30-11/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "09:23",
+"t": "Free flow começa a funcionar nesta terça (1º/12) na Anchieta-Imigrantes",
+"p": "Free flow, sistema de pedágio eletrônico, começa a funcionar a partir da 0h desta terça (1º/12) no Sistema Anchieta-Imigrantes",
+"tema": "Transporte",
+"s": "entregue",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/free-flow-comeca-a-funcionar-nesta-terca-1o-12-na-anchieta-imigrantes",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "09:18",
+"t": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
+"p": "O mês de dezembro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo terceiro mês seguido.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/nacional/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro/",
+"auto": true
+},
 {
 "d": "2026-11-30",
 "h": "09:14",
@@ -59,6 +326,20 @@
 ],
 "src": "Boqnews",
 "u": "https://www.boqnews.com/cidades/santos-transforma-antigo-predio-em-moradia-para-144-universitarios/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "09:13",
+"t": "CIEE divulga vagas de estágio e jovem aprendiz em Jundiaí e região; confira",
+"p": "Foto: Divulgação/CIEE Oportunidades contemplam estudantes do ensino médio, técnico e superior, com bolsas de até R$ 2,2 mil e diversos benefícios.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/economia/empregos/ciee-vagas-jundiai-novembro-2026/",
 "auto": true
 },
 {
@@ -684,6 +965,20 @@
 ],
 "src": "Informa Noroeste",
 "u": "https://informanoroeste.com.br/muralha-paulista-leva-a-prisao-de-indiciado-por-sequestro-tortura-e-morte-de-pm/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "00:05",
+"t": "Segurança financeira: como proteger seu dinheiro em cada compra",
+"p": "Veja como identificar ambientes seguros, proteger senhas e dados pessoais e agir rapidamente diante de fraudes ou movimentações suspeitas em compras físicas e online.",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/seguranca-financeira-como-proteger-seu-dinheiro-em-cada-compra/",
 "auto": true
 },
 {
@@ -54936,286 +55231,6 @@
 ],
 "src": "Informa Noroeste",
 "u": "https://informanoroeste.com.br/casa-em-dia-cdhu-inicia-plantoes-de-atendimento-na-regiao-de-sorocaba/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "21:43",
-"t": "Previsão do tempo para sábado (14), em SP: instabilidades diminuem",
-"p": "Neste sábado, dia 14, as instabilidades diminuem e as chuvas passam a ocorrer de forma mais ocasional na maior parte do Estado. No entanto, o dia ainda será marcado por bastante presença de nebulosidade especialmente nas metades leste e sul paulista. No centro-oeste e noroeste do Estado, o calor predomina e voltam…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/previsao-do-tempo-para-sabado-14-em-sp-instabilidades-diminuem/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "21:43",
-"t": "Previsão do tempo para domingo (15), em SP: instabilidades aumentam",
-"p": "Neste domingo, dia 15, as instabilidades aumentam em todo o Estado devido à influência de um cavado meteorológico e do corredor de umidade da Amazônia. A chuva passa a ocorrer de forma mais generalizada, na forma de pancadas de chuva típicas de verão, mas que podem ter moderada a forte intensidade, além de raios,…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/previsao-do-tempo-para-domingo-15-em-sp-instabilidades-aumentam/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "21:12",
-"t": "Com investimento de R$ 100 milhões, fábrica gaúcha de doces amplia estrutura e mira produção de 300 toneladas diárias",
-"p": "Uma fábrica de doces do Rio Grande do Sul está ampliando sua estrutura para aumentar a produção. A Docile, instalada em Lajeado, recebeu um novo pavilhão de 5 mil metros quadrados, que será destinado à armazenagem de produtos e deve liberar espaço dentro da unidade industrial para a instalação de novos…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/com-investimento-de-r-100-milhoes-fabrica-gaucha-de-doces-amplia-estrutura-e-mira-producao-de-300-toneladas-diarias/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "21:09",
-"t": "Lotofácil e Quina pagarão, juntas, R$ 12,9 milhões nos sorteios desta sexta-feira das Loterias Caixa; veja os números",
-"p": "A Caixa Econômica Federal sorteou na noite desta sexta-feira (13/11) as dezenas dos concurso 7.167 da Quina, acumulado em R$ 10,9 milhões, e 3829 da Lotofácil, que poderá pagar R$ 2 milhões. Confira os números: Quina:05-09-25-39-69. Lotofácil Como apostar na Lotofácil A Lotofácil é uma modalidade simples das…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/lotofacil-e-quina-pagarao-juntas-r-129-milhoes-nos-sorteios-desta-sexta-feira-das-loterias-caixa-veja-os-numeros/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "21:01",
-"t": "Cola no Provão Paulista: USP, Unesp e Unicamp pedem reunião com o governo",
-"p": "USP, Unesp e Unicamp se preocupam com o registro de cola e uso de IA durante a aplicação do Provão Paulista de 2026",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/cola-no-provao-paulista-usp-unesp-e-unicamp-pedem-reuniao-com-o-governo",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "20:53",
-"t": "Motoristas são avisados pelo WhatsApp sobre pedágio atrasado e podem evitar multa de R$ 195 e cinco pontos na CNH até segunda (16)",
-"p": "Motoristas com tarifas de pedágio eletrônico em atraso começaram a receber alertas do governo federal pelo WhatsApp. As mensagens informam sobre a possibilidade de regularizar os débitos e evitar uma multa de R$ 195,23, além de cinco pontos na Carteira Nacional de Habilitação (CNH). O Ministério dos Transportes…",
-"tema": "Transporte",
-"s": "alerta",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/motoristas-sao-avisados-pelo-whatsapp-sobre-pedagio-atrasado-e-podem-evitar-multa-de-r-195-e-cinco-pontos-na-cnh-ate-segunda-16/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "20:50",
-"t": "Aeroporto de Guarulhos recebe alerta de segurança do Centro de Comando de Aviação dos EUA",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Guarulhos"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4368767/aeroporto-de-guarulhos-recebe-alerta-de-seguranca-do-centro-de-comando-de-aviacao-dos-eua",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "20:38",
-"t": "Temporal em Santa Isabel causa alagamentos, abertura de cratera e danos em escolas",
-"p": "Município registrou 63mm de chuva em cerca de 20 minutos nesta quinta-feira (12)",
-"tema": "Educação",
-"s": "alerta",
-"c": [
-"Santa Isabel"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/alto-tiete/temporal-em-santa-isabel-causa-alagamentos-abertura-de-cratera-e-danos-em-escolas/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "20:07",
-"t": "Parque da Represa: Votuporanga se prepara para ganhar um novo cartão-postal",
-"p": "Projeto da Prefeitura prevê a transformação do entorno da Represa Municipal em um amplo espaço de lazer, convivência, esporte e contato com a natureza. Votuporanga está se preparando para ganhar um novo espaço de lazer, convivência e contemplação da natureza. A Prefeitura trabalha no projeto de implantação do…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/parque-da-represa-votuporanga-se-prepara-para-ganhar-um-novo-cartao-postal/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "20:06",
-"t": "Câmara vota financiamento de R$ 28 milhões, mudanças no Plano Diretor e pedido de cassação de Daniel David",
-"p": "A 41ª Sessão Ordinária ocorre na segunda-feira (16), às 18h, no Plenário “Dr. Octávio Viscardi” e terá na pauta projetos de impacto para o município, homenagem ao governador Tarcísio de Freitas (Republicanos) e a leitura de representação que pede a cassação do presidente da Câmara. Jorge Honorio…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/camara-vota-financiamento-de-r-28-milhoes-mudancas-no-plano-diretor-e-pedido-de-cassacao-de-daniel-david/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "20:00",
-"t": "Número de vítimas em incêndio de fábrica no interior de SP sobe para 12",
-"p": "Prefeitura de Salto atualizou as informações do incêndio em fábrica de tintas e confirmou que não há registro de óbitos até o momento",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Salto"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/numero-de-vitimas-em-incendio-de-fabrica-no-interior-de-sp-sobe",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "20:00",
-"t": "Mulher é presa por série de furtos em centro comercial de Santos",
-"p": "Divulgação/Polícia Civil A mulher presa teria cometido diversos furtos em um estabelecimento comercial localizado no bairro Gonzaga.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Santos"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/santos-baixada/mulher-e-presa-por-serie-de-furtos-em-centro-comercial-de-santos/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "20:00",
-"t": "Veja o que funciona em cada posto da orla de Santos e como participar",
-"p": "Reprodução/Prefeitura de Santos Quem nunca passeou pela orla de Santos e pensou o que estava acontecendo em cima dos postos vermelhos que têm em todos os canais.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/santos-baixada/veja-o-que-funciona-em-cada-posto-da-orla-de-santos-e-como-participar/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "19:55",
-"t": "Mutirão contra a dengue mobiliza equipes no bairro São João neste sábado",
-"p": "Agentes de saúde visitarão imóveis das 7h às 13h para eliminar criadouros do mosquito e orientar moradores. O município já registra 556 casos confirmados de dengue em 2026. A Prefeitura de Votuporanga, por meio da Secretaria Municipal da Saúde, realiza neste sábado (14.nov), das 7h às 13h, um mutirão de combate à…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/mutirao-contra-a-dengue-mobiliza-equipes-no-bairro-sao-joao-neste-sabado/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "19:50",
-"t": "EUA suspendem decolagens em todo o país após falhas na comunicação do controle aéreo",
-"p": "Medida emergencial, classificada como \"circunstâncias extraordinárias\" pela Administração Federal de Aviação dos Estados Unidos (FAA, na sigla em inglês) foi adotada por questões de segurança",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/eua-suspendem-decolagens-em-todo-o-pais-apos-falhas-na-comunicacao-do-controle-aereo/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "19:48",
-"t": "Jovem morre após motocicleta atingir cavalo em estrada rural de Penápolis",
-"p": "Gabriel Rodrigues de Almeida, de 22 anos, foi socorrido em estado grave após a colisão, mas não resistiu aos ferimentos; caso foi registrado pela polícia como homicídio culposo na direção de veículo automotor. Um jovem de 22 anos morreu após a motocicleta que conduzia colidir contra um cavalo na noite desta…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Penápolis"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/jovem-morre-apos-motocicleta-atingir-cavalo-em-estrada-rural-de-penapolis/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "19:43",
-"t": "Saúde promove orientação sobre cuidados com o pé diabético no Consultório Municipal do bairro Vila Paes",
-"p": "Atividade em comemoração ao Dia Mundial do Diabetes reforçou a importância do autocuidado e da prevenção de complicações. A Secretaria Municipal da Saúde realizou uma ação de conscientização no Consultório Municipal “Dr. Jamilo Elias Zeitune”, no bairro Vila Paes, em comemoração ao Dia Mundial do Diabetes,…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/saude-promove-orientacao-sobre-cuidados-com-o-pe-diabetico-no-consultorio-municipal-do-bairro-vila-paes/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "19:38",
-"t": "Prefeitura promove nova Feira de Adoção de Animais neste sábado",
-"p": "Promovida pela Secretaria de Bem-Estar Animal, ação acontece das 9h às 13h e busca encontrar novos lares para cães e gatos. A Prefeitura de Votuporanga, por meio da Secretaria Municipal de Bem-Estar Animal, realiza neste sábado (14.nov) mais uma edição da Feira de Adoção de Animais. A ação acontece das 9h às 13h,…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/prefeitura-promove-nova-feira-de-adocao-de-animais-neste-sabado/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "19:36",
-"t": "DIG de Fernandópolis desmonta esquema do falso Delegado Geral após golpe de R$ 200 mil",
-"p": "Polícia Civil cumpriu mandados em São Paulo e Vinhedo, apreendeu celulares e computadores e identificou suspeitos ligados à fraude contra uma idosa de 75 anos. A Polícia Civil de Fernandópolis/SP deflagrou nesta quinta-feira (12.nov) a operação “Distintivo Fantasma”, destinada a combater um esquema de estelionato…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Fernandópolis",
-"São Paulo",
-"Vinhedo"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/dig-de-fernandopolis-desmonta-esquema-do-falso-delegado-geral-apos-golpe-de-r-200-mil/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "19:32",
-"t": "Adicional de 25% na aposentadoria do INSS garante aumento fixo para quem precisa de cuidador: saiba quem tem direito ao pedido",
-"p": "Segurados do Instituto Nacional do Seguro Social (INSS) que recebem aposentadoria por incapacidade permanente, antiga aposentadoria por invalidez, e dependem da assistência contínua de outra pessoa para realizar atividades básicas diárias têm direito a um incremento financeiro crucial: o acréscimo de 25% no valor…",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/adicional-de-25-na-aposentadoria-do-inss-garante-aumento-fixo-para-quem-precisa-de-cuidador-saiba-quem-tem-direito-ao-pedido/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "19:32",
-"t": "Excesso de veículos provoca lentidão na Imigrantes no sentido São Paulo nesta sexta-feira (13)",
-"p": "Descida para o litoral e tráfego na rodovia Anchieta seguem com boa fluidez nesta noite; motoristas também podem conferir as câmeras ao vivo do sistema",
-"tema": "Transporte",
-"s": "fato",
-"c": [],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/sistema-anchieta-imigrantes/excesso-de-veiculos-provoca-lentidao-na-imigrantes-no-sentido-sao-paulo-nesta-sexta-feira-13.html",
 "auto": true
 }
 ]
