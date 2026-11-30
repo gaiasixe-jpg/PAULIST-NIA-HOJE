@@ -1,13 +1,15 @@
 {
-"atualizado": "2026-11-30T10:35:46-03:00",
-"novos_nesta_coleta": 28,
+"atualizado": "2026-11-30T12:18:02-03:00",
+"novos_nesta_coleta": 31,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
+"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
+"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
@@ -32,10 +34,6 @@
 ],
 "fontes_com_erro": [
 {
-"fonte": "Gazeta de S.Paulo",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -44,15 +42,333 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "Diário do Litoral",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
 }
 ],
 "itens": [
+{
+"d": "2026-11-30",
+"h": "12:07",
+"t": "Justiça condena Hortolândia por morte de motociclista levado por enxurrada",
+"p": "Segundo a Justiça, a via em que o motociclista foi levado já oferecia riscos mesmo em situações sem inundação. O valor é de R$ 50 mil",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Hortolândia"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/justica-condena-hortolandia-por-morte-de-motociclista-levado-por-enxurrada",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:59",
+"t": "Oito indicadores de vacinação infantil ficam abaixo de 90% em Marília",
+"p": "Mesmo com doses disponíveis, vacinação infantil fica abaixo do recomendado pelo Ministério da Saúde em Marília.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/oito-indicadores-de-vacinacao-infantil-ficam-abaixo-de-90-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:53",
+"t": "Plano federal propõe liberar voos comerciais em São Roque e Guarujá. Veja",
+"p": "Plano do governo federal propõe liberar voos em aeroportos do interior e litoral de SP para enfrentar saturação de Congonhas e Guarulhos",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Guarulhos",
+"São Roque",
+"Guarujá"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/plano-federal-propoe-liberar-voos-comerciais-em-sao-roque-e-guaruja-veja",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:53",
+"t": "Ana Maria Braga: “Ninguém precisa entender nada da sua vida, porque quando o sapato aperta, é o seu pé que dói, não o do outro.”",
+"p": "É impressionante a quantidade de energia que gastamos tentando justificar nossas decisões para uma plateia que não divide nenhuma das nossas contas nem das nossas dores. Quando alguém decide encerrar um ciclo, mudar de profissão, afastar-se de um ambiente pesado ou recusar um convite esperado, logo surge a cobrança…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/entretenimento/ana-maria-braga-ninguem-precisa-entender-nada-da-sua-vida-porque-quando-o-sapato-aperta-e-o-seu-pe-que-doi-nao-o-do-outro/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:49",
+"t": "Interação de alunos da Educação Infantil da rede municipal proporciona experiência que contribui para o desenvolvimento das crianças",
+"p": "Fotos: Divulgação/Sedu Gael é um estudante do Pré I, uma criança com Transtorno do Espectro Autista (TEA) que demonstra um interesse muito especial pelo universo das aves, especialmente por ovos e pintinhos. Atenta às suas preferências, curiosidades e formas particulares de se relacionar com o mundo, a equipe da…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/interacao-de-alunos-da-educacao-infantil-da-rede-municipal-proporciona-experiencia-que-contribui-para-o-desenvolvimento-das-criancas/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:44",
+"t": "Prefeitura de Macedônia divulga calendário de formaturas escolares para dezembro",
+"p": "Com a proximidade do encerramento do ano letivo, a Prefeitura de Macedônia (SP), por meio da Secretaria Municipal de Educação, divulgou a agenda das formaturas de 2026. As cerimônias reúnem estudantes, famílias e equipes escolares para marcar a conclusão de etapas importantes da formação e o início de novos ciclos.…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Macedônia"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/prefeitura-de-macedonia-divulga-calendario-de-formaturas-escolares-para-dezembro/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:44",
+"t": "Prefeitura promove Encontro sobre Aprendizagem Profissional e Emprego Inclusivo, para empresas",
+"p": "A Prefeitura de Sorocaba, por meio da Secretaria de Relações do Trabalho e Qualificação Profissional (SERT), em parceria com o Senac e o Polo de Empregabilidade Inclusiva de Sorocaba, promoverá um encontro gratuito, voltado a empresas interessadas em conhecer oportunidades, programas e soluções para a contratação…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-promove-encontro-sobre-aprendizagem-profissional-e-emprego-inclusivo-para-empresas/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:36",
+"t": "Após filmar motociclistas, morador relata explosão de rojão em Rio Preto",
+"p": "Homem afirma que motociclistas fazem manobras perigosas e provocam barulho durante a madrugada",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/apos-filmar-motociclistas-morador-relata-explosao-de-rojao-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:36",
+"t": "Mira Estrela entra na Rota do Mototurismo de SP e ganha destaque regional",
+"p": "Mira Estrela (SP) passa a integrar oficialmente a Rota do Mototurismo do Estado de São Paulo, programa estadual que reúne 210 cidades em 65 circuitos voltados a motociclistas. A proposta busca impulsionar o turismo sobre duas rodas, destacar atrativos locais e movimentar a economia por meio de rotas que unem…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Mira Estrela"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/mira-estrela-entra-na-rota-do-mototurismo-de-sp-e-ganha-destaque-regional/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:35",
+"t": "Vinhedo será primeira cidade de SP a receber tecnologia para agilizar atendimentos e ajudar a identificar surtos de doenças",
+"p": "Foto: Divulgação/Prefeitura Municipal de Vinhedo Município integra projeto nacional que prevê a instalação de 84 totens inteligentes no Brasil, capazes de aferir nove parâmetros de saúde em aproximadamente três minutos",
+"tema": "Saúde",
+"s": "anunciado",
+"c": [
+"Vinhedo"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/vinhedo-recebe-totens-inteligentes-triagem-saude-sus/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:35",
+"t": "Ação do Novembro Azul em Mira Estrela soma 150 consultas urológicas e exames preventivos",
+"p": "A Secretaria Municipal de Saúde de Mira Estrela (SP) promoveu, nos dias 9 e 10 de novembro, uma mobilização voltada à saúde masculina em alusão ao Novembro Azul, com foco na prevenção de doenças e no diagnóstico precoce. A iniciativa somou 150 atendimentos com urologista e ampliou o acesso dos moradores a serviços…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Mira Estrela"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/acao-do-novembro-azul-em-mira-estrela-soma-150-consultas-urologicas-e-exames-preventivos/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:33",
+"t": "Santos realiza operação especial de corte de grama nos jardins da orla",
+"p": "Ação mobiliza cerca de 40 trabalhadores diante do elevado volume de chuvas de novembro",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/cidades/santos-realiza-operacao-especial-de-corte-de-grama-nos-jardins-da-orla/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:28",
+"t": "Construtora abre 91 vagas de emprego em Ribeirão Preto; saiba como participar",
+"p": "São 89 postos para corretores de imóveis e dois para gerentes de vendas; seleção da construtora exige Ensino Médio completo e inscrição pela internet",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/economia/construtora-abre-91-vagas-de-emprego-em-ribeirao-preto-saiba-como-participar/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:22",
+"t": "Beraká 2027 terá programação especial para celebrar 30 anos de história",
+"p": "Edição comemorativa terá como tema a espiritualidade mariana e contará com programação religiosa, ações sociais e espaço para empreendedores",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/beraka-2027-tera-programacao-especial-para-celebrar-30-anos-de-historia/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:00",
+"t": "Aos 27 anos, psicóloga com dois mestrados e uma filha de sete anos, supera 115 candidatas, quebra tabu de 70 anos e se torna a primeira mãe a vencer o Miss Universo",
+"p": "Durante sete décadas, uma mulher poderia reunir todos os atributos exigidos para se tornar Miss Universo, mas perder a oportunidade de disputar a coroa por um único motivo: ser mãe. Agora, três anos após a mudança nas regras de um dos concursos de beleza mais famosos do planeta, a porto-riquenha Jennifer Barreto,…",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/aos-27-anos-psicologa-com-dois-mestrados-e-uma-filha-de-sete-anos-supera-115-candidatas-quebra-tabu-de-70-anos-e-se-torna-a-primeira-mae-a-vencer-o-miss-universo/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:00",
+"t": "Santos prepara moradia estudantil em prédio recuperado no Centro",
+"p": "Divulgação/PMS Um prédio que abrigava o antigo Ambesp no Centro de Santos, será transformado em moradia temporária para até 144 estudantes da Unifesp.",
+"tema": "Habitação",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/santos-prepara-moradia-estudantil-em-predio-recuperado-no-centro/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:00",
+"t": "Chuva deve marcar início de dezembro na Baixada Santista",
+"p": "Raimundo Rosa/Divulgação Prefeitura de Santos A primeira semana de dezembro começa com previsão de chuva na Baixada Santista e deve ter períodos de instabilidade ao longo dos dias.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/chuva-deve-marcar-inicio-de-dezembro-na-baixada-santista/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "11:00",
+"t": "Museu do Café terá programação especial sobre café turco em Santos",
+"p": "André Souza/Divulgação Museu do Café O Museu do Café, em Santos, promove no dia 5 de dezembro, às 15h, uma programação especial em celebração ao Dia Mundial do Café Turco.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/museu-do-cafe-tera-programacao-especial-sobre-cafe-turco-em-santos/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:51",
+"t": "Pedestre morre atropelada por motociclista na Padre Manoel da Nóbrega, em Itanhaém",
+"p": "Acidente ocorreu na manhã de domingo (29), na altura do km 333; motociclista ficou ferido e foi levado a um hospital de Praia Grande",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Praia Grande",
+"Itanhaém"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/pedestre-morre-atropelada-por-motociclista-na-padre-manoel-da-nobrega-em-itanhaem.html",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:45",
+"t": "Motociclista é arrastado pela água, morre ao cair em córrego e Justiça determina que prefeitura pague indenização de R$ 50 mil à companheira em SP",
+"p": "A morte de um motociclista arrastado por uma enxurrada em Hortolândia, no interior de São Paulo, levou a Justiça a manter uma condenação contra a prefeitura. O município terá de pagar R$ 50 mil por danos morais à companheira da vítima, após consideração que a via não tinha proteção adequada em uma região já…",
+"tema": "Água",
+"s": "alerta",
+"c": [
+"Hortolândia"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/motociclista-e-arrastado-pela-agua-morre-ao-cair-em-corrego-e-justica-determina-que-prefeitura-pague-indenizacao-de-r-50-mil-a-companheira-em-sp/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:43",
+"t": "Campo Limpo Paulista recebe primeira feira literária com 20 escritores e entrada gratuita",
+"p": "Foto: Canva Evento terá premiação, sessões de autógrafos, lançamento de coletânea estudantil e apresentações artísticas na Câmara Municipal.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Campo Limpo Paulista"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/feira-literaria-campo-limpo-paulista/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:41",
+"t": "Bolivianas são presas com quase 160 kg de drogas em ônibus na Anhanguera",
+"p": "Material estava distribuído em oito malas no compartimento de bagagens do veículo; apreensão representa prejuízo estimado em R$ 42 mil ao crime organizado, segundo a polícia",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/bolivianas-sao-presas-com-quase-160-kg-de-drogas-em-onibus-na-anhanguera/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "10:40",
+"t": "Cidade turística do litoral de SP começa a cobrar estacionamento em três praias e motoristas poderão gastar mais de R$ 1 mil durante o verão",
+"p": "Protetor solar, guarda-sol, cadeira de praia e dinheiro para estacionar. Quem pretende aproveitar o verão em Itanhaém, no litoral de São Paulo, precisará incluir uma despesa extra no planejamento do passeio. A partir desta terça-feira (1º), três das principais praias do município passarão a contar com o sistema de…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo",
+"Itanhaém"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/cidade-turistica-do-litoral-de-sp-comeca-a-cobrar-estacionamento-em-tres-praias-e-motoristas-poderao-gastar-mais-de-r-1-mil-durante-o-verao/",
+"auto": true
+},
 {
 "d": "2026-11-30",
 "h": "10:32",
@@ -286,6 +602,18 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/maisnoticias/confira-as-ofertas-de-emprego-no-pat-marilia-nesta-segunda-feira-30-11/",
+"auto": true
+},
+{
+"d": "2026-11-30",
+"h": "09:30",
+"t": "Gigante sueca dos caminhões constrói maior concessionária do mundo em pequena cidade do litoral brasileiro e projeta faturamento de R$ 1 bilhão por ano",
+"p": "Uma pequena cidade do litoral brasileiro, que conquistou sua autonomia administrativa há pouco mais de uma década, está prestes a ganhar destaque no mercado automobilístico internacional. A cidade de Pescaria Brava, no Sul de Santa Catarina, foi escolhida para receber aquela que, segundo a prefeitura, será a maior…",
+"tema": "Política",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/gigante-sueca-dos-caminhoes-constroi-maior-concessionaria-do-mundo-em-pequena-cidade-do-litoral-brasileiro-e-projeta-faturamento-de-r-1-bilhao-por-ano/",
 "auto": true
 },
 {
@@ -54898,339 +55226,6 @@
 "c": [],
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/governo-de-sp-abre-2-595-vagas-em-cursos-gratuitos-de-qualificacao-profissional-pelo-programa-qualifica-sp/",
-"auto": true
-},
-{
-"d": "2026-11-14",
-"h": "06:00",
-"t": "Poloni: Dispõe sobre a obrigatoriedade de afixação de avisos acerca da proibição de venda, fornecimento ou entrega de bebidas",
-"p": "Decreto nº 2369, publicado no Diário Oficial do município em 14/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Poloni"
-],
-"src": "Diário Oficial de Poloni",
-"u": "https://data.queridodiario.ok.org.br/3539905/2026-11-14/94abc35b7698c423139658b990ca06678f834151.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 2369",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-14",
-"h": "06:00",
-"t": "Poloni: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 14/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Poloni"
-],
-"src": "Diário Oficial de Poloni",
-"u": "https://data.queridodiario.ok.org.br/3539905/2026-11-14/94abc35b7698c423139658b990ca06678f834151.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 14/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-14",
-"h": "06:00",
-"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 166.300,00 e dá outras providências",
-"p": "Decreto nº 419, publicado no Diário Oficial do município em 14/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Salto"
-],
-"src": "Diário Oficial de Salto",
-"u": "https://data.queridodiario.ok.org.br/3545209/2026-11-14/cb139942ae003b6dfcb9c7e60ddfdeecbb7679d8.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 419",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-14",
-"h": "06:00",
-"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 206.400,00 e dá outras providências",
-"p": "Decreto nº 421, publicado no Diário Oficial do município em 14/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Salto"
-],
-"src": "Diário Oficial de Salto",
-"u": "https://data.queridodiario.ok.org.br/3545209/2026-11-14/cb139942ae003b6dfcb9c7e60ddfdeecbb7679d8.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 421",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-14",
-"h": "05:40",
-"t": "‘Quem Ama Cuida’: Justiça mantém condenação de Ademir que terá que cumprir pena no capítulo desta segunda-feira (16)",
-"p": "O ator Dan Stulbach encena em novela da TV Globo",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/entretenimento/quem-ama-cuida-justica-mantem-condenacao-de-ademir-que-tera-que-cumprir-pena-no-capitulo-desta-segunda-feira-16/",
-"auto": true
-},
-{
-"d": "2026-11-14",
-"h": "05:01",
-"t": "‘Por Você’: Juarez é preso em emboscada de Zé e Pérola retoma comando do hospital no capítulo desta segunda-feira (16)",
-"p": "Nesta segunda (16), em Por Você, a submissão aos esquemas criminosos cobra um preço altíssimo para os feirantes. Após aceitar atender aos novos pedidos de favores do mecânico para não sofrer represálias, o pior acontece: Juarez acaba sendo detido em flagrante pela polícia ao tentar retirar uma carga suspeita a…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/entretenimento/por-voce-juarez-e-preso-em-emboscada-de-ze-e-perola-retoma-comando-do-hospital-no-capitulo-desta-segunda-feira-16/",
-"auto": true
-},
-{
-"d": "2026-11-14",
-"h": "05:00",
-"t": "Evento une caminhada e música eletrônica na avenida das Esmeraldas",
-"p": "Participantes poderão caminhar ou correr ao som de DJ ao vivo; programação continua na Praça da Emdurb até as 17h30.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/evento-une-caminhada-e-musica-eletronica-na-avenida-das-esmeraldas/",
-"auto": true
-},
-{
-"d": "2026-11-14",
-"h": "04:58",
-"t": "Procurado pela Justiça é baleado enquanto trabalhava em oficina mecânica",
-"p": "Um homem de 29 anos, contra quem havia um mandado de prisão em aberto, foi vítima de uma tentativa de homicídio na tarde desta sexta-feira (13) em São José do Rio Preto, no interior de São Paulo. O crime ocorreu enquanto ele exercia suas atividades em uma oficina mecânica localizada no bairro Jardim Jéssica, onde […]",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/procurado-pela-justica-e-baleado-enquanto-trabalhava-em-oficina-mecanica-2/",
-"auto": true
-},
-{
-"d": "2026-11-14",
-"h": "04:14",
-"t": "Acirp diz que não foi consultada sobre instalação de barreiras no Calçadão",
-"p": "A Associação Comercial e Empresarial de Rio Preto (Acirp) afirmou, nesta sexta-feira (13), que não foi consultada pela Prefeitura antes da instalação de barreiras de concreto para impedir a circulação de veículos no Calçadão da região central. Em nota assinada pelo presidente da entidade, Jean Daher, a associação…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/acirp-diz-que-nao-foi-consultada-sobre-instalacao-de-barreiras-no-calcadao/",
-"auto": true
-},
-{
-"d": "2026-11-14",
-"h": "02:30",
-"t": "O que dizem os artefatos arqueológicos achados em obra da Linha 6-Laranja",
-"p": "Construção da estação 14-Bis/Saracura foi paralisada após descobertas revelarem detalhes sobre quilombo e terreiro na região do Bixiga",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/o-que-dizem-os-artefatos-arqueologicos-achados-em-obra-da-linha-6-laranja",
-"auto": true
-},
-{
-"d": "2026-11-14",
-"h": "02:20",
-"t": "\"Like é voto\": como famosos perderam espaço para os influencers políticos",
-"p": "Substituição do \"político-celebridade\" por parlamentares mais consolidados nas mídias digitais atesta impacto das redes sociais nas eleições",
-"tema": "Eleições",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/like-e-voto-como-famosos-perderam-espaco-para-os-influencers-politicos",
-"auto": true
-},
-{
-"d": "2026-11-14",
-"h": "02:15",
-"t": "Coren vê indícios de negligência em hospital investigado por morte de bebês",
-"p": "Coren realizou nova inspeção no Hospital Salvalus, investigado após mortes suspeitas de bebês, e identificou necessidades de adequações",
-"tema": "Saúde",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/coren-ve-indicios-de-negligencia-em-hospital-investigado-por-morte-de-bebes",
-"auto": true
-},
-{
-"d": "2026-11-14",
-"h": "02:00",
-"t": "Resumo de ‘Por Você’ deste sábado: Ítalo enfrenta audição e Lucas recebe alerta sobre ameaça na escola",
-"p": "O capítulo de Por Você deste sábado (14/11) terá momentos decisivos para Ítalo, Lucas e Vanessa. Ítalo se apresenta na audição da academia Dança em Movimento, enquanto Lucas encontra um bilhete anônimo com um alerta sobre uma grave ameaça na escola. Na academia, Ítalo participa da audição e, depois, recebe os…",
-"tema": "Educação",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/entretenimento/resumo-de-por-voce-deste-sabado-italo-enfrenta-audicao-e-lucas-recebe-alerta-sobre-ameaca-na-escola/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "23:44",
-"t": "Morador ajudou ladrões em assalto com refém em condomínio de Higienópolis",
-"p": "Segundo a Polícia Civil, morador facilitou a entrada do resto da quadrilha por meio da biometria facial do prédio na Avenida Higienópolis",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/morador-ajudou-ladroes-em-assalto-com-refem-em-condominio-de-higienopolis",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "23:33",
-"t": "Programação de Natal tem parada iluminada, shows e chegada do Papai Noel em Rio Preto; veja cronograma e interdições no trânsito",
-"p": "Abertura do Natal em Rio Preto terá parada iluminada, shows e chegada do Papai Noel Daniel Martins/Prefeitura de Rio Preto A abertura oficial da programação de Natal acontece neste sábado (14) em São José do Rio Preto (SP), a partir das 18h, na Plaza de España, na Avenida José Munia. 💫🎅🏻 Com entrada gratuita, o […]",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/programacao-de-natal-tem-parada-iluminada-shows-e-chegada-do-papai-noel-em-rio-preto-veja-cronograma-e-interdicoes-no-transito/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "23:33",
-"t": "Barreiras de concreto são instaladas no Calçadão de Rio Preto e morador teme dificuldade para acessar apartamento: ‘Como vou entrar?’",
-"p": "Instalação de barreiras no Calçadão de Rio Preto gera preocupação entre moradores Barreiras de concreto foram instaladas no Calçadão de São José do Rio Preto (SP) nesta quinta-feira (12). A medida foi adotada pela Secretaria Municipal de Trânsito com a finalidade de tornar o local mais seguro para pedestres e…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/barreiras-de-concreto-sao-instaladas-no-calcadao-de-rio-preto-e-morador-teme-dificuldade-para-acessar-apartamento-como-vou-entrar/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "23:33",
-"t": "Procurado pela Justiça é baleado enquanto trabalhava em oficina mecânica",
-"p": "Procurado pela Justiça é baleado enquanto trabalhava em Rio Preto Um homem de 29 anos, que era procurado pela Justiça, foi baleado na tarde desta sexta-feira (13) enquanto trabalhava em uma oficina mecânica em São José do Rio Preto, no interior de São Paulo. Segundo a equipe da Guarda Civil Municipal (GCM), o…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/procurado-pela-justica-e-baleado-enquanto-trabalhava-em-oficina-mecanica/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "23:00",
-"t": "Procurado pela Justiça é baleado enquanto trabalhava em oficina mecânica",
-"p": "Um homem de 29 anos, contra quem havia um mandado de prisão em aberto, foi vítima de uma tentativa de homicídio na tarde desta sexta-feira (13) em São José do Rio Preto, no interior de São Paulo. O crime ocorreu enquanto ele exercia suas atividades em uma oficina mecânica localizada no bairro Jardim Jéssica, onde […]",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/procurado-pela-justica-e-baleado-enquanto-trabalhava-em-oficina-mecanica/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "23:00",
-"t": "Aposentados do INSS, BPC e Bolsa Família têm R$ 149,4 bilhões aprovados pelo Congresso para fechar 2026",
-"p": "O Congresso Nacional aprovou nessa quinta-feira (12/11) o Projeto de Lei do Congresso Nacional (PLN) 23/2026, que libera um crédito suplementar de R$ 149,4 bilhões para custear a Previdência Social, o Benefício de Prestação Continuada (BPC) e o Bolsa Família. O texto recebeu 402 votos a 12 na Câmara e 55 a 0 no…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/aposentados-do-inss-bpc-e-bolsa-familia-tem-r-1494-bilhoes-aprovados-pelo-congresso-para-fechar-2026/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "22:54",
-"t": "Defesa Civil emite alerta de temporais, ventos de até 70 km/h e granizo em todo o estado de São Paulo",
-"p": "A Defesa Civil do Estado de São Paulo emitiu um alerta para o risco de temporais generalizados em todas as regiões paulistas ao longo deste domingo (15). Segundo o monitoramento meteorológico, a combinação entre o forte calor diurno, a atuação de um cavado atmosférico e o fluxo de umidade vindo da Amazônia…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/defesa-civil-emite-alerta-de-temporais-ventos-de-ate-70-km-h-e-granizo-em-todo-o-estado-de-sao-paulo/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "22:46",
-"t": "Acirp diz que não foi consultada sobre instalação de barreiras no Calçadão",
-"p": "Entidade afirma que foi surpreendida pela decisão da Prefeitura e defende análise técnica sobre os impactos da medida",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/acirp-diz-que-nao-foi-consultada-sobre-instalacao-de-barreiras-no-calcadao/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "22:00",
-"t": "INSS promove mutirão com 7,9 mil vagas para perícias neste final de semana",
-"p": "A disponibilização de 7.959 vagas para exames periciais e avaliações sociais estrutura a força-tarefa de atendimentos do Instituto Nacional do Seguro Social (INSS) programada para este fim de semana, dias 14 e 15 de novembro, em oito estados brasileiros. O acesso à prestação de serviço da autarquia federal é…",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/inss-promove-mutirao-com-79-mil-vagas-para-pericias-neste-final-de-semana/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "21:55",
-"t": "Mulher passa 32 anos procurando a mãe, encontra idosa de 86 anos vivendo nas ruas e prepara encontro emocionante com seus 3 netos pela primeira vez",
-"p": "Durante 32 anos, Mary Klein procurou pela própria mãe sem conseguir encontrá-la. A longa espera terminou em setembro de 2026, quando uma mobilização em Las Vegas, nos Estados Unidos, permitiu localizar Song Kim Bartley, de 86 anos. A idosa vivia em situação de rua e foi encontrada em segurança em um terminal de…",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/mundo/apos-32-anos-de-buscas-filha-encontra-mae-de-86-anos-vivendo-nas-ruas-e-prepara-reencontro-emocionante/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "21:43",
-"t": "Casa em Dia: CDHU inicia plantões de atendimento na Região de Sorocaba",
-"p": "A Companhia de Desenvolvimento Habitacional e Urbano (CDHU) inicia plantões de atendimento da campanha Casa em Dia em Avaré, Cerqueira César e São Miguel Arcanjo, na Região Administrativa de Sorocaba. Nos locais de atendimento, os mutuários poderão esclarecer dúvidas sobre seus contratos habitacionais e conhecer as…",
-"tema": "Habitação",
-"s": "fato",
-"c": [
-"São Miguel Arcanjo",
-"Cerqueira César",
-"Sorocaba",
-"Avaré"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/casa-em-dia-cdhu-inicia-plantoes-de-atendimento-na-regiao-de-sorocaba/",
 "auto": true
 }
 ]
