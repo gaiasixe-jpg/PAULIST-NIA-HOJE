@@ -1,12 +1,11 @@
 {
-"atualizado": "2026-11-29T19:56:17-03:00",
-"novos_nesta_coleta": 15,
+"atualizado": "2026-11-29T20:54:48-03:00",
+"novos_nesta_coleta": 9,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
 "Gazeta de S.Paulo",
 "Diário do Grande ABC",
-"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
 "Diário do Litoral",
@@ -14,14 +13,12 @@
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
-"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
 "Portal Sorocaba.com",
-"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -29,12 +26,16 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diários Oficiais municipais (Querido Diário)"
+"Diário Oficial (via Alesp)"
 ],
 "fontes_com_erro": [
 {
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "O Diário de Mogi",
+"erro": "HTTP Error 415: Unsupported Media Type"
 },
 {
 "fonte": "A Tribuna",
@@ -45,11 +46,48 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "Diário Oficial (via Alesp)",
-"erro": "HTTP Error 503: Service Unavailable"
+"fonte": "Gazeta de Rio Preto",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
+"fonte": "Jornal Ita News",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
+"fonte": "Diários Oficiais municipais (Querido Diário)",
+"erro": "The read operation timed out | The read operation timed out | curl: curl: (28) Operation timed out after 60001 milliseconds with 0 bytes received\n"
 }
 ],
 "itens": [
+{
+"d": "2026-11-29",
+"h": "20:43",
+"t": "Motorista bate em carro estacionado e capota; mulher é socorrida ao pronto-socorro",
+"p": "Uma mulher ficou ferida na manhã desta sexta-feira (27) após perder o controle da direção, atingir a traseira de um veículo estacionado e capotar o automóvel na Rua Porangaba, em Araçatuba (SP). O acidente ocorreu por volta das 10h48 e teve a dinâmica registrada por uma câmera de segurança nas proximidades. A…",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Araçatuba",
+"Porangaba"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/motorista-bate-em-carro-estacionado-e-capota-mulher-e-socorrida-ao-pronto-socorro/",
+"auto": true
+},
+{
+"d": "2026-11-29",
+"h": "20:43",
+"t": "Homem sai de carro após colisão e morre atropelado na Rodovia Washington Luís",
+"p": "Um homem de 27 anos morreu na madrugada deste sábado (28) após se envolver em uma colisão entre dois carros, deixar o veículo a pé e ser atropelado na Rodovia Washington Luís (SP-310), em São José do Rio Preto (SP). Até a última atualização do registro, a identidade da vítima ainda não havia sido divulgada. […]",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/homem-sai-de-carro-apos-colisao-e-morre-atropelado-na-rodovia-washington-luis/",
+"auto": true
+},
 {
 "d": "2026-11-29",
 "h": "19:50",
@@ -55182,34 +55220,6 @@
 ],
 "src": "Prefeitura de Sorocaba",
 "u": "https://noticias.sorocaba.sp.gov.br/secretaria-da-mulher-certifica-primeiras-participantes-do-projeto-de-defesa-pessoal-para-mulheres/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:52",
-"t": "GCM de Ribeirão Preto chega a 322 agentes após formatura de novos guardas",
-"p": "Com a formatura de 65 novos agentes, GCM chega a 322 guardas em atividade",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/gcm-de-ribeirao-preto-chega-a-322-agentes-apos-formatura-de-novos-guardas/",
-"auto": true
-},
-{
-"d": "2026-11-13",
-"h": "16:50",
-"t": "Vereador Faouaz Taha, Cijun e Iprejun promovem encontro sobre segurança digital aos idosos",
-"p": "Foto: Divulgação Encontro abordou cuidados no ambiente digital, prevenção contra crimes virtuais e orientações para um uso mais seguro da tecnologia entre os idosos",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/politica/seguranca-digital-idosos-jundiai-iprejun-cijun/",
 "auto": true
 }
 ]
