@@ -3,6 +3,736 @@
 "itens": [
 {
 "d": "2026-12-05",
+"h": "11:02",
+"t": "Homem é encontrado esfaqueado em corredor de imóvel em Rio Preto",
+"p": "Vítima foi localizada pela Polícia Militar após moradores ouvirem pedidos de socorro",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/homem-e-encontrado-esfaqueado-em-corredor-de-imovel-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "11:00",
+"t": "Incêndio em área de pastagem mobiliza forças de segurança e resulta na contenção de homem em Fernandópolis",
+"p": "Um incêndio registrado em uma área de pastagem situada em uma antiga chácara, entre os bairros Palma Mininel e Santo Antônio, na zona sul de Fernandópolis, mobilizou uma força-tarefa composta pela Polícia Militar, Corpo de Bombeiros, Defesa Civil e Secretaria Municipal de Trânsito na noite desta sexta-feira (4). As…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/incendio-em-area-de-pastagem-mobiliza-forcas-de-seguranca-e-resulta-na-contencao-de-homem-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:59",
+"t": "Moraes pede vista e julgamento de escola cívico-militar em SP é suspenso",
+"p": "Ministro terá 90 dias para devolver caso ao plenário do Supremo. Como o recesso do STF começa em breve, prazo poderá ser prorrogado",
+"tema": "Educação",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/moraes-pede-vista-e-julgamento-de-escola-civico-militar-em-sp-e-suspenso",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:48",
+"t": "Onça-pintada é registrada pela primeira vez no entorno da Usina Hidrelétrica Água Vermelha",
+"p": "Uma onça-pintada foi flagrada de forma inédita em áreas de restauração ecológica no entorno do reservatório da Usina Hidrelétrica Água Vermelha, no noroeste do estado de São Paulo. O felino foi captado por câmeras de monitoramento da fauna silvestre em aproximadamente 12 registros distintos realizados durante os…",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/onca-pintada-e-registrada-pela-primeira-vez-no-entorno-da-usina-hidreletrica-agua-vermelha/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:46",
+"t": "Prefeitura de Poloni dispensa alunos das redes municipal e estadual após ameaças de ataque",
+"p": "A Prefeitura de Poloni, na região de São José do Rio Preto, determinou a dispensa antecipada dos estudantes das escolas municipais e estaduais nesta sexta-feira (4), após tomar conhecimento de mensagens com ameaças de morte que circularam durante a manhã. Um dos textos menciona diretamente a Escola Estadual José…",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"São José do Rio Preto",
+"Poloni"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/prefeitura-de-poloni-dispensa-alunos-das-redes-municipal-e-estadual-apos-ameacas-de-ataque/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:41",
+"t": "Polícia Civil prende suspeito de estupro de vulnerável em flagrante em Urânia",
+"p": "A Polícia Civil prendeu em flagrante, nesta sexta-feira (4), um homem suspeito de cometer o crime de estupro de vulnerável contra uma adolescente no município de Urânia. A captura ocorreu após a vítima denunciar os abusos tanto à rede de proteção quanto às autoridades policiais. De acordo com informações da…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Urânia"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-civil-prende-suspeito-de-estupro-de-vulneravel-em-flagrante-em-urania/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:36",
+"t": "GCM prende duas mulheres por roubo em quatro lojas no Centro de Rio Preto",
+"p": "Funcionário foi agredido por suspeita que tentava sair do estabelecimento com os produtos",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/gcm-prende-duas-mulheres-por-roubo-em-quatro-lojas-no-centro-de-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:35",
+"t": "Prefeitura de SP esclarece gastos com reparos na decoração de Natal",
+"p": "Administração municipal afirma que os valores pagos contemplaram diferentes serviços de manutenção e recuperação das estruturas danificadas",
+"tema": "Política",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/prefeitura-de-sp-esclarece-gastos-com-reparos-na-decoracao-de-natal",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:30",
+"t": "Mulher de 65 anos fica presa dentro de carro após veículo sair da pista e capotar em rodovia",
+"p": "Uma mulher de 65 anos ficou presa dentro do carro após veículo sair da pista e capotar na noite desta sexta-feira (4/12), na SC-435, em São Martinho, Santa Catarina. O acidente aconteceu por volta das 19h30, no bairro São João. Segundo o Corpo de Bombeiros, o veículo terminou lateralizado após o capotamento,…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/mulher-de-65-anos-fica-presa-dentro-de-carro-apos-veiculo-sair-da-pista-e-capotar-em-rodovia/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:24",
+"t": "Rodovia terá 94 viadutos e 8 túneis em região montanhosa e já mobiliza mais de 700 trabalhadores e 162 máquinas em apenas um dos trechos",
+"p": "Uma importante rodovia em construção na Romênia terá uma alteração de trajeto em um trecho de aproximadamente 2,3 quilômetros. A mudança ocorre na Autostrada Sibiu-Pitești, que atravessa uma região montanhosa do país e integra uma ligação estratégica entre diferentes áreas romenas. A alteração recebeu autorização…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/rodovia-tera-94-viadutos-e-8-tuneis-em-regiao-montanhosa-e-ja-mobiliza-mais-de-700-trabalhadores-e-162-maquinas-em-apenas-um-dos-trechos/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:13",
+"t": "Equipe de Saúde de Mira Estrela participa de capacitação sobre urgência e arboviroses em Fernandópolis",
+"p": "Profissionais da Secretaria Municipal de Saúde de Mira Estrela participaram, no dia 1º de dezembro, de uma Capacitação Técnica da Rede de Urgência e Emergência realizada no Auditório da Universidade Brasil, em Fernandópolis. A comitiva do município contou com a presença da secretária municipal de Saúde, além de…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Fernandópolis",
+"Mira Estrela"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/equipe-de-saude-de-mira-estrela-participa-de-capacitacao-sobre-urgencia-e-arboviroses-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:13",
+"t": "Prefeitura de São João das Duas Pontes disponibiliza Ecopontos para descarte de recicláveis",
+"p": "A Prefeitura de São João das Duas Pontes mantém Ecopontos instalados no município para que os moradores façam o descarte adequado de materiais recicláveis, incentivando hábitos sustentáveis e contribuindo para a limpeza urbana e a preservação ambiental. Nos pontos de coleta, a população pode entregar itens como…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São João das Duas Pontes"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/prefeitura-de-sao-joao-das-duas-pontes-disponibiliza-ecopontos-para-descarte-de-reciclaveis/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:13",
+"t": "Fernandópolis supera meta nacional da Lei Aldir Blanc e garante mais de 80 atividades culturais gratuitas",
+"p": "A Prefeitura de Fernandópolis, por meio da Secretaria Municipal de Cultura e Turismo, atingiu 76,69% de execução financeira dos recursos da Política Nacional Aldir Blanc de Fomento à Cultura (PNAB), superando em 16,69 pontos percentuais o patamar mínimo exigido pelo Ministério da Cultura para o repasse do terceiro…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/fernandopolis-supera-meta-nacional-da-lei-aldir-blanc-e-garante-mais-de-80-atividades-culturais-gratuitas/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "10:13",
+"t": "Fernatal terá brinquedos infláveis gratuitos para crianças durante dez dias em Fernandópolis",
+"p": "A Prefeitura de Fernandópolis vai disponibilizar brinquedos infláveis totalmente gratuitos para as crianças durante os dez dias de programação artística do Fernatal. A ação, definida pela administração do prefeito João Paulo Cantarella, ocorre entre os dias 14 e 23 de dezembro, sempre das 19h às 23h, na Avenida…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/fernatal-tera-brinquedos-inflaveis-gratuitos-para-criancas-durante-dez-dias-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "09:59",
+"t": "Motociclista de 28 anos morre em acidente em rodovia",
+"p": "Segundo a concessionária, motociclista perdeu o controle da direção e caiu na madrugada deste sábado (5)",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/motociclista-de-28-anos-morre-em-acidente-em-rodovia/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "09:57",
+"t": "Ônibus sai da pista, desce ribanceira e capota em MG, deixando quatro mortos e 23 feridos na madrugada deste sábado",
+"p": "Um ônibus rodoviário capotou e deixou quatro pessoas mortas e outras 23 feridas na madrugada deste sábado (5/12), na BR-040, em Juiz de Fora, Minas Gerais. O acidente aconteceu por volta das 3h, no km 791 da rodovia, quando o veículo saiu da pista, desceu uma ribanceira e capotou. Na sequência, o ônibus atingiu a […]",
+"tema": "Transporte",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/onibus-sai-da-pista-desce-ribanceira-e-capota-em-mg-deixando-quatro-mortos-e-23-feridos-na-madrugada-deste-sabado/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "09:32",
+"t": "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações",
+"p": "O projeto de interligar o Brasil por meio de ferrovias é antigo. Em 1854, Irineu Evangelista de Souza, o Visconde de Mauá, construiu a primeira estrada de ferro do país, que ligava a Baía de Guanabara à Raiz da Serra, no Rio de Janeiro. Com o passar do tempo, as ferrovias perderam espaço para as rodovias. Mas…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Mauá"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "09:32",
+"t": "Nunes afasta gestores do contrato de decoração natalina em São Paulo",
+"p": "",
+"tema": "Geral",
+"s": "obra",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372574/nunes-afasta-gestores-do-contrato-de-decoracao-natalina-em-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "09:32",
+"t": "Cinco cidades da região de Araçatuba terão ruas iluminadas, chegada do Papai Noel, trenzinho e shows gratuitos neste fim de ano",
+"p": "O clima de Natal já tomou conta de cidades do interior paulista. Ruas iluminadas, árvores decoradas, apresentações musicais, chegada do Papai Noel e festas para celebrar a virada do ano estão entre as atrações preparadas por municípios da região de Araçatuba. Neste fim de ano, cinco cidades apostam em programações…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Araçatuba"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/cinco-cidades-da-regiao-de-aracatuba-terao-ruas-iluminadas-chegada-do-papai-noel-trenzinho-e-shows-gratuitos-neste-fim-de-ano/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "09:30",
+"t": "Lívia Andrade está de volta ao Salgueiro e será musa da escola pelo segundo ano consecutivo no Carnaval 2027",
+"p": "Lívia Andrade está de volta ao Acadêmicos do Salgueiro. A apresentadora confirmou nesta sexta-feira (4/12) que será musa da escola de samba pelo segundo ano consecutivo no Carnaval 2027. A artista havia retornado à Marquês de Sapucaí em 2026, depois de cinco anos afastada dos desfiles. Agora, ela continuará na…",
+"tema": "Educação",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/entretenimento/livia-andrade-esta-de-volta-ao-salgueiro-e-sera-musa-da-escola-pelo-segundo-ano-consecutivo-no-carnaval-2027/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "09:28",
+"t": "Obituário | Falecimentos registrados neste sábado (5/12) em Marília e região",
+"p": "Falecimentos registrados em Marília e região Serviços funerários divulgaram os falecimentos registrados em Marília e região neste sábado, dia 5 de dezembro.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-neste-sabado-5-12-em-marilia-e-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "09:19",
+"t": "São Paulo: Portugal Gouvêa é tratado como eleito e inicia transição",
+"p": "Divulgação Apesar da aproximação, ainda não recebeu acesso a contratos e informações administrativas mais detalhadas da instituição",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-portugal-gouvea-e-tratado-como-eleito-e-inicia-transicao/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "09:12",
+"t": "Controladoria afasta fiscais dos contratos da decoração de Natal de SP",
+"p": "Servidores ligados às pastas de Turismo e Cultura foram afastados das funções nessa sexta-feira (4/12)",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/controladoria-afasta-fiscais-dos-contratos-da-decoracao-de-natal-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "09:05",
+"t": "PCC amplia presença fora do Brasil e já tem integrantes identificados em 36 países, aponta novo levantamento do Ministério Público",
+"p": "O Primeiro Comando da Capital (PCC) já tem integrantes identificados em 36 países, segundo um novo levantamento do Ministério Público de São Paulo (MP-SP). A lista inclui oito novos países em relação ao mapeamento divulgado há pouco mais de um ano. Entraram no levantamento África do Sul, Angola, Bulgária, Etiópia,…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/pcc-amplia-presenca-fora-do-brasil-e-ja-tem-integrantes-identificados-em-36-paises-aponta-novo-levantamento-do-ministerio-publico/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "08:45",
+"t": "Aos 82 anos, fotógrafo ouve gritos enquanto observa pássaros, mergulha em água gelada para salvar cachorro e vai embora como se nada tivesse acontecido",
+"p": "Fred van Olphen, de 82 anos, estava observando pássaros quando os gritos de uma mulher interromperam sua tarde. Ao olhar em direção à água, o fotógrafo de natureza percebeu que um cachorro se debatia e não conseguia retornar à margem. Sem hesitar, o idoso mergulhou na água gelada para salvar o animal. O episódio…",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/aos-82-anos-fotografo-ouve-gritos-enquanto-observa-passaros-mergulha-em-agua-gelada-para-salvar-cachorro-e-vai-embora-como-se-nada-tivesse-acontecido/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "08:43",
+"t": "Operações na Baixada Santista deixaram trauma duradouro, diz estudo",
+"p": "Moradores e trabalhadores dos serviços essenciais de comunidades da Baixada Santista (SP) ainda são afetados pelas operações policiais Escudo e Verão, realizadas entre 2023 e 2025 . A conclusão é feita a partir do relatório Impactos das Operações Escudo e Verão na Baixada Santista, de autoria do Grupo de Estudos…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/operacoes-na-baixada-santista-deixaram-trauma-duradouro-diz-estudo",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "08:43",
+"t": "Em um ano, mais de 600 mil empresas foram abertas no estado de São Paulo",
+"p": "Entre setembro de 2025 e agosto de 2026, 631 mil novas empresas foram constituídas em território paulista. A liderança ficou com o setor de serviços, que emplacou 442 mil empreendimentos, mais de 70% do total. Na segunda posição ficou o comércio, com 132 mil novos negócios. Na sequência vieram os setores da…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/em-um-ano-mais-de-600-mil-empresas-foram-abertas-no-estado-de-sao-paulo/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "08:36",
+"t": "GCM de Sorocaba participa do 6º Encontro de Guardas Municipais Femininas do Estado de São Paulo",
+"p": "Evento reuniu profissionais da segurança pública com objetivo de valorizar a presença feminina nas Guardas Municipais Representantes da Guarda Civil Municipal (GCM) de Sorocaba participaram, nesta sexta-feira (4), do 6º Encontro de Guardas Municipais Femininas do Estado de São Paulo, que teve como tema “Por Todas…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/gcm-de-sorocaba-participa-do-6o-encontro-de-guardas-municipais-femininas-do-estado-de-sao-paulo/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "08:30",
+"t": "Concessionária Tamoios poderá assumir gestão de trecho da Rio-Santos entre Caraguatatuba e Ubatuba",
+"p": "Trecho de 43 quilômetros seria incorporado à concessão, que prevê pedágio eletrônico, obras de requalificação e aumento gradual das tarifas atuais",
+"tema": "Transporte",
+"s": "anunciado",
+"c": [
+"Caraguatatuba",
+"Ubatuba"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/rodoviariosantos/concessionaria-tamoios-podera-assumir-gestao-de-trecho-da-rio-santos-entre-caraguatatuba-e-ubatuba.html",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "08:15",
+"t": "Micro-ondas pode ajudar a desinfetar a esponja de cozinha, mas a parte verde e áspera exige um cuidado que muita gente esquece antes de colocar o utensílio para aquecer",
+"p": "A presença de pequenos fragmentos metálicos entre as fibras pode causar faíscas e comprometer a segurança durante o aquecimento",
+"tema": "Geral",
+"s": "anunciado",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/estilo-de-vida/micro-ondas-pode-ajudar-a-desinfetar-a-esponja-de-cozinha-mas-a-parte-verde-e-aspera-exige-um-cuidado-que-muita-gente-esquece-antes-de-colocar-o-utensilio-para-aquecer/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "08:00",
+"t": "Mais de 80 cidades de SP recebem trem iluminado do Rumo ao Natal com Papai Noel e atrações culturais gratuitas até 20 de dezembro deste ano",
+"p": "O Rumo ao Natal segue percorrendo os trilhos de São Paulo com um trem iluminado, Papai Noel e atrações culturais gratuitas. A programação começou nesta quarta-feira (2/12) e continua até o dia 20, passando por mais de 80 municípios do interior, da Capital e do litoral. A iniciativa já passou por cidades do noroeste…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/entretenimento/mais-de-80-cidades-de-sp-recebem-trem-iluminado-do-rumo-ao-natal-com-papai-noel-e-atracoes-culturais-gratuitas-ate-20-de-dezembro-deste-ano/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "08:00",
+"t": "Entidades solicitam doações para o Natal",
+"p": "Solidariedade da população ajuda a levar assistência a quem mais precisa neste fim de ano",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/cidades/entidades-solicitam-doacoes-para-o-natal-4/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "07:58",
+"t": "Fim de semana será de muita chuva e temperaturas amenas",
+"p": "Previsão da Climatempo aponta chance de chuva de até 97% e temperaturas amenas neste fim de semana em Ribeirão Preto",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/fim-de-semana-sera-de-muita-chuva-e-temperaturas-amenas/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "07:51",
+"t": "Rodovia Floriano Rodrigues Pinheiro tem tráfego normal na manhã deste sábado (5)",
+"p": "Tráfego segue regular nos dois sentidos entre Taubaté e Campos do Jordão, com atenção para possibilidade de neblina no trecho de serra da rodovia",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Campos do Jordão",
+"Taubaté"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/sp-123-floriano-rodrigues-pinheiro/rodovia-floriano-rodrigues-pinheiro-tem-trafego-normal-na-manha-deste-sabado-5.html",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "07:44",
+"t": "Com túnel iluminado e chegada do Papai Noel, Jarinu inaugura Natal Encantado neste sábado (5)",
+"p": "Foto: Prefeitura de Jarinu Praça da Matriz recebe decoração com milhares de luzes, shows, apresentações culturais, feira de presentes e praça de alimentação; confira a programação.",
+"tema": "Política",
+"s": "entregue",
+"c": [
+"Jarinu"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jarinu/com-tunel-iluminado-e-chegada-do-papai-noel-jarinu-inaugura-natal-encantado-neste-sabado-5/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "07:42",
+"t": "Trump anuncia Michael Waltz como secretário de Imprensa da Casa Branca",
+"p": "",
+"tema": "Política",
+"s": "anunciado",
+"c": [
+"Casa Branca"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372565/trump-anuncia-michael-waltz-como-secretario-de-imprensa-da-casa-branca",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "07:41",
+"t": "Natal em Louveira começa neste sábado (5) com chegada do Papai Noel, luzes e shows gratuitos",
+"p": "Foto: Prefeitura de Louveira Programação no Parque Capivari segue até 20 de dezembro, com parada natalina, apresentações culturais, música ao vivo e praça de alimentação.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Louveira"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/louveira/natal-em-louveira-comeca-neste-sabado-5-com-chegada-do-papai-noel-luzes-e-shows-gratuitos/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "07:30",
+"t": "Proerd forma 363 estudantes em Itupeva com foco na prevenção às drogas e à violência",
+"p": "Foto: Prefeitura de Itupeva Alunos do 5º ano de 11 escolas participaram do Proerd, que trabalha temas como autoestima, cidadania, respeito e escolhas responsáveis.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Itupeva"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/itupeva/proerd-forma-363-estudantes-em-itupeva-com-foco-na-prevencao-as-drogas-e-a-violencia/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "07:04",
+"t": "Teatro Polytheama vai passar por reformas e terá atividades suspensas a partir de 23 de dezembro",
+"p": "Foto: Prefeitura de Jundiaí Patrimônio histórico de Jundiaí receberá novas poltronas, recuperação do piso de madeira e modernização dos sistemas de som e projeção; ainda não há previsão de reabertura.",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/teatro-polytheama-vai-passar-por-reformas-e-tera-atividades-suspensas-a-partir-de-23-de-dezembro/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "07:00",
+"t": "Projeto que propõe hospital estadual em Mauá avança na Alesp",
+"p": "Proposta de Rômulo Fernandes segue para plenário; Marcelo Oliveira admite ampliação do Nardini com custeio do Estado como alternativa",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Mauá"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372563/projeto-que-propoe-hospital-estadual-em-maua-avanca-na-alesp",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "07:00",
+"t": "Cobra responsável por quase 70% dos acidentes com serpentes no Brasil fica presa em poço de 10 metros e mobiliza resgate com corda de 50 metros",
+"p": "Uma jararaca, serpente peçonhenta do grupo responsável por 69,3% dos acidentes com cobras registrados no Brasil em 2022, mobilizou uma operação de resgate após ficar presa em um poço de aproximadamente 10 metros de profundidade em Guaraciaba do Norte, no interior do Ceará. O caso aconteceu na manhã da última…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/cobra-responsavel-por-quase-70-dos-acidentes-com-serpentes-no-brasil-fica-presa-em-poco-de-10-metros-e-mobiliza-resgate-com-corda-de-50-metros/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "06:34",
+"t": "Sala Glória Rocha abre inscrições para artistas interessados em se apresentar em Jundiaí em 2027",
+"p": "Foto: Prefeitura de Jundiaí Artistas, grupos e produtores culturais podem enviar propostas até 29 de dezembro para integrar a programação do espaço cultural.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/sala-gloria-rocha-abre-inscricoes-para-artistas-interessados-em-se-apresentar-em-jundiai-em-2027/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "06:03",
+"t": "Fernatal terá brinquedos infláveis gratuitos para crianças durante dez dias em Fernandópolis",
+"p": "A Prefeitura de Fernandópolis vai disponibilizar brinquedos infláveis totalmente gratuitos para as crianças durante os dez dias de programação artística do Fernatal. A ação, definida pela administração do prefeito João Paulo Cantarella, ocorre entre os dias 14 e 23 de dezembro, sempre das 19h às 23h, na Avenida…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/fernatal-tera-brinquedos-inflaveis-gratuitos-para-criancas-durante-dez-dias-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "06:02",
+"t": "Fernandópolis supera meta nacional da Lei Aldir Blanc e garante mais de 80 atividades culturais gratuitas",
+"p": "A Prefeitura de Fernandópolis, por meio da Secretaria Municipal de Cultura e Turismo, atingiu 76,69% de execução financeira dos recursos da Política Nacional Aldir Blanc de Fomento à Cultura (PNAB), superando em 16,69 pontos percentuais o patamar mínimo exigido pelo Ministério da Cultura para o repasse do terceiro…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/fernandopolis-supera-meta-nacional-da-lei-aldir-blanc-e-garante-mais-de-80-atividades-culturais-gratuitas/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "05:00",
+"t": "Pompeia amplia atendimento para zerar fila de cirurgias de amígdalas e adenoides",
+"p": "Procedimentos de amígdalas e adenoides integram programa municipal de redução das filas na saúde.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/pompeia-amplia-atendimento-para-zerar-fila-de-cirurgias-de-amigdalas-e-adenoides/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "05:00",
+"t": "Festival esportivo reúne mais de 100 crianças e adolescentes em Marília",
+"p": "Programação reuniu alunos de núcleos esportivos municipais e instituições parceiras em disputas amistosas.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/festival-esportivo-reune-mais-de-100-criancas-e-adolescentes-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "05:00",
+"t": "Câmara vota liberação de horários do comércio e regras para uso de calçadas",
+"p": "Câmara de Marília vota mudanças no transporte e regras para atendimento veterinário Penúltima sessão ordinária do ano reúne 10 projetos e será seguida de extraordinária sobre o Orçamento de 2027.",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/camara-vota-liberacao-de-horarios-do-comercio-e-regras-para-uso-de-calcadas/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "05:00",
+"t": "Ex-vereador de Bertioga e chefe de gabinete viram réus por suposta rachadinha",
+"p": "Estela Craveiro/Divulgação Candidato a prefeito do município nas eleições de 2024, não sendo eleito, Matheus Del Corso Rodrigues nega o esquema.",
+"tema": "Eleições",
+"s": "fato",
+"c": [
+"Bertioga"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/policia/ex-vereador-de-bertioga-e-chefe-de-gabinete-viram-reus-por-suposta-rachadinha/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "05:00",
+"t": "Natal na Quebrada chega à sexta edição e prepara festa para crianças em Santos",
+"p": "Divulgação O projeto Natal na Quebrada realiza, nos dias 19 e 20 de dezembro, sua sexta edição na Zona Noroeste de Santos, com uma programação especial.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/natal-na-quebrada-chega-a-sexta-edicao-e-prepara-festa-para-criancas/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "04:06",
+"t": "Chuvas persistentes e temperaturas amenas marcam o fim de semana no Estado",
+"p": "O primeiro fim de semana de dezembro será marcado por céu encoberto, temperaturas amenas e chuvas persistentes em diferentes regiões do estado de São Paulo neste sábado (5) e domingo (6), segundo previsão da Defesa Civil estadual.Provocada pelo deslocamento lento de um sistema meteorológico, a instabilidade pode…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/chuvas-persistentes-e-temperaturas-amenas-marcam-o-fim-de-semana-no-estado/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "04:06",
+"t": "Governo de SP conclui entrega inédita de veículos novos para todos os 642 Fundos Sociais Municipais",
+"p": "O Fundo Social de São Paulo concluiu, nesta sexta-feira (4), a entrega de veículos novos para todos os 642 Fundos Sociais Municipais do estado, marcando a primeira vez que o governo paulista equipa integralmente a rede municipal de assistência social. Realizada no Palácio dos Bandeirantes, a cerimônia finalizou a…",
+"tema": "Assistência social",
+"s": "entregue",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/governo-de-sp-conclui-entrega-inedita-de-veiculos-novos-para-todos-os-642-fundos-sociais-municipais/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "04:06",
+"t": "Instabilidades ganham força neste sábado com risco de temporais",
+"p": "As instabilidades atmosféricas devem se intensificar sobre grande parte do estado de São Paulo neste sábado (5), impulsionadas pela atuação de um cavado meteorológico sobre o continente.Ao longo do dia, a previsão indica pancadas de chuva isoladas com intensidade moderada a forte, que podem ocorrer acompanhadas de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/instabilidades-ganham-forca-neste-sabado-com-risco-de-temporais/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "04:05",
+"t": "Polícia Civil prende sete suspeitos em operação contra tráfico de drogas, armas e medicamentos",
+"p": "A Polícia Civil de São Paulo prendeu sete pessoas e apreendeu dois adolescentes durante a Operação Black Dealer, deflagrada nesta quinta-feira (3) contra uma organização criminosa suspeita de atuar no tráfico de drogas e de armas, além da venda ilegal de medicamentos controlados. Coordenada pela 2ª Central…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-civil-prende-sete-suspeitos-em-operacao-contra-trafico-de-drogas-armas-e-medicamentos/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "03:00",
+"t": "Programação de Natal em SP tem Papai Noel, oficinas e brinquedos. Confira",
+"p": "Temporada de Natal em São Paulo conta com opções de passeios para toda a família, espalhadas por todas as regiões da cidade",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/programacao-de-natal-em-sp-tem-papai-noel-oficinas-e-brinquedos-confira",
+"auto": true
+},
+{
+"d": "2026-12-05",
 "h": "01:02",
 "t": "Ceia de Natal: 10 alimentos típicos que beneficiam a saúde",
 "p": "A ceia de Natal é uma ocasião especial, marcada pela reunião de familiares e amigos, pela troca de afetos e pela variedade de sabores e preparações que compõem a mesa. Além de proporcionar momentos de alegria e fortalecer os vínculos afetivos, muitos dos alimentos presentes na refeição são ricos em nutrientes…",
