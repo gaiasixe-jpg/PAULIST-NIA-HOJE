@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-04T20:14:56-03:00",
-"novos_nesta_coleta": 155,
+"atualizado": "2026-12-05T01:24:13-03:00",
+"novos_nesta_coleta": 51,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -30,7 +30,7 @@
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
 "Diário Oficial (via Alesp)",
-"Diários Oficiais municipais (Querido Diário, 88 cidades com edição recente)"
+"Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
 {
@@ -47,6 +47,572 @@
 }
 ],
 "itens": [
+{
+"d": "2026-12-05",
+"h": "01:02",
+"t": "Ceia de Natal: 10 alimentos típicos que beneficiam a saúde",
+"p": "A ceia de Natal é uma ocasião especial, marcada pela reunião de familiares e amigos, pela troca de afetos e pela variedade de sabores e preparações que compõem a mesa. Além de proporcionar momentos de alegria e fortalecer os vínculos afetivos, muitos dos alimentos presentes na refeição são ricos em nutrientes…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/viver-bem/ceia-de-natal-10-alimentos-tipicos-que-beneficiam-a-saude/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "01:02",
+"t": "Quando a IA cai, a empresa para? Instabilidade das plataformas expõe a fragilidade da base de dados dos negócios",
+"p": "Em poucos dias de novembro, algumas das ferramentas de Inteligência Artificial (IA) mais utilizadas no mundo saíram do ar ou funcionaram com falhas. Entre 12 e 15 de novembro, Microsoft 365, Anthropic, OpenAI e Amazon Web Services relataram interrupções em seus serviços. A falha da Microsoft, uma das maiores da…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/viver-bem/quando-a-ia-cai-a-empresa-para-instabilidade-das-plataformas-expoe-a-fragilidade-da-base-de-dados-dos-negocios/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "23:25",
+"t": "Prefeitura de Itanhaém anuncia 5.280 castrações gratuitas de cães e gatos em 2 anos com microchipagem e atendimento de trailer nos bairros",
+"p": "A Prefeitura de Itanhaém prevê realizar 5.280 castrações gratuitas de cães e gatos nos próximos dois anos. A iniciativa faz parte de uma parceria entre a Secretaria de Defesa do Meio Ambiente e Bem-Estar Animal e a Associação Itanhaense de Proteção Animal (AIPA), formalizada por meio de Chamamento Público e com…",
+"tema": "Política",
+"s": "anunciado",
+"c": [
+"Itanhaém"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/prefeitura-de-itanhaem-anuncia-5-280-castracoes-gratuitas-de-caes-e-gatos-em-2-anos-com-microchipagem-e-atendimento-de-trailer-nos-bairros/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "23:07",
+"t": "Trabalhador fica pendurado a 30 metros de altura e é resgatado em Sorocaba",
+"p": "Homem fazia serviço em prédio residencial quando equipamento travou. Ele ficou suspenso por cerca de 15 minutos até a chegada dos Bombeiros",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Sorocaba"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/trabalhador-fica-pendurado-a-30-metros-de-altura-e-e-resgatado-em-sorocaba",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "23:00",
+"t": "Mongaguá lança 'Tô em Dia 2026' para negociar IPTU e ISS em até 84 vezes",
+"p": "Adesão ocorre de quinta-feira (10) até março de 2027, com até 100% de desconto em juros e multas para moradores e empresas",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Mongaguá"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/mongagua/mongagua-lanca-to-em-dia-2026-para-negociar-iptu-e-iss-em-ate-84-vezes.html",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "22:50",
+"t": "Aluna do ensino médio entrega quatro sementes de fruta à professora e, quase 50 anos depois, variedade entra para coleção de organização histórica",
+"p": "Peg Davis recebeu apenas quatro sementes de uma aluna e passou quase 50 anos cultivando e selecionando a variedade de tomate Peg O’ My Heart.",
+"tema": "Educação",
+"s": "entregue",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/aluna-do-ensino-medio-entrega-quatro-sementes-de-fruta-a-professora-e-quase-50-anos-depois-variedade-entra-para-colecao-de-organizacao-historica/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "22:31",
+"t": "Estação do Expresso Tiradentes reabre parcialmente após um mês fechada",
+"p": "Estação Pedro II do Expresso Tiradentes ficou totalmente fechada por um mês para a realização de obras de recuperação estrutural",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/estacao-do-expresso-tiradentes-reabre-parcialmente-apos-um-mes-fechada",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "22:30",
+"t": "Bolsa Família, BPC, Pé-de-Meia e Abono Salarial podem ser unificados em programa único",
+"p": "Uma ampla reforma nos programas de transferência de renda e assistência do País foi proposta pelo Centro de Debate de Políticas Públicas (CDPP) com a criação do Programa de Proteção e Mobilidade Social (PROMOB), que unifica oito benefícios existentes em um sistema integrado sem aumentar o gasto público total.…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/politica/bolsa-familia-bpc-pe-de-meia-e-abono-salarial-podem-ser-unificados-em-programa-unico/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "22:28",
+"t": "Estado entrega veículos para os Fundos Sociais do Grande ABC",
+"p": "Santo André, São Bernardo, São Caetano, Diadema, Mauá e Ribeirão Pires foram contempladas na última fase do programa que visa reforçar as estruturas das assistências sociais",
+"tema": "Geral",
+"s": "entregue",
+"c": [
+"Ribeirão Pires",
+"Santo André",
+"Diadema",
+"Mauá",
+"São Bernardo do Campo",
+"São Caetano do Sul"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372560/estado-entrega-veiculos-para-os-fundos-sociais-do-grande-abc",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "22:25",
+"t": "Pescador viaja mais de 2 mil km, luta por quase meia hora contra peixe de 52 kg, se emociona com foto do pai na vara e anuncia recorde mundial",
+"p": "Após viajar mais de 2 mil quilômetros, Ash Hegarty fisgou uma carpa de 52 kg na Hungria e dedicou a captura ao pai, que o ensinou a pescar.",
+"tema": "Educação",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/pescador-viaja-mais-de-2-mil-km-luta-por-quase-meia-hora-contra-peixe-de-52-kg-se-emociona-com-foto-do-pai-na-vara-e-anuncia-recorde-mundial/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "22:18",
+"t": "Ribeirão Pires entra no clima natalino nesta sexta-feira (4)",
+"p": "Programação do Natal Mágico é iniciada com a chegada do Papai Noel e abertura do ABC das Artes, 1º Festival das Culturas da região",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Ribeirão Pires"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372558/ribeirao-pires-entra-no-clima-natalino-nesta-sexta-feira-4-",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "22:04",
+"t": "Tarcísio exonera delegada investigada por ligação com o PCC e lavagem de dinheiro",
+"p": "O governador de São Paulo, Tarcísio de Freitas, exonerou a delegada da Polícia Civil Layla Lima Ayub, investigada por suspeita de envolvimento com o Primeiro Comando da Capital (PCC) e lavagem de dinheiro. Publicada no Diário Oficial do Estado nesta quinta-feira (3), a decisão atendeu à orientação da Secretaria da…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/tarcisio-exonera-delegada-investigada-por-ligacao-com-o-pcc-e-lavagem-de-dinheiro/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "22:00",
+"t": "Projeto no Estatuto do Idoso estimula acesso à internet e exige atenção contra golpes virtuais",
+"p": "Com a rotina cada vez mais dependente de aplicativos para consultas médicas, pagamentos e transporte, o projeto de lei aprovado pelo Senado, que inclui o estímulo à inclusão digital no Estatuto da Pessoa Idosa, busca reduzir a dependência dos mais velhos no dia a dia. O texto segue agora para sanção presidencial…",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/politica/projeto-no-estatuto-do-idoso-estimula-acesso-a-internet-e-exige-atencao-contra-golpes-virtuais/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:49",
+"t": "Governo estuda volta do serviço 710 da Linha 10-Turquesa",
+"p": "Implantação de novo sistema pode viabilizar a reativação do antigo ramal entre Rio Grande da Serra e Jundiaí; Alesp pressiona Estado",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Rio Grande da Serra",
+"Jundiaí"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372556/governo-estuda-volta-do-servico-710-da-linha-10-turquesa",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:45",
+"t": "Três radares vão enxergar a chuva no Sul antes de ela chegar, e a escolha dos locais passou por 32 coordenadas",
+"p": "O Rio Grande do Sul vai instalar três radares de banda S em Alegrete, Soledade e Pelotas. A Climatempo conduz o projeto, que partiu de 32 coordenadas estudadas e prevê nowcasting para antecipar tempestades no Estado.",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/tres-radares-vao-enxergar-a-chuva-no-sul-antes-de-ela-chegar-e-a-escolha-dos-locais-passou-por-32-coordenadas/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:30",
+"t": "Quem são os dez parlamentares que são cobrados pela União em R$ 311 milhões em dívidas e estarão no Congresso em 2027",
+"p": "Um levantamento feito pelo UOL junto ao banco de dados da Procuradoria-Geral da Fazenda Nacional (PGFN) revelou que 94 parlamentares que integrarão o Congresso a partir de 2027 possuem R$ 311 milhões em dívidas pessoais ou empresariais inscritas como irregulares na categoria “em cobrança” classificação oficial que,…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/quem-sao-os-dez-parlamentares-que-sao-cobrados-pela-uniao-em-r-311-milhoes-em-dividas-e-estarao-no-congresso-em-2027/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:30",
+"t": "Tarcísio exonera delegada investigada por ligação com o PCC e lavagem de dinheiro",
+"p": "O governador de São Paulo, Tarcísio de Freitas, exonerou a delegada da Polícia Civil Layla Lima Ayub, investigada por suspeita de envolvimento com o Primeiro Comando da Capital (PCC) e lavagem de dinheiro. Publicada no Diário Oficial do Estado nesta quinta-feira (3), a decisão atendeu à orientação da Secretaria da…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/tarcisio-exonera-delegada-investigada-por-ligacao-com-o-pcc-e-lavagem-de-dinheiro/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:20",
+"t": "Helicóptero Águia da PM resgata praticante de parapente preso em árvores a 20 metros de altura",
+"p": "A Polícia Militar resgatou, na tarde desta sexta-feira (4), um praticante de parapente de 65 anos que caiu e ficou preso na copa de árvores, a cerca de 20 metros do solo, em uma área montanhosa de São Pedro, no interior de São Paulo. Por conta das dificuldades de acesso por terra no terreno íngreme, […]",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Pedro"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/helicoptero-aguia-da-pm-resgata-praticante-de-parapente-preso-em-arvores-a-20-metros-de-altura/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:18",
+"t": "Polícia Civil prende sete suspeitos em operação contra tráfico de drogas, armas e medicamentos",
+"p": "A Polícia Civil de São Paulo prendeu sete pessoas e apreendeu dois adolescentes durante a Operação Black Dealer, deflagrada nesta quinta-feira (3) contra uma organização criminosa suspeita de atuar no tráfico de drogas e de armas, além da venda ilegal de medicamentos controlados. Coordenada pela 2ª Central…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-civil-prende-sete-suspeitos-em-operacao-contra-trafico-de-drogas-armas-e-medicamentos/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:14",
+"t": "Instabilidades ganham força neste sábado com risco de temporais",
+"p": "As instabilidades atmosféricas devem se intensificar sobre grande parte do estado de São Paulo neste sábado (5), impulsionadas pela atuação de um cavado meteorológico sobre o continente.Ao longo do dia, a previsão indica pancadas de chuva isoladas com intensidade moderada a forte, que podem ocorrer acompanhadas de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/instabilidades-ganham-forca-neste-sabado-com-risco-de-temporais/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:13",
+"t": "Execução no Tatuapé: polícia transfere 2 presos por duplo homicídio em SP",
+"p": "Equipes do DHPP cumpriram as prisões dos três envolvidos no duplo homicídio no Tatuapé, além de mandados de buscas e apreensões",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/execucao-no-tatuape-policia-transfere-2-presos-por-duplo-homicidio-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:13",
+"t": "Luciano Hang ameaça fechar loja da Havan no Maranhão após polêmica com Estátua da Liberdade e dá prazo para decisão da Justiça",
+"p": "O empresário Luciano Hang, dono da Havan, afirmou que a rede poderá fechar a filial de São Luís, no Maranhão, caso não consiga garantir a manutenção dos alvarás da unidade. A declaração ocorre em meio à polêmica envolvendo a instalação da réplica da Estátua da Liberdade, símbolo da varejista, na cidade. Veja fotos…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/luciano-hang-ameaca-fechar-loja-da-havan-no-maranhao-apos-polemica-com-estatua-da-liberdade-e-da-prazo-para-decisao-da-justica/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:13",
+"t": "Governo de SP conclui entrega inédita de veículos novos para todos os 642 Fundos Sociais Municipais",
+"p": "O Fundo Social de São Paulo concluiu, nesta sexta-feira (4), a entrega de veículos novos para todos os 642 Fundos Sociais Municipais do estado, marcando a primeira vez que o governo paulista equipa integralmente a rede municipal de assistência social. Realizada no Palácio dos Bandeirantes, a cerimônia finalizou a…",
+"tema": "Assistência social",
+"s": "entregue",
+"c": [
+"São Paulo"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/governo-de-sp-conclui-entrega-inedita-de-veiculos-novos-para-todos-os-642-fundos-sociais-municipais/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:11",
+"t": "Chuvas persistentes e temperaturas amenas marcam o fim de semana no Estado",
+"p": "O primeiro fim de semana de dezembro será marcado por céu encoberto, temperaturas amenas e chuvas persistentes em diferentes regiões do estado de São Paulo neste sábado (5) e domingo (6), segundo previsão da Defesa Civil estadual.Provocada pelo deslocamento lento de um sistema meteorológico, a instabilidade pode…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/chuvas-persistentes-e-temperaturas-amenas-marcam-o-fim-de-semana-no-estado/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:07",
+"t": "Quina e Lotofácil divulgam resultados dos sorteios de R$ 8,3 milhões nesta sexta-feira",
+"p": "A Caixa Econômica Federal sorteou na noite desta sexta-feira (4/12) as dezenas dos concurso 7.178 da Quina, acumulado em R$ 3,3 milhões, e 3846 da Lotofácil, que poderá pagar R$ 5 milhões. Confira os números: Quina:20-23-26-48-79. Lotofácil: Como apostar na Lotofácil A Lotofácil é uma modalidade simples das…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/quina-e-lotofacil-divulgam-resultados-dos-sorteios-de-r-83-milhoes-nesta-sexta-feira/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:06",
+"t": "Saev Ambiental celebra 58 anos com programação gratuita e entrega da Scooter Elétrica",
+"p": "Programação deste sábado (5), a partir das 9h, reúne atrações gratuitas para crianças, entrega da scooter elétrica do programa Moeda Verde Digital e apresentação das ações previstas no calendário da autarquia. A Superintendência de Água, Esgotos e Meio Ambiente de Votuporanga (Saev Ambiental) comemora, neste sábado…",
+"tema": "Saneamento",
+"s": "entregue",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/saev-ambiental-celebra-58-anos-com-programacao-gratuita-e-entrega-da-scooter-eletrica/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:04",
+"t": "CAV reforça ataque com Mateus Lima e amplia elenco para a Série A2 de 2027",
+"p": "Centroavante de 33 anos, com passagens pelo futebol europeu, asiático e do Oriente Médio, é o 19º jogador anunciado pela Pantera Alvinegra para a temporada. O Clube Atlético Votuporanguense segue ativo no mercado e anunciou nesta sexta-feira (4.dez) a contratação do atacante Mateus Lima, de 33 anos, para a disputa…",
+"tema": "Geral",
+"s": "anunciado",
+"c": [
+"Oriente"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/cav-reforca-ataque-com-mateus-lima-e-amplia-elenco-para-a-serie-a2-de-2027/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:03",
+"t": "Morre no Hospital de Base homem encontrado ao lado de bicicleta em Jales",
+"p": "Orineu Silverio, de 58 anos, permaneceu internado por quatro dias com grave traumatismo craniano, mas não resistiu aos ferimentos. Polícia Civil investiga o caso como morte suspeita. Um homem de 58 anos morreu na manhã desta quinta-feira (3.dez) após permanecer internado por quatro dias em estado grave no Hospital…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jales"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/morre-no-hospital-de-base-homem-encontrado-ao-lado-de-bicicleta-em-jales/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "21:00",
+"t": "Motoristas com dívida da taxa ambiental de Ilhabela têm até sábado (5) para pagar sem juros nem multa",
+"p": "Cerca de 20% dos motoristas sujeitos à cobrança estão inadimplentes; prefeitura orienta pagar só pelo site oficial para evitar boletos falsos",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/ilhabela/motoristas-com-divida-da-taxa-ambiental-de-ilhabela-tem-ate-sabado-5-para-pagar-sem-juros-nem-multa.html",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:58",
+"t": "Vigilante é morto por PM após ser rendido por homem armado em SP",
+"p": "Um vigilante de uma empresa na capital paulista foi morto por um policial militar (PM) na última quarta-feira (4), após o trabalhador ter sido rendido por um homem armado. O vigilante pode ter sido confundido com o assaltante pelo PM. Segundo o boletim de ocorrência, a Polícia Militar foi acionada para verificar…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:56",
+"t": "Papai Noel, orquestra e show de drones encantam público em Santo André",
+"p": "Atrações do Natal Encantado reuniram famílias andreenses e visitantes de outras cidades no espelho d’água do Paço Municipal",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372549/papai-noel-orquestra-e-show-de-drones-encantam-publico-em-santo-andre",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:56",
+"t": "Rede de academias Panobianco expande atuação e anuncia unidade em Bertioga",
+"p": "Unidade está em obras e já anunciou a previsão de inauguração; pré-venda oferece plano recorrente com primeiro mês por R$29,90",
+"tema": "Investimentos",
+"s": "entregue",
+"c": [
+"Bertioga"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/bertioga/rede-de-academias-panobianco-expande-atuacao-e-anuncia-unidade-em-bertioga.html",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:47",
+"t": "Confira a previsão do tempo para Marília neste sábado (5/12)",
+"p": "Previsão para o município registra possibilidade de chuva durante boa parte do dia.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/confira-a-previsao-do-tempo-para-marilia-neste-sabado-5-12/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:43",
+"t": "Estrela do Terceiro Milênio transforma quadra de samba no Grajaú em espaço de inclusão com esporte, cultura e assistência gratuita e impacta mais de 2 mil crianças e adolescentes",
+"p": "A Estrela do Terceiro Milênio, escola de samba do Grajaú, na zona sul de São Paulo, mantém uma série de projetos sociais gratuitos voltados à comunidade, com atividades culturais, esportivas e educativas durante todo o ano. Entre 2021 e 2026, as iniciativas do Ecossistema Terceiro Milênio impactaram mais de 2 mil…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/entretenimento/estrela-do-terceiro-milenio-transforma-quadra-de-samba-no-grajau-em-espaco-de-inclusao-com-esporte-cultura-e-assistencia-gratuita-e-impacta-mais-de-2-mil-criancas-e-adolescentes/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:30",
+"t": "STJ mantém multa de R$ 3,5 milhões ao McDonald’s por propaganda infantil do McLanche Feliz",
+"p": "A manutenção da multa de R$ 3,5 milhões imposta pelo Procon de São Paulo ao McDonald’s por publicidade abusiva direcionada ao público infantil foi determinada pela 4ª Turma do Superior Tribunal de Justiça (STJ). Os ministros concluíram que a campanha promocional do McLanche Feliz explorou a vulnerabilidade e a…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/politica/stj-mantem-multa-de-r-35-milhoes-ao-mcdonalds-por-propaganda-infantil-do-mclanche-feliz/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:29",
+"t": "Prefeitura divulga programação do Natal Luz e Esperança 2026",
+"p": "Atividades seguem até 22 de dezembro, com apresentações culturais, música, dança, teatro, feira de artesanato, chegada do Papai Noel e atrações em diferentes espaços da cidade. A magia do Natal vai tomar conta de Votuporanga com uma programação preparada para reunir famílias, celebrar tradições e despertar o clima…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/prefeitura-divulga-programacao-do-natal-luz-e-esperanca-2026/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:26",
+"t": "Influenciadora da região e marido são presos em Brasília após deportação dos EUA",
+"p": "Polícia Civil de São José do Rio Preto localizou o casal em Orlando com apoio do FBI; mandados judiciais foram cumpridos pela Polícia Federal no desembarque em Brasília. A influenciadora digital Ana Carolina Guerreiro, de São José do Rio Preto/SP, e o marido, Carlos Augusto Ayusso da Silva, foram presos pela…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/influenciadora-da-regiao-e-marido-sao-presos-em-brasilia-apos-deportacao-dos-eua/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:25",
+"t": "Ouvidoria de Votuporanga registra 3,3 mil manifestações em dez meses",
+"p": "Canal recebeu 3.379 registros entre janeiro e outubro, entre reclamações, denúncias, solicitações, sugestões e elogios sobre serviços públicos municipais. A Ouvidoria Geral de Votuporanga recebeu 3.379 manifestações da população entre 1º de janeiro e 31 de outubro deste ano. Os registros incluem reclamações,…",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/ouvidoria-de-votuporanga-registra-33-mil-manifestacoes-em-dez-meses/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:24",
+"t": "Akira Auriani (PSB), prefeito de Rio Grande da Serra | Política em Cena Especial Prefeitos",
+"p": "",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Rio Grande da Serra"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372542/akira-auriani-psb-prefeito-de-rio-grande-da-serra-%7C-politica-em-cena-especial-prefeitos",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:23",
+"t": "Mandado por pensão alimentícia leva homem à prisão em Votuporanga",
+"p": "Captura ocorreu no bairro Cidade Nova durante patrulhamento preventivo da Polícia Militar realizado na região oeste do município. Um homem foi preso pela Polícia Militar na manhã desta sexta-feira (4.dez), na zona Oeste de Votuporanga/SP, em cumprimento a um mandado de prisão civil por débito de pensão alimentícia.…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/mandado-por-pensao-alimenticia-leva-homem-a-prisao-em-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:22",
+"t": "Câmara vota doação de veículo ao Lar São Vicente e mudanças na Lei Orgânica",
+"p": "A pauta da 44ª Sessão Ordinária na próxima segunda-feira (7) inclui projeto social para a área assistencial, abertura de crédito para regularização de convênio da Saev Ambiental e propostas de atualização da legislação municipal. A Câmara Municipal de Votuporanga realiza na próxima segunda-feira (7.dez), às 18h, a…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/camara-vota-doacao-de-veiculo-ao-lar-sao-vicente-e-mudancas-na-lei-organica/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:19",
+"t": "Após ameaças de morte, homem dispara contra residência e acaba preso em Monte Aprazível",
+"p": "Suspeito confessou ter efetuado quatro tiros contra a casa de um casal após uma discussão no trânsito. Polícia apreendeu arma, munições e cápsulas deflagradas; fiança de R$ 2 mil foi paga e ele responderá em liberdade. Uma discussão de trânsito terminou em ameaças, tiros e prisão na madrugada desta sexta-feira…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Monte Aprazível"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/apos-ameacas-de-morte-homem-dispara-contra-residencia-e-acaba-preso-em-monte-aprazivel/",
+"auto": true
+},
 {
 "d": "2026-12-04",
 "h": "20:14",
@@ -73,6 +639,20 @@
 ],
 "src": "Prefeitura de Sorocaba",
 "u": "https://noticias.sorocaba.sp.gov.br/gcm-de-sorocaba-celebra-39-anos-de-historia-com-homenagens-e-conquista-da-policia-municipal/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "20:08",
+"t": "Diadema articula a liberação de recursos federais para a saúde",
+"p": "Com 403.802 habitantes, Diadema está entre os municípios que enfrentam dificuldades de financiamento da saúde pública",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Diadema"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372539/diadema-articula-a-liberacao-de-recursos-federais-para-a-saude",
 "auto": true
 },
 {
@@ -539,6 +1119,20 @@
 ],
 "src": "ACidade ON Campinas",
 "u": "https://www.acidadeon.com/campinas/cotidiano/orosimbo-maia-tera-interdicoes-veja-desvios/",
+"auto": true
+},
+{
+"d": "2026-12-04",
+"h": "17:00",
+"t": "Como organizar a classificação de despesas corporativas por centro de custo?",
+"p": "Distribuição dos gastos entre departamentos, unidades e projetos permite acompanhar a utilização dos recursos e detalhar a execução do orçamento empresarial",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/etc/despesas-corporativas-como-organizar/",
 "auto": true
 },
 {
@@ -54952,592 +55546,6 @@
 ],
 "src": "Prefeitura de Presidente Prudente",
 "u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67774",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "23:51",
-"t": "Tarcísio anuncia novo secretário de Governo Digital e confirma permanência de quatro titulares para a próxima gestão",
-"p": "O governador de São Paulo, Tarcísio de Freitas, anunciou nesta terça-feira (17) mais cinco integrantes do primeiro escalão que comporão sua próxima gestão à frente do Executivo paulista, reforçando a aposta na continuidade administrativa e em perfis técnicos. A principal novidade é a promoção de Leonardo Sultani,…",
-"tema": "Política",
-"s": "anunciado",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/tarcisio-anuncia-novo-secretario-de-governo-digital-e-confirma-permanencia-de-quatro-titulares-para-a-proxima-gestao/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "23:51",
-"t": "Homem é condenado a 50 anos de prisão por matar companheira com golpes de cutelo",
-"p": "A Justiça condenou nesta terça-feira (17), após sessão de júri popular realizada em Birigui (SP), Rafael Marson das Neves, de 39 anos, a 50 anos de prisão em regime inicialmente fechado pelo assassinato de sua companheira, Ana Carolina Silva, que tinha 35 anos na época do crime. Além da pena privativa de liberdade…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Birigui"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/homem-e-condenado-a-50-anos-de-prisao-por-matar-companheira-com-golpes-de-cutelo/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "23:51",
-"t": "Jeferson Leandro cobra informações sobre instalação de energia solar em prédios públicos de Fernandópolis",
-"p": "A situação atual dos projetos de geração de energia solar fotovoltaica nos prédios da Prefeitura de Fernandópolis foi o foco de um requerimento apresentado pelo vereador Jeferson Leandro de Paiva durante a 27ª Sessão Ordinária da Câmara Municipal, realizada nesta terça-feira (17). Por meio do Requerimento nº…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/jeferson-leandro-cobra-informacoes-sobre-instalacao-de-energia-solar-em-predios-publicos-de-fernandopolis/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "23:51",
-"t": "Afonso Pessutto cobra regularização dos vínculos funcionais de agentes de saúde e endemias em Fernandópolis",
-"p": "A situação administrativa dos agentes comunitários de saúde e dos agentes de combate às endemias que atuam na rede pública de Fernandópolis foi levada ao plenário da Câmara Municipal nesta terça-feira (17). Durante a 27ª Sessão Ordinária, o vereador Afonso Luís Pessutto de Souza apresentou o Requerimento nº…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/afonso-pessutto-cobra-regularizacao-dos-vinculos-funcionais-de-agentes-de-saude-e-endemias-em-fernandopolis/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "23:48",
-"t": "Lotofácil 3832 hoje (17/11): confira as dezenas e ganhadores",
-"p": "A Lotofácil voltou a sortear nesta terça-feira, 17 de novembro, com prêmio estimado em R$ 2 milhões. O concurso 3832 foi realizado às 21 horas, em São Paulo, e teve transmissão ao vivo pelo canal oficial da Caixa no YouTube. Na noite anterior, duas apostas acertaram as 15 dezenas do concurso 3831 e dividiram a […]",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/lotofacil-3832-hoje-17-11-confira-as-dezenas-e-ganhadores/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "23:48",
-"t": "Mega-Sena hoje (17/11): veja números e resultado da noite",
-"p": "R$ 34 milhões estavam em jogo na Mega-Sena desta terça-feira, 17 de novembro. O concurso 3087 chegou com o prêmio principal acumulado após ninguém acertar as seis dezenas no sorteio de domingo. A extração foi realizada às 21 horas, em São Paulo. O valor milionário pode mudar a vida de quem acertar a combinação…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/mega-sena-hoje-17-11-veja-numeros-e-resultado-da-noite/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "23:48",
-"t": "Timemania hoje (17/11): veja dezenas e resultado dos R$ 28 milhões",
-"p": "A Timemania tinha um prêmio estimado em R$ 28 milhões para o concurso 2469, realizado nesta terça-feira, 17 de novembro. O sorteio aconteceu às 21 horas, em São Paulo, com transmissão ao vivo pelo canal oficial da Caixa no YouTube. A modalidade tem uma característica que a diferencia das demais loterias: além de…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/timemania-hoje-17-11-veja-dezenas-e-resultado-dos-r-28-milhoes/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "23:28",
-"t": "Mulher que matou namorado a facadas após sexo a 3 é solta pela Justiça",
-"p": "Isabella Assis Ferreira é investigada pela morte do namorado, Gabriel Lima Brito, após briga por ciúmes depois de terem feito sexo a três",
-"tema": "Geral",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/mulher-que-matou-namorado-a-facadas-apos-sexo-a-tres-e-solta-apos-audiencia",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "23:23",
-"t": "Caminhão carregado com farinha de trigo tomba na SP-333 em Marília",
-"p": "Caminhão com farinha de trigo tombou na SP-333 em Assis Motorista de caminhão que tombou na SP-333 foi encaminhado para o Hospital das Clínicas de Marília.",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Marília",
-"Assis"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/caminhao-carregado-com-farinha-de-trigo-tomba-na-sp-333-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "22:41",
-"t": "Ela tem apenas 15 anos, estuda no 1º ano do ensino médio em uma escola pública e precisou escrever um ensaio filosófico em até 4 horas; o resultado foi o 1º lugar em uma olimpíada nacional com 50 finalistas",
-"p": "A conquista de Layla Nathalya da Silva Pereira colocou uma estudante da rede estadual de Roraima no primeiro lugar da etapa final da III Olimpíada Nacional de Filosofia (Onfil). Aluna do 1º ano do ensino médio da Escola Estadual Olavo Brasil, em Boa Vista, ela recebeu a medalha de ouro da competição, que reuniu 50 […]",
-"tema": "Educação",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/ela-tem-apenas-15-anos-estuda-no-1o-ano-do-ensino-medio-em-uma-escola-publica-e-precisou-escrever-um-ensaio-filosofico-em-ate-4-horas-o-resultado-foi-o-1o-lugar-em-uma-olimpiada-nacional-com-50-fina/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "22:30",
-"t": "Segurança eletrônica no Minha Casa, Minha Vida exige rigor humano para evitar falhas",
-"p": "A busca por proteção contra a criminalidade levou construtoras a investir em tecnologia de ponta em projetos de habitação popular vinculados ao programa Minha Casa, Minha Vida. O empreendimento Bela Vista Riviera, planejado pela Riviera Construções em Duque de Caxias (RJ), possui pré-lançamento previsto para…",
-"tema": "Habitação",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/seguranca-eletronica-no-minha-casa-minha-vida-exige-rigor-humano-para-evitar-falhas/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "22:13",
-"t": "Veterano leva a família ao reencontro com a enfermeira que cuidou dele após três tiros nas pernas na Guerra do Vietnã, 58 anos depois de ser ferido",
-"p": "Quando Michael Militello reencontrou Linda Pickard Knightstep, em Amherst, no estado de Nova York, ele queria que a ex-enfermeira do Exército conhecesse sua família. Os dois haviam se conhecido num hospital de campanha durante a Guerra do Vietnã, quando ele chegou ferido nas pernas. No reencontro, cercado por…",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/mundo/veterano-leva-a-familia-ao-reencontro-com-a-enfermeira-que-cuidou-dele-apos-tres-tiros-nas-pernas-na-guerra-do-vietna-58-anos-depois-de-ser-ferido/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "22:00",
-"t": "Pix offline, transferência internacional e mais segurança em 2027: Banco Central anuncia quatro novidades",
-"p": "A implementação de pagamentos via Pix offline, sem conexão com a internet, integra o pacote de quatro atualizações previstas pelo Banco Central para 2027. Em análise técnica pela autoridade monetária, o cronograma de aprimoramento do sistema financeiro abrange ainda o pagamento parcial no Pix automático, a…",
-"tema": "Geral",
-"s": "anunciado",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/pix-offline-transferencia-internacional-e-mais-seguranca-em-2027-banco-central-anuncia-quatro-novidades/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "22:00",
-"t": "Investimento de quase meio milhão reforça proteção de paraíso natural com mais de 20 km de praias, dunas e manguezais que abrigam centenas de espécies silvestres",
-"p": "Imagine um lugar onde quilômetros de praias praticamente intocadas encontram dunas, lagoas e manguezais, enquanto lontras, tucanos e outros animais silvestres vivem em meio à vegetação nativa. Esse cenário existe no litoral de Santa Catarina e faz parte de um dos importantes refúgios ecológicos do estado, que acaba…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/investimento-de-quase-meio-milhao-reforca-protecao-de-paraiso-natural-com-mais-de-20-km-de-praias-dunas-e-manguezais-que-abrigam-centenas-de-especies-silvestres/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "21:45",
-"t": "Lugar mais quente do planeta chega a 50°C, passa meses sem chuva e tem lagos ácidos em meio ao deserto",
-"p": "Imagine trabalhar sob um sol tão intenso que a temperatura ultrapassa os 50°C, em uma região onde a chuva é extremamente rara e a paisagem é formada por extensas planícies de sal. Essa é a realidade de quem vive e trabalha nas proximidades de Dallol, no nordeste da Etiópia, uma das áreas mais extremas do […]",
-"tema": "Transporte",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/mundo/lugar-mais-quente-do-planeta-chega-a-50c-passa-meses-sem-chuva-e-tem-lagos-acidos-em-meio-ao-deserto/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "21:39",
-"t": "Gestão Tite investe mais em saúde do que antecessores médicos",
-"p": "Na comparação dos orçamentos, o atual prefeito de São Caetano acrescentou 24,29% de recursos à Pasta; Pinheiro 13,60% e Auricchio, 5,80%",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São Caetano do Sul"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4369400/gestao-tite-investe-mais-em-saude-do-que-antecessores-medicos",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "21:30",
-"t": "James Bond e o MI6: o que é verdade e o que é ficção na relação com o governo britânico?",
-"p": "Anunciado nessa segunda-feira (16/11) como novo James Bond, Robert Pattinson recebeu boas-vindas da Família Real Britânica, na sua conta oficial no X. A postagem diz “Bem-vindo ao Serviço Secreto de Sua Majestade, Sr. Bond” e muitos internautas começaram a perguntar, o agente secreto 007, é ficção ou realmente…",
-"tema": "Geral",
-"s": "anunciado",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/mundo/james-bond-e-o-mi6-o-que-e-verdade-e-o-que-e-ficcao-na-relacao-com-o-governo-britanico/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "21:22",
-"t": "Prefeitura multa concessionária do Aeroporto de Congonhas em R$ 50 mil",
-"p": "Aena Brasil foi autuada pelo corte de 22 árvores em uma área na zona sul de São Paulo, próxima ao terminal aéreo, sem autorização municipal",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/prefeitura-multa-concessionaria-do-aeroporto-de-congonhas-em-r-50-mil",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "21:22",
-"t": "Saiu o resultado! Confira os números da Mega Sena, Quina, Lotofácil, Timemania e Dia de Sorte desta terça-feira (17)",
-"p": "As Loterias da Caixa sortearam na noite desta terça-feira (17), os prêmios de concursos da Quina, Lotofácil, Timemania e Dia de Sorte. Os sorteios do dia movimentaram jogadores em todo o país, com valores acumulados que atraem quem busca mudar de vida com uma única aposta. Veja os números sorteados da Quina,…",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/economia/saiu-o-resultado-confira-os-numeros-da-mega-sena-quina-lotofacil-timemania-e-dia-de-sorte-desta-terca-feira-17/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "21:17",
-"t": "São Paulo se prepara para rescisão de contrato com Bet",
-"p": "Rubens Chiri / saopaulofc.net Empresa se movimenta para rescindir o contrato com o Tricolor",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-se-prepara-para-rescisao-de-contrato-com-bet/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "21:10",
-"t": "Sistema Anchieta-Imigrantes: operação free-flow começa em 1º de dezembro",
-"p": "Mudança substitui a cobrança nas praças físicas e reduz de R$ 40,60 para R$ 20,30 o valor pago por veículos de passeio nos dois sentidos",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/sistema-anchieta-imigrantes-operacao-free-flow-comeca-em-1o-de-dezembro",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "21:05",
-"t": "Mega-Sena acumulada em R$ 32,1 milhões nesta terça-feira: confira as dezenas sorteadas pela Caixa",
-"p": "A Caixa Econômica Federal sorteou na noite desta terça-feira (17/11) as seis dezenas do concurso 3087 da Mega-Sena, que poderá pagar um prêmio de R$ 32,1 milhões para quem acertar todas os números. Confira os números: Como apostar na Mega-Sena A Mega-Sena é a principal loteria do país e premia quem acertar os seis…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/mega-sena-acumulada-em-r-321-milhoes-nesta-terca-feira-confira-as-dezenas-sorteadas-pela-caixa/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "20:52",
-"t": "Manutenção pode afetar abastecimento de água em São Bernardo",
-"p": "A Sabesp informou que os bairros que podem ter o serviço interrompido são Baeta Neves, Jardim Fátima e Nova Barra",
-"tema": "Saneamento",
-"s": "fato",
-"c": [
-"São Bernardo do Campo"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4369395/manutencao-pode-afetar-abastecimento-de-agua-em-sao-bernardo-",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "20:47",
-"t": "Criminosos usam falsa história de sequestro e pedido de água para roubar idosas em Ribeirão Preto",
-"p": "Criminosos usaram histórias falsas para entrar em uma casa e simular o sequestro de um familiar",
-"tema": "Água",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/criminosos-usam-falsa-historia-de-sequestro-e-pedido-de-agua-para-roubar-idosas-em-ribeirao-preto/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "20:34",
-"t": "Petróleo tem leve alta com tensões no Oriente Médio e excedente de oferta em foco",
-"p": "Os contratos futuros do petróleo fecharam em alta nesta terça-feira, embora longe das máximas do dia, enquanto os desdobramentos do conflito no Oriente Médio permanecem no centro da atenção dos investidores. Por outro lado, a recuperação das exportações do Oriente Médio contribui para diminuir a pressão sobre os…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Oriente"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/petroleo-tem-leve-alta-com-tensoes-no-oriente-medio-e-excedente-de-oferta-em-foco/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "20:10",
-"t": "Uma jiboia com cerca de um metro é descoberta dentro do motor de um carro estacionado e a polícia procura dono",
-"p": "O motorista notou algo fora do lugar assim que entrou no veículo e prestou atenção ao compartimento do motor. Ao levantar o capô no estacionamento de um centro comercial em Hitachinaka, cidade da província de Ibaraki, no leste do Japão, deparou-se com uma cobra de cerca de um metro enroscada entre as peças. O homem […]",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/mundo/uma-jiboia-com-cerca-de-um-metro-e-descoberta-dentro-do-motor-de-um-carro-estacionado-e-a-policia-procura-dono/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "20:03",
-"t": "Prefeitura acusa uso político do Pró-Povo e repudia intimidação contra secretária",
-"p": "Administração afirma que interesses políticos exploram as dificuldades dos moradores e reforça que a regularização depende de etapas técnicas e legais. Jorge Honorio jorgehonoriojornalista@gmail.com A Prefeitura de Votuporanga divulgou nota oficial nesta terça-feira (17.nov) repudiando o que classificou como…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/prefeitura-acusa-uso-politico-do-pro-povo-e-repudia-intimidacao-contra-secretaria/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "20:01",
-"t": "Casal é deixado em alto-mar durante mergulho em 1998, barco só percebe ausência 2 dias depois e bilhete de socorro aparece meses após o desaparecimento",
-"p": "Tom e Eileen Lonergan estavam perto de encerrar uma viagem de dois anos pelo mundo quando decidiram conhecer a Grande Barreira de Corais. Em 25 de janeiro de 1998, o casal embarcou em uma excursão de mergulho que partiu de Port Douglas, no estado australiano de Queensland. A programação previa três mergulhos entre…",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/mundo/casal-e-deixado-em-alto-mar-durante-mergulho-em-1998-barco-so-percebe-ausencia-2-dias-depois-e-bilhete-de-socorro-aparece-meses-apos-o-desaparecimento/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "20:00",
-"t": "Câmara arquiva por unanimidade pedido de cassação de Daniel David",
-"p": "Por 13 votos a 0, vereadores rejeitaram abertura de processo contra o presidente da Câmara. Caso teve origem em declarações sobre aborto e evento acadêmico realizado pela Unifev. Jorge Honorio jorgehonoriojornalista@gmail.com A Câmara Municipal de Votuporanga rejeitou por unanimidade durante a 41ª Sessão Ordinária,…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/camara-arquiva-por-unanimidade-pedido-de-cassacao-de-daniel-david/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "20:00",
-"t": "Leilão do Detran-SP tem Honda, Fiat e Volkswagen com lances a partir de R$ 3,3 mil",
-"p": "O Departamento Estadual de Trânsito de São Paulo (Detran-SP) realiza, no dia 24 de novembro, um leilão online com 133 veículos conservados no município de Marília, no interior paulista. Os lotes têm direito à documentação e podem voltar a circular após a regularização. Entre os modelos disponíveis, há carros e…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"São Paulo",
-"Marília"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/leilao-do-detran-sp-tem-honda-fiat-e-volkswagen-com-lances-a-partir-de-r-33-mil/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:59",
-"t": "Obras do Hospital Federal de Suzano chegam a 90% de conclusão, diz Prefeitura",
-"p": "Prazo de entrega do equipamento está previsto para 2027; investimento total é de total de R$ 67,5 milhões",
-"tema": "Saúde",
-"s": "entregue",
-"c": [
-"Suzano"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/suzano/obras-do-hospital-federal-de-suzano-chegam-a-90-de-conclusao-diz-prefeitura/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:57",
-"t": "A tartaruga que passou 22 anos em um aquário é devolvida de volta ao oceano e já viajou 260 quilômetros desde sua liberação",
-"p": "A tartaruga corta a água fria do Atlântico com as nadadeiras largas e o casco ainda marcado pelos anos de confinamento quando os sensores de rastreamento confirmam o que a equipe de resgate esperava com cautela: ela não ficou girando perto da costa. Em pouco tempo de liberdade, o animal que passou 22 anos num […]",
-"tema": "Água",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/mundo/a-tartaruga-que-passou-22-anos-em-um-aquario-e-devolvida-de-volta-ao-oceano-e-ja-viajou-260-quilometros-desde-sua-liberacao/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:56",
-"t": "Afonso Pessutto cobra regularização dos vínculos funcionais de agentes de saúde e endemias em Fernandópolis",
-"p": "A situação administrativa dos agentes comunitários de saúde e dos agentes de combate às endemias que atuam na rede pública de Fernandópolis foi levada ao plenário da Câmara Municipal nesta terça-feira (17). Durante a 27ª Sessão Ordinária, o vereador Afonso Luís Pessutto de Souza apresentou o Requerimento nº…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/afonso-pessutto-cobra-regularizacao-dos-vinculos-funcionais-de-agentes-de-saude-e-endemias-em-fernandopolis/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:55",
-"t": "Jeferson Leandro cobra informações sobre instalação de energia solar em prédios públicos de Fernandópolis",
-"p": "A situação atual dos projetos de geração de energia solar fotovoltaica nos prédios da Prefeitura de Fernandópolis foi o foco de um requerimento apresentado pelo vereador Jeferson Leandro de Paiva durante a 27ª Sessão Ordinária da Câmara Municipal, realizada nesta terça-feira (17). Por meio do Requerimento nº…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/jeferson-leandro-cobra-informacoes-sobre-instalacao-de-energia-solar-em-predios-publicos-de-fernandopolis/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:54",
-"t": "Saev Ambiental entrega prêmios aos primeiros contemplados do Moeda Verde Digital",
-"p": "Cerimônia realizada nesta terça-feira (17) reconheceu os ganhadores do primeiro sorteio do programa, que incentiva o descarte correto de resíduos e a participação da população na coleta seletiva. A Saev Ambiental realizou, nesta terça-feira (17.nov), a entrega dos prêmios aos primeiros contemplados pelo Moeda Verde…",
-"tema": "Geral",
-"s": "entregue",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/saev-ambiental-entrega-premios-aos-primeiros-contemplados-do-moeda-verde-digital/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:52",
-"t": "Casal é preso após agredir motorista e destruir carro em discussão de trânsito",
-"p": "Mulher foi atacada com golpes de capacete após acidente no centro de Fernandópolis/SP. Suspeitos foram localizados e presos horas depois. Um casal foi preso nesta segunda-feira (16.nov) após agredir uma motorista e danificar seu veículo durante uma discussão de trânsito no centro de Fernandópolis/SP. Segundo a…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Fernandópolis"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/casal-e-preso-apos-agredir-motorista-e-destruir-carro-em-discussao-de-transito/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:50",
-"t": "Semana da Música terá apresentações gratuitas em Votuporanga",
-"p": "Evento chega à 26ª edição de 22 a 28 de novembro, com atrações musicais, audições e atividades ligadas à formação artística; programação integra as comemorações dos 90 anos da cidade. Leidiane Caroline WhatsApp: @caroline_leidiane Sugestões de pauta: leidy-vicente@hotmail.com Praças, instituições, equipamentos…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/semana-da-musica-tera-apresentacoes-gratuitas-em-votuporanga/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:47",
-"t": "Detran encontra 355 veículos irregulares em revendas da região de Votuporanga",
-"p": "Fiscalização ocorreu em Fernandópolis, Votuporanga, Jales e Ouroeste e teve como foco o cumprimento das regras do sistema nacional de controle de estoque de veículos. O Departamento Estadual de Trânsito de São Paulo (Detran-SP) identificou 355 veículos em situação irregular durante uma operação de fiscalização…",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Fernandópolis",
-"Votuporanga",
-"São Paulo",
-"Ouroeste",
-"Jales"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/detran-encontra-355-veiculos-irregulares-em-revendas-da-regiao-de-votuporanga/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:47",
-"t": "Litoral catarinense terá resort de luxo de R$ 60 milhões com spa mental, centro de tênis de Rafa Nadal e terapias termais inéditas",
-"p": "A incorporadora All Wert anunciou um investimento de R$ 60 milhões na construção do Gaia All Resort, um centro de bem-estar de alto padrão que integrará o All Resort Club Residence, em Porto Belo, no litoral de Santa Catarina. Com 7 mil m² e mais de 40 ambientes, o espaço reunirá atividades físicas, tratamentos…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/litoral-catarinense-tera-resort-de-luxo-de-r-60-milhoes-com-spa-mental-centro-de-tenis-de-rafa-nadal-e-terapias-termais-ineditas/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:44",
-"t": "XI Conferência Municipal dos Direitos da Criança e do Adolescente acontece neste mês",
-"p": "Encontro será em 25 de novembro, no Lar Beneficente Celina, com debates, votação de propostas e eleição de delegados; inscrições gratuitas estão abertas. Leidiane Caroline WhatsApp: @caroline_leidiane Sugestões de pauta: leidy-vicente@hotmail.com A XI Conferência Municipal dos Direitos da Criança e do Adolescente…",
-"tema": "Eleições",
-"s": "fato",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/xi-conferencia-municipal-dos-direitos-da-crianca-e-do-adolescente-acontece-neste-mes/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:41",
-"t": "Homem é morto com tiro na nuca dentro de bar em Pereira Barreto",
-"p": "Sérgio Bonfim, de 45 anos, ajudava o proprietário do estabelecimento quando foi surpreendido por um atirador. Polícia Civil investiga a autoria e a motivação do crime. Um homem de 45 anos foi assassinado na noite desta segunda-feira (16.nov) dentro de um bar localizado na Rua Peru, em Pereira Barreto/SP. A vítima…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Pereira Barreto"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/homem-e-morto-com-tiro-na-nuca-dentro-de-bar-em-pereira-barreto/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:35",
-"t": "Aneel tem maioria para caducar contrato da Enel SP, mas diretor pede vista",
-"p": "Votação foi novamente adiada, após pedido de vista de Senador Feitosa, diretor-geral da Aneel. Julgamento pode levar a fim do contrato",
-"tema": "Geral",
-"s": "obra",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/aneel-tem-maioria-para-caducar-contrato-da-enel-sp-mas-diretor-pede-vista",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:34",
-"t": "DISE prende dupla por tráfico e apreende drogas, dinheiro e celulares em Jales",
-"p": "Operação da Polícia Civil desarticulou esquema de armazenamento e venda de entorpecentes; dois suspeitos foram presos em flagrante por tráfico e associação para o tráfico. Uma operação da Delegacia de Investigações Sobre Entorpecentes (DISE) resultou na prisão em flagrante de dois homens suspeitos de integrar um…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Jales"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/dise-prende-dupla-por-trafico-e-apreende-drogas-dinheiro-e-celulares-em-jales/",
-"auto": true
-},
-{
-"d": "2026-11-17",
-"h": "19:30",
-"t": "Obra de Van Gogh avaliada em R$ 1 bilhão vai a leilão apesar de disputa entre herdeiros",
-"p": "A Sotheby’s confirmou a realização do leilão de uma obra de Vincent van Gogh avaliada em cerca de R$ 1 bilhão, apesar da contestação feita pelos herdeiros de uma antiga proprietária judia. A família questiona a transação realizada durante o regime nazista e afirma que o quadro foi vendido em circunstâncias…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/obra-de-van-gogh-avaliada-em-r-1-bilhao-vai-a-leilao-apesar-de-disputa-entre-herdeiros/",
 "auto": true
 }
 ]
